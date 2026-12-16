@@ -449,11 +449,69 @@ class AutonomousTradingBot:
         # Pass 1A: Local Stop-Loss (2x ATR) & Take-Profit (3x ATR) enforcement
         # Critical during Overnight/Extended hours where Alpaca cannot hold server-side bracket stops.
         tracked_open = self.state.get_open_positions()
-        pending_extended_sell_symbols = {
-            o.symbol
+        pending_extended_sell_orders: dict[str, BrokerOrder] = {
+            o.symbol: o
             for o in open_orders
             if o.side == "sell" and o.order_class != "bracket" and o.order_type == "limit"
         }
+        pending_extended_sell_symbols = set(pending_extended_sell_orders.keys())
+
+        # Pass 1A-0: Re-price stale resting extended-hours limit sells that have been stuck
+        # unfilled for >= 5 minutes with a limit price > 0.3% above the current market price.
+        for sym, stale_order in list(pending_extended_sell_orders.items()):
+            if sym not in broker_positions:
+                continue
+            pos = broker_positions[sym]
+            live_snap = live_snaps.get(sym)
+            dec = decision_map.get(sym)
+            if live_snap and live_snap.price > 0:
+                live_price = live_snap.price
+            elif pos.current_price > 0:
+                live_price = pos.current_price
+            elif dec and dec.snapshot:
+                live_price = dec.snapshot.close
+            else:
+                continue
+
+            order_age_sec = 0.0
+            if stale_order.created_at:
+                try:
+                    created_dt = datetime.fromisoformat(
+                        stale_order.created_at.replace("Z", "+00:00")
+                    )
+                    if created_dt.tzinfo is None:
+                        created_dt = created_dt.replace(tzinfo=timezone.utc)
+                    order_age_sec = (clock.timestamp - created_dt).total_seconds()
+                except ValueError:
+                    order_age_sec = 0.0
+
+            if (
+                order_age_sec >= 300.0
+                and stale_order.limit_price is not None
+                and stale_order.limit_price > live_price * 1.003
+            ):
+                reprice_reason = (
+                    f"Re-pricing stale exit limit (${stale_order.limit_price:.2f} -> "
+                    f"near ${live_price:.2f}, age={int(order_age_sec // 60)}m)"
+                )
+                try:
+                    self._execute_exit(
+                        symbol=sym,
+                        pos=pos,
+                        reference_price=live_price,
+                        reason=reprice_reason,
+                        session=session,
+                        trading_date=trading_date,
+                        snapshot=dec.snapshot if dec else None,
+                        live_bid=live_snap.bid if live_snap else None,
+                    )
+                    if not session.is_extended:
+                        broker_positions.pop(sym, None)
+                    summary.exits_submitted.append(sym)
+                except Exception as exc:
+                    self.audit.log_error(
+                        f"Failed to re-price stale exit for {sym}: {exc}", exc_info=True
+                    )
 
         for sym in list(broker_positions.keys()):
             if sym in pending_extended_sell_symbols:
