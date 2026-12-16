@@ -730,6 +730,12 @@ class GitHubPagesPublisher:
                 timeout=20,
             )
             subprocess.run(
+                ["git", "pull", "--rebase", "origin", "main"],
+                cwd=str(repo_root),
+                capture_output=True,
+                timeout=30,
+            )
+            subprocess.run(
                 ["git", "push", "origin", "HEAD"],
                 cwd=str(repo_root),
                 check=True,

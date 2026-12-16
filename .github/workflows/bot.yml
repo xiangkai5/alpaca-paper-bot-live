@@ -2,11 +2,11 @@ name: Autonomous Alpaca 24/5 Hybrid AI Bot
 
 on:
   schedule:
-    # Run every 15 minutes Mon-Fri (24/5) + Sunday overnight open (23:00-23:45 UTC).
-    # Each job runs 3 scan cycles (3m apart) for near-continuous 3-minute monitoring
-    # while avoiding GitHub's 5-minute cron throttling.
-    - cron: "*/15 * * * 1-5"
-    - cron: "*/15 23 * * 0"
+    # Continuous 5-hour real-time runner blocks (off-peak minute :07 to avoid :00/:15/:30/:45 congestion).
+    # Each job runs `main.py` continuously (15s live scans + 2m dashboard updates) for 305m (~5h 5m),
+    # then exits cleanly so the queued next 5-hour block takes over seamlessly 24/5!
+    - cron: "7 0,5,10,15,20 * * 1-5"
+    - cron: "7 23 * * 0"
   workflow_dispatch:
 
 permissions:
@@ -17,9 +17,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  trade-cycle:
+  trade-loop:
     runs-on: ubuntu-latest
-    timeout-minutes: 13
+    timeout-minutes: 330
 
     steps:
       - name: Checkout repository
@@ -66,7 +66,7 @@ jobs:
           fi
           echo "SECRETS_READY=true" >> "$GITHUB_ENV"
 
-      - name: Run 3 autonomous Hybrid AI trading cycles (3m apart)
+      - name: Run continuous 5-hour real-time Hybrid AI trading loop (15s scans)
         if: env.SECRETS_READY == 'true'
         env:
           # Credentials from GitHub Repository Secrets
@@ -84,7 +84,7 @@ jobs:
           DYNAMIC_SCREENER_TOP: "12"
           DYNAMIC_SCREENER_REFRESH_SECONDS: "1800"
 
-          # 5-Minute 24/5 Strategy
+          # Fast 5-Minute 24/5 Strategy (15s real-time scanning)
           BAR_TIMEFRAME: "5Min"
           STRATEGY_MODE: "active_dual"
           LOOKBACK_DAYS: "35"
@@ -128,29 +128,14 @@ jobs:
           AI_MIN_SIZE_MULTIPLIER: "0.50"
           AI_MAX_SIZE_MULTIPLIER: "1.50"
 
-          # Workflow handles git commit/push cleanly below
+          # Auto-publish live dashboard updates every 2 minutes directly from main.py
           GITHUB_PAGES_ENABLED: "true"
-          GITHUB_PAGES_AUTO_PUSH: "false"
+          GITHUB_PAGES_AUTO_PUSH: "true"
+          GITHUB_PAGES_PUSH_INTERVAL_SECONDS: "120"
         run: |
           git config user.name "alpaca-paper-bot[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          for i in 1 2 3; do
-            echo "=== Autonomous Cycle $i / 3 ($(date -u +"%Y-%m-%d %H:%M:%S UTC")) ==="
-            python3 -u main.py --once || echo "::warning::Cycle $i encountered an error; continuing."
-
-            git add docs/status.json docs/trades.csv
-            if ! git diff --cached --quiet; then
-              TS=$(date -u +"%Y-%m-%d %H:%M:%S UTC")
-              git commit -m "chore(dashboard): update live paper results ($TS)"
-              git pull --rebase origin main || true
-              git push origin HEAD:main || echo "::warning::Push skipped on cycle $i"
-            fi
-
-            if [ "$i" -lt 3 ]; then
-              sleep 180
-            fi
-          done
+          python3 -u main.py --max-runtime-minutes 305
 
       - name: Save bot state & ML model cache
         if: always() && env.SECRETS_READY == 'true'

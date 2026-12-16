@@ -988,17 +988,25 @@ class AutonomousTradingBot:
         while not self._stop_requested and time.monotonic() < deadline:
             time.sleep(min(1.0, deadline - time.monotonic()))
 
-    def run_forever(self) -> None:
+    def run_forever(self, max_runtime_minutes: float = 0.0) -> None:
         """Run autonomously on a fast second-level schedule across Regular or 24/5 sessions."""
         signal.signal(signal.SIGINT, self.request_stop)
         signal.signal(signal.SIGTERM, self.request_stop)
+
+        deadline_mono = (
+            time.monotonic() + max_runtime_minutes * 60.0
+            if max_runtime_minutes > 0
+            else None
+        )
 
         mode_label = "24/5 (Overnight + Pre/After + Regular)" if self.config.allow_extended_hours else "Regular Hours Only"
         self.audit.log_info(
             f"Starting Alpaca Autonomous Paper-Trading Bot | mode={mode_label} | "
             f"strategy={self.strategy.name} | watchlist={','.join(self.config.watchlist)} | "
             f"scan_interval={self.config.poll_interval_seconds}s | "
-            f"bar_refresh={self.config.bar_refresh_seconds}s | endpoint={self.config.alpaca_base_url}"
+            f"bar_refresh={self.config.bar_refresh_seconds}s | "
+            f"max_runtime={f'{max_runtime_minutes:.0f}m' if max_runtime_minutes > 0 else 'unlimited'} | "
+            f"endpoint={self.config.alpaca_base_url}"
         )
 
         # Execute an initial cycle immediately on startup
@@ -1008,6 +1016,11 @@ class AutonomousTradingBot:
         schedule.every(self.config.poll_interval_seconds).seconds.do(self.run_cycle_safe)
 
         while not self._stop_requested:
+            if deadline_mono is not None and time.monotonic() >= deadline_mono:
+                self.audit.log_info(
+                    f"Reached max runtime ({max_runtime_minutes:.0f}m); exiting cleanly for next scheduled handoff."
+                )
+                break
             try:
                 clock = self.broker.get_clock()
                 session = determine_market_session(clock)
@@ -1019,6 +1032,8 @@ class AutonomousTradingBot:
                     )
                     # Sleep in bounded chunks (max 15 minutes) so weekend/overnight transitions wake promptly
                     sleep_chunk = min(seconds_to_open, 900.0)
+                    if deadline_mono is not None:
+                        sleep_chunk = min(sleep_chunk, max(1.0, deadline_mono - time.monotonic()))
                     self.audit.log_info(
                         f"Session {session.value} non-tradable. Sleeping {sleep_chunk / 60:.1f}m "
                         f"(next regular open: {clock.next_open.isoformat()})."
@@ -1045,6 +1060,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Run a single scan/execution cycle and exit immediately.",
     )
     parser.add_argument(
+        "--max-runtime-minutes",
+        type=float,
+        default=0.0,
+        help="Optional clean shutdown timer in minutes (0 = run indefinitely).",
+    )
+    parser.add_argument(
         "--env-file",
         type=str,
         default=None,
@@ -1066,7 +1087,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.once:
         bot.run_cycle()
     else:
-        bot.run_forever()
+        bot.run_forever(max_runtime_minutes=args.max_runtime_minutes)
     return 0
 
 
