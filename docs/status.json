@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:16:24Z",
+  "updated_at": "2026-12-16T09:18:27Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "ActiveIntradayDual_5M",
@@ -7,13 +7,13 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 24,
   "account": {
-    "equity": 100800.3,
+    "equity": 100859.54,
     "starting_daily_equity": 100920.51,
     "cash": 81010.74,
-    "buying_power": 181811.04,
-    "daily_pnl": -120.21,
-    "daily_pnl_pct": -0.12,
-    "unrealized_pnl": -5.91,
+    "buying_power": 181870.28,
+    "daily_pnl": -60.97,
+    "daily_pnl_pct": -0.06,
+    "unrealized_pnl": 53.32,
     "realized_pnl": 928.97,
     "circuit_breaker_triggered": false,
     "max_concurrent_positions": 5
@@ -44,27 +44,27 @@
     "summary": {
       "today_date": "2026-12-16",
       "today_realized_pnl": 928.97,
-      "today_unrealized_pnl": -5.91,
-      "today_total_pnl": 923.06,
+      "today_unrealized_pnl": 53.32,
+      "today_total_pnl": 982.29,
       "today_trades": 10,
       "today_wins": 5,
       "today_losses": 5,
       "mtd_key": "2026-12",
       "mtd_label": "Dec 2026",
       "mtd_realized_pnl": 928.97,
-      "mtd_total_pnl": 923.06,
+      "mtd_total_pnl": 982.29,
       "mtd_trades": 10,
       "mtd_wins": 5,
       "mtd_losses": 5,
       "ytd_key": "2026",
       "ytd_realized_pnl": 928.97,
-      "ytd_total_pnl": 923.06,
+      "ytd_total_pnl": 982.29,
       "ytd_trades": 10,
       "ytd_wins": 5,
       "ytd_losses": 5,
       "all_time_realized_pnl": 928.97,
-      "all_time_total_pnl": 923.06,
-      "open_unrealized_pnl": -5.91,
+      "all_time_total_pnl": 982.29,
+      "open_unrealized_pnl": 53.32,
       "closed_trades": 10,
       "wins": 5,
       "losses": 5,
@@ -98,16 +98,16 @@
         "losses": 5,
         "win_rate_pct": 50.0,
         "realized_pnl": 928.97,
-        "unrealized_pnl": -5.91,
-        "total_pnl": 923.06,
+        "unrealized_pnl": 53.32,
+        "total_pnl": 982.29,
         "cumulative_realized_pnl": 928.97,
         "notional": 107134.45,
         "best_trade_pnl": 956.45,
         "worst_trade_pnl": -68.48,
         "is_current": true,
         "starting_equity": 100920.51,
-        "ending_equity": 100800.3,
-        "equity_change": -120.21
+        "ending_equity": 100859.54,
+        "equity_change": -60.97
       }
     ],
     "weekly": [
@@ -119,8 +119,8 @@
         "losses": 5,
         "win_rate_pct": 50.0,
         "realized_pnl": 928.97,
-        "unrealized_pnl": -5.91,
-        "total_pnl": 923.06,
+        "unrealized_pnl": 53.32,
+        "total_pnl": 982.29,
         "cumulative_realized_pnl": 928.97,
         "notional": 107134.45,
         "best_trade_pnl": 956.45,
@@ -137,8 +137,8 @@
         "losses": 5,
         "win_rate_pct": 50.0,
         "realized_pnl": 928.97,
-        "unrealized_pnl": -5.91,
-        "total_pnl": 923.06,
+        "unrealized_pnl": 53.32,
+        "total_pnl": 982.29,
         "cumulative_realized_pnl": 928.97,
         "notional": 107134.45,
         "best_trade_pnl": 956.45,
@@ -155,8 +155,8 @@
         "losses": 5,
         "win_rate_pct": 50.0,
         "realized_pnl": 928.97,
-        "unrealized_pnl": -5.91,
-        "total_pnl": 923.06,
+        "unrealized_pnl": 53.32,
+        "total_pnl": 982.29,
         "cumulative_realized_pnl": 928.97,
         "notional": 107134.45,
         "best_trade_pnl": 956.45,
@@ -210,9 +210,9 @@
         "realized_pnl": 0.0,
         "open_qty": 1492.0,
         "open_entry_price": 6.77,
-        "open_current_price": 6.77,
-        "unrealized_pnl": 0.45,
-        "net_pnl": 0.45,
+        "open_current_price": 6.81,
+        "unrealized_pnl": 59.68,
+        "net_pnl": 59.68,
         "avg_entry_price": 6.77,
         "avg_exit_price": null,
         "notional_traded": 0.0,
@@ -392,16 +392,16 @@
       "symbol": "NVD",
       "qty": 1492.0,
       "entry_price": 6.77,
-      "current_price": 6.77,
-      "price_move": 0.0,
+      "current_price": 6.81,
+      "price_move": 0.04,
       "cost_basis": 10100.84,
-      "market_value": 10101.29,
+      "market_value": 10160.52,
       "stop_loss": 6.7,
       "take_profit": 6.88,
-      "unrealized_pnl": 0.45,
-      "unrealized_pnl_pct": 0.0,
+      "unrealized_pnl": 59.68,
+      "unrealized_pnl_pct": 0.59,
       "entry_time": "2026-12-16T05:20:36.922175+00:00",
-      "hold_duration": "3h 55m"
+      "hold_duration": "3h 57m"
     },
     {
       "symbol": "TSLQ",
@@ -416,7 +416,7 @@
       "unrealized_pnl": -6.36,
       "unrealized_pnl_pct": -0.07,
       "entry_time": "2026-12-16T09:00:06.856204+00:00",
-      "hold_duration": "16m"
+      "hold_duration": "18m"
     }
   ],
   "open_orders": [],
@@ -483,7 +483,7 @@
       "Reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=14.89 > prev=14.80, EMA9=14.82 > EMA21=14.80 > EMA100=14.87, RSI=60.4 in [50,68] | Approved 677 sh @ $14.89 | SL=$14.79, TP=$15.04 | Risk=$67.70 (0.07%, AI=0.91x), Alloc=$10,080.53 (9.99%) | AI APPROVED (0.91x size) | ML=41.5%, News=+0.45 (gemini), Combined=52.4%",
       "Notional ($)": "9694.64",
       "Price Move ($)": "-0.01",
-      "Hold Duration": "16m",
+      "Hold Duration": "18m",
       "Session": "PRE_MARKET",
       "tx_number": 15
     },
@@ -2744,9 +2744,183 @@
     {
       "t": "2026-12-16T09:15:42Z",
       "equity": 100800.3
+    },
+    {
+      "t": "2026-12-16T09:16:42Z",
+      "equity": 100800.6
+    },
+    {
+      "t": "2026-12-16T09:17:38Z",
+      "equity": 100814.78
+    },
+    {
+      "t": "2026-12-16T09:18:27Z",
+      "equity": 100859.54
     }
   ],
   "audit_events": [
+    {
+      "timestamp": "2026-12-16T09:18:27Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:18:11Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:17:54Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:17:38Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:17:17Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:16:59Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:16:42Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:16:26Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$100800.30 \u00b7 day_pnl=+923.06 \u00b7 month_pnl=+923.06 \u00b7 year_pnl=+923.06 \u00b7 all_time_realized=+928.97",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$100800.30",
+        "day_pnl": "+923.06",
+        "month_pnl": "+923.06",
+        "year_pnl": "+923.06",
+        "all_time_realized": "+928.97",
+        "open_unrealized": "-5.91",
+        "closed_trades": "10",
+        "win_rate": "50.0%",
+        "open_positions": "NVD(1492@$6.77->$6.77 +0.45), TSLQ(677@$14.32->$14.31 -6.36)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:16:26Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
     {
       "timestamp": "2026-12-16T09:16:24Z",
       "level": "INFO",
@@ -4186,119 +4360,6 @@
         "year_pnl": "-27.48",
         "reason": "Server-side bracket SL/TP fill"
       }
-    },
-    {
-      "timestamp": "2026-12-16T09:01:28Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=PRE_MARKET \u00b7 equity=$100838.87 \u00b7 day_pnl=+961.62 \u00b7 month_pnl=+961.62 \u00b7 year_pnl=+961.62 \u00b7 all_time_realized=-24.03",
-      "fields": {
-        "session": "PRE_MARKET",
-        "equity": "$100838.87",
-        "day_pnl": "+961.62",
-        "month_pnl": "+961.62",
-        "year_pnl": "+961.62",
-        "all_time_realized": "-24.03",
-        "open_unrealized": "+985.65",
-        "closed_trades": "8",
-        "win_rate": "50.0%",
-        "open_positions": "AMD(23@$429.15->$428.65 -11.50), NVD(1492@$6.77->$6.77 +0.00), SOXS(185@$44.83->$50.22 +997.15)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:01:28Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T09:01:26Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "TSLQ",
-      "summary": "Duplicate protection: pending order already exists for TSLQ",
-      "fields": {
-        "symbol": "TSLQ",
-        "reason": "Duplicate protection: pending order already exists for TSLQ"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:01:26Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SDOW",
-      "summary": "In uptrend (>EMA100 30.19) \u2014 waiting for dip (<=BB_low 30.38 & RSI<38) or momentum impulse (EMA9=30.80/EMA21=30.70, RSI=69.9, prev=30.88)",
-      "fields": {
-        "symbol": "SDOW",
-        "reason": "In uptrend (>EMA100 30.19) \u2014 waiting for dip (<=BB_low 30.38 & RSI<38) or momentum impulse (EMA9=30.80/EMA21=30.70, RSI=69.9, prev=30.88)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:01:26Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SPXS",
-      "summary": "In uptrend (>EMA100 31.68) \u2014 waiting for dip (<=BB_low 31.73 & RSI<38) or momentum impulse (EMA9=32.35/EMA21=32.20, RSI=73.5, prev=32.67)",
-      "fields": {
-        "symbol": "SPXS",
-        "reason": "In uptrend (>EMA100 31.68) \u2014 waiting for dip (<=BB_low 31.73 & RSI<38) or momentum impulse (EMA9=32.35/EMA21=32.20, RSI=73.5, prev=32.67)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:01:26Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SH",
-      "summary": "In uptrend (>EMA100 35.64) \u2014 waiting for dip (<=BB_low 35.74 & RSI<38) or momentum impulse (EMA9=35.90/EMA21=35.86, RSI=72.9, prev=35.93)",
-      "fields": {
-        "symbol": "SH",
-        "reason": "In uptrend (>EMA100 35.64) \u2014 waiting for dip (<=BB_low 35.74 & RSI<38) or momentum impulse (EMA9=35.90/EMA21=35.86, RSI=72.9, prev=35.93)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:01:26Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "PSQ",
-      "summary": "In uptrend (>EMA100 28.67) \u2014 waiting for dip (<=BB_low 28.66 & RSI<38) or momentum impulse (EMA9=28.85/EMA21=28.81, RSI=74.2, prev=28.87)",
-      "fields": {
-        "symbol": "PSQ",
-        "reason": "In uptrend (>EMA100 28.67) \u2014 waiting for dip (<=BB_low 28.66 & RSI<38) or momentum impulse (EMA9=28.85/EMA21=28.81, RSI=74.2, prev=28.87)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:01:26Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SQQQ",
-      "summary": "In uptrend (>EMA100 49.08) \u2014 waiting for dip (<=BB_low 48.81 & RSI<38) or momentum impulse (EMA9=50.05/EMA21=49.75, RSI=62.5, prev=50.68)",
-      "fields": {
-        "symbol": "SQQQ",
-        "reason": "In uptrend (>EMA100 49.08) \u2014 waiting for dip (<=BB_low 48.81 & RSI<38) or momentum impulse (EMA9=50.05/EMA21=49.75, RSI=62.5, prev=50.68)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:01:26Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SOXL",
-      "summary": "Entry rejected: below EMA(100) trend filter (30.42 <= 31.58)",
-      "fields": {
-        "symbol": "SOXL",
-        "reason": "Entry rejected: below EMA(100) trend filter (30.42 <= 31.58)"
-      }
     }
   ],
   "ai_engine": {
@@ -4330,10 +4391,115 @@
     },
     "stats": {
       "approvals": 0,
-      "vetoes": 1,
-      "total_evaluated": 1
+      "vetoes": 8,
+      "total_evaluated": 8
     },
     "recent_decisions": [
+      {
+        "timestamp": "2026-12-16T09:18:27.817248+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:18:11.263641+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:17:54.639869+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:17:37.964054+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:17:16.971399+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:16:59.534815+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:16:42.699859+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
       {
         "timestamp": "2026-12-16T09:16:24.278523+00:00",
         "symbol": "SOXS",
