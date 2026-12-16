@@ -707,5 +707,147 @@ class TestOvernightAnd24x5Trading:
         assert payload["session"] == "OVERNIGHT"
 
 
+class TestPnlBreakdownAndAuditExport:
+    """Verify Day/Month/Year/Symbol P&L rollups, profit-after-tx tracking, CSV migration, and audit log export."""
+
+    def test_multi_year_month_day_pnl_breakdown_and_profit_curve(self, tmp_path: Path) -> None:
+        from broker import AccountSnapshot, BrokerPosition
+        from publisher import GitHubPagesPublisher
+
+        cfg = make_test_config(
+            tmp_path,
+            alpaca_api_key="PK_SECRET_TEST_XYZ",
+            alpaca_secret_key="SK_SECRET_TEST_XYZ",
+        )
+        store = StateStore(cfg.state_db_path)
+        daily = store.init_or_get_daily_state("2026-12-16", 100_000.0)
+
+        # Write realistic multi-year / multi-month / multi-day closed trades
+        with cfg.trades_csv_path.open("w", newline="", encoding="utf-8") as fh:
+            writer = csv.writer(fh)
+            writer.writerow(
+                [
+                    "Time (UTC)", "Symbol", "Action", "Qty", "Entry Price", "Current Price",
+                    "Exit Price", "Stop Loss", "Take Profit", "Profit/Loss ($)", "Profit/Loss (%)",
+                    "Cumulative P&L ($)", "Status", "Order ID", "Reason",
+                ]
+            )
+            writer.writerow(
+                ["2025-11-10 15:00:00", "NVDA", "SELL", "10", "120.00", "130.00", "130.00", "", "", "+100.00", "+8.33%", "+100.00", "CLOSED", "ord-1", "TP hit"]
+            )
+            writer.writerow(
+                ["2026-11-20 15:00:00", "AAPL", "SELL", "10", "200.00", "195.00", "195.00", "", "", "-50.00", "-2.50%", "+50.00", "CLOSED", "ord-2", "SL hit"]
+            )
+            writer.writerow(
+                ["2026-12-15 16:00:00", "AMD", "SELL", "20", "100.00", "110.00", "110.00", "", "", "+200.00", "+10.00%", "+250.00", "CLOSED", "ord-3", "Mean reversion"]
+            )
+            writer.writerow(
+                ["2026-12-16 05:30:00", "TSLA", "SELL", "5", "300.00", "316.00", "316.00", "", "", "+80.00", "+5.33%", "+330.00", "CLOSED", "ord-4", "TP hit"]
+            )
+
+        cfg.audit_log_path.write_text(
+            "2026-12-16T05:30:00Z | INFO     | FILL_CONFIRMED | order_id=ord-4 | symbol=TSLA | side=sell | "
+            "entry_price=300.00 | exit_price=316.00 | realized_pnl=+80.00 | profit_after_tx=+330.00 | "
+            "reason=TP hit PK_SECRET_TEST_XYZ\n",
+            encoding="utf-8",
+        )
+
+        pub = GitHubPagesPublisher(cfg, docs_dir=cfg.github_pages_docs_dir, auto_push=False)
+        acct = AccountSnapshot(100_530.0, 90_000.0, 180_000.0, 100_000.0, "ACTIVE")
+        open_pos = {"AMD": BrokerPosition("AMD", 10.0, 110.0, 130.0, 1300.0, 200.0, 0.1818)}
+        payload = pub.publish(
+            account=acct,
+            daily_state=daily,
+            session_label="OVERNIGHT",
+            strategy_name="ActiveIntradayDual_5M",
+            positions=open_pos,
+            tracked_positions={},
+            open_orders=[],
+            live_prices={"AMD": 130.0},
+            state_store=store,
+        )
+
+        bd = payload["pnl_breakdown"]
+        s = bd["summary"]
+        assert s["today_realized_pnl"] == pytest.approx(80.0)
+        assert s["today_unrealized_pnl"] == pytest.approx(200.0)
+        assert s["today_total_pnl"] == pytest.approx(280.0)
+        assert s["mtd_realized_pnl"] == pytest.approx(280.0)
+        assert s["mtd_total_pnl"] == pytest.approx(480.0)
+        assert s["ytd_realized_pnl"] == pytest.approx(230.0)
+        assert s["all_time_realized_pnl"] == pytest.approx(330.0)
+        assert s["wins"] == 3 and s["losses"] == 1
+        assert s["win_rate_pct"] == pytest.approx(75.0)
+        assert s["profit_factor"] == pytest.approx(7.6)
+
+        assert [r["period"] for r in bd["yearly"]] == ["2025", "2026"]
+        assert bd["yearly"][0]["realized_pnl"] == pytest.approx(100.0)
+        assert bd["yearly"][1]["realized_pnl"] == pytest.approx(230.0)
+        assert bd["yearly"][1]["cumulative_realized_pnl"] == pytest.approx(330.0)
+        assert [r["period"] for r in bd["monthly"]] == ["2025-11", "2026-11", "2026-12"]
+
+        curve = bd["profit_curve"]
+        assert len(curve) == 5
+        assert [pt["cumulative_pnl"] for pt in curve] == [0.0, 100.0, 50.0, 250.0, 330.0]
+
+        amd_sym = next(r for r in bd["by_symbol"] if r["symbol"] == "AMD")
+        assert amd_sym["realized_pnl"] == pytest.approx(200.0)
+        assert amd_sym["unrealized_pnl"] == pytest.approx(200.0)
+        assert amd_sym["net_pnl"] == pytest.approx(400.0)
+
+        assert len(payload["audit_events"]) == 1
+        ev = payload["audit_events"][0]
+        assert ev["category"] == "FILL"
+        assert ev["symbol"] == "TSLA"
+        assert "PK_SECRET_TEST_XYZ" not in ev["summary"]
+        assert "[REDACTED]" in ev["summary"]
+
+    def test_csv_schema_migration_and_period_pnl_in_state_store(self, tmp_path: Path) -> None:
+        from broker import BrokerPosition
+        from logger import TRADES_CSV_HEADERS
+
+        cfg = make_test_config(tmp_path)
+        with cfg.trades_csv_path.open("w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(TRADES_CSV_HEADERS[:15])
+            w.writerow(
+                ["2026-12-16 05:29:37", "AMD", "BUY", "23", "425.00", "425.00", "", "420.00", "435.00", "+0.00", "+0.00%", "+0.00", "OPEN", "ord-amd", "Entry"]
+            )
+
+        audit = TradeAuditLogger(cfg, console=Console(file=io.StringIO()))
+        audit.refresh_csv_prices(
+            positions={"AMD": BrokerPosition("AMD", 46.0, 426.0, 430.0, 19780.0, 184.0, 0.0094)},
+            live_prices={"AMD": 430.0},
+        )
+
+        with cfg.trades_csv_path.open("r", newline="", encoding="utf-8") as fh:
+            reader = csv.DictReader(fh)
+            assert reader.fieldnames == TRADES_CSV_HEADERS
+            rows = list(reader)
+        assert len(rows) == 1
+        assert rows[0]["Qty"] == "46"
+        assert rows[0]["Notional ($)"] == "19596.00"
+        assert rows[0]["Price Move ($)"] == "+4.00"
+        assert rows[0]["Profit/Loss ($)"] == "+184.00"
+
+        store = StateStore(cfg.state_db_path)
+        for d, sym, entry, exit_p in [
+            ("2025-12-20", "NVDA", 100.0, 110.0),
+            ("2026-11-15", "MSFT", 200.0, 215.0),
+            ("2026-12-16", "TSLA", 300.0, 310.0),
+        ]:
+            store.upsert_open_position(
+                TrackedPosition(sym, 10.0, entry, f"{d}T14:00:00Z", None, None, None, None, "OPEN")
+            )
+            store.close_position(sym, exit_p, "TP", trading_date=d, exit_time=f"{d}T15:00:00Z")
+
+        summary = store.get_pnl_summary_by_period("2026-12-16")
+        assert summary["day"] == pytest.approx(100.0)
+        assert summary["month"] == pytest.approx(100.0)
+        assert summary["year"] == pytest.approx(250.0)
+        assert summary["all_time"] == pytest.approx(350.0)
+
+
+
 
 

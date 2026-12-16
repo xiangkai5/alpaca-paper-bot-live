@@ -200,6 +200,8 @@ class AutonomousTradingBot:
                     realized_pnl=realized,
                     reason=exit_reason,
                     entry_price=tracked.entry_price,
+                    entry_time=tracked.entry_time,
+                    period_pnl=self.state.get_pnl_summary_by_period(trading_date),
                 )
 
         # 2. Import or update any live Alpaca positions into SQLite
@@ -311,6 +313,7 @@ class AutonomousTradingBot:
                 order=exit_order,
                 snapshot=snapshot,
                 reason=f"[{session.value}] {reason}",
+                session=session.value,
             )
 
         # In Regular hours (market close) or immediate fill, mark closed now.
@@ -332,6 +335,9 @@ class AutonomousTradingBot:
                     realized_pnl=closed_pos.realized_pnl if closed_pos else None,
                     reason=reason,
                     entry_price=closed_pos.entry_price if closed_pos else pos.avg_entry_price,
+                    entry_time=closed_pos.entry_time if closed_pos else None,
+                    session=session.value,
+                    period_pnl=self.state.get_pnl_summary_by_period(trading_date),
                 )
         return True
 
@@ -630,6 +636,7 @@ class AutonomousTradingBot:
                     trade_plan=plan,
                     snapshot=dec.snapshot,
                     reason=f"[{session.value}] {dec.reason} | {assessment.reason}",
+                    session=session.value,
                 )
                 if order.status == "filled" and order.filled_avg_price is not None:
                     self.audit.log_fill_confirmation(
@@ -639,6 +646,7 @@ class AutonomousTradingBot:
                         fill_price=order.filled_avg_price,
                         order_id=order.order_id,
                         reason=f"[{session.value}] Immediate entry fill",
+                        session=session.value,
                     )
 
                 pending_buy_symbols.add(plan.symbol)
@@ -668,7 +676,10 @@ class AutonomousTradingBot:
 
         all_pending = pending_buy_symbols | {o.symbol for o in latest_orders if o.side == "buy"}
         self.audit.refresh_csv_prices(
-            latest_positions, live_price_map, pending_symbols=all_pending
+            latest_positions,
+            live_price_map,
+            pending_symbols=all_pending,
+            tracked_positions=tracked_positions,
         )
 
         _, latest_daily = self.risk_manager.evaluate_daily_circuit_breaker(
@@ -677,10 +688,11 @@ class AutonomousTradingBot:
             unrealized_pnl=sum(p.unrealized_pl for p in latest_positions.values()),
         )
 
+        had_trade_activity = bool(summary.entries_submitted or summary.exits_submitted)
+        published_payload: dict[str, Any] | None = None
         if self.publisher is not None:
             try:
-                had_trade_activity = bool(summary.entries_submitted or summary.exits_submitted)
-                self.publisher.publish(
+                published_payload = self.publisher.publish(
                     account=latest_account,
                     daily_state=latest_daily,
                     session_label=session.value,
@@ -690,9 +702,20 @@ class AutonomousTradingBot:
                     open_orders=latest_orders,
                     live_prices=live_price_map,
                     force_push=had_trade_activity,
+                    state_store=self.state,
                 )
             except Exception as exc:
                 self.audit.log_error(f"Dashboard publish error: {exc}", exc_info=True)
+
+        pnl_breakdown = published_payload.get("pnl_breakdown") if published_payload else None
+        if pnl_breakdown and (self.cycle_count == 1 or self.cycle_count % 20 == 0 or had_trade_activity):
+            self.audit.log_pnl_summary(
+                account=latest_account,
+                daily_state=latest_daily,
+                pnl_summary=pnl_breakdown.get("summary", {}),
+                positions=latest_positions,
+                session_label=session.value,
+            )
 
         self.audit.render_dashboard(
             account=latest_account,
@@ -704,6 +727,7 @@ class AutonomousTradingBot:
             decisions=decisions,
             cycle_number=self.cycle_count,
             session_label=session.value,
+            pnl_breakdown=pnl_breakdown,
         )
         return summary
 

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alpaca Autonomous Paper-Trading Desk — Live Results</title>
-  <meta name="description" content="Public real-time paper-trading performance ledger showing account equity, active positions, current prices, and trade-by-trade profit and loss." />
+  <title>Alpaca Autonomous Paper-Trading Desk — Live P&amp;L &amp; Audit Ledger</title>
+  <meta name="description" content="Real-time paper-trading performance ledger with Day, Month, Year, and per-ticker profit breakdowns, transaction-by-transaction cumulative P&L, entry/exit tracking, and live audit log." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -13,28 +13,53 @@
 <body>
   <main class="page-shell">
     <header class="topbar">
-      <div>
+      <div class="brand-block">
         <h1 class="brand-title">Autonomous Paper-Trading Desk</h1>
         <div class="brand-meta">
           <span class="tag tag-paper">Paper Trading Only</span>
           <span class="tag tag-session" id="session-badge">Loading…</span>
+          <span class="tag tag-active" id="guard-badge">Guardrails Active</span>
+          <span class="meta-sep" aria-hidden="true">·</span>
           <span id="strategy-meta">Connecting to live feed…</span>
         </div>
       </div>
 
       <div class="topbar-actions">
+        <div class="tz-toggle" role="group" aria-label="Display timezone">
+          <button type="button" class="tz-btn active" id="tz-local-btn" data-tz="LOCAL" title="Display timestamps in your local browser timezone">Local Time</button>
+          <button type="button" class="tz-btn" id="tz-utc-btn" data-tz="UTC" title="Display timestamps in UTC">UTC</button>
+        </div>
         <span class="refresh-meta" id="updated-at">—</span>
-        <span class="refresh-meta" id="refresh-countdown">Auto-refresh 30s</span>
+        <span class="refresh-meta" id="refresh-countdown">Auto 30s</span>
         <button type="button" class="btn" id="refresh-btn">Refresh</button>
-        <a href="./trades.csv" download="trades.csv" class="btn btn-primary" id="download-csv-btn">Download Excel CSV</a>
+        <a href="./trades.csv" download="trades.csv" class="btn btn-primary" id="download-csv-btn">Export Excel CSV</a>
       </div>
     </header>
 
-    <section class="kpi-grid" aria-label="Account Summary">
+    <!-- Primary KPI Strip: Equity + Day / Month / Year / Open Exposure -->
+    <section class="kpi-grid" aria-label="Account and Period Profit Summary">
       <article class="kpi-card">
         <div class="kpi-label">Paper Equity</div>
         <div class="kpi-value" id="kpi-equity">—</div>
-        <div class="kpi-sub" id="kpi-daily-sub">Daily: —</div>
+        <div class="kpi-sub" id="kpi-cash-sub">Cash: — · BP: —</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-label">Today's Profit <span class="kpi-period-tag" id="kpi-day-tag">Day</span></div>
+        <div class="kpi-value" id="kpi-day-pnl">—</div>
+        <div class="kpi-sub" id="kpi-day-sub">Realized: — · Open: —</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-label">This Month <span class="kpi-period-tag" id="kpi-month-tag">MTD</span></div>
+        <div class="kpi-value" id="kpi-month-pnl">—</div>
+        <div class="kpi-sub" id="kpi-month-sub">Realized: — · 0 trades</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-label">This Year &amp; All-Time <span class="kpi-period-tag" id="kpi-year-tag">YTD</span></div>
+        <div class="kpi-value" id="kpi-year-pnl">—</div>
+        <div class="kpi-sub" id="kpi-year-sub">All-Time Realized: —</div>
       </article>
 
       <article class="kpi-card">
@@ -42,34 +67,89 @@
         <div class="kpi-value" id="kpi-unrealized">—</div>
         <div class="kpi-sub" id="kpi-open-count">0 / 5 open slots</div>
       </article>
-
-      <article class="kpi-card">
-        <div class="kpi-label">Realized P&amp;L (Closed)</div>
-        <div class="kpi-value" id="kpi-realized">—</div>
-        <div class="kpi-sub" id="kpi-winrate">0 closed trades</div>
-      </article>
-
-      <article class="kpi-card">
-        <div class="kpi-label">Buying Power &amp; Risk</div>
-        <div class="kpi-value" id="kpi-buying-power">—</div>
-        <div class="kpi-sub" id="kpi-guard-status">Checking guardrails…</div>
-      </article>
     </section>
 
-    <section class="section-card" aria-label="Equity Curve">
+    <!-- Profit Breakdown by Day / Month / Year / Week / Symbol -->
+    <section class="section-card" aria-label="Profit Breakdown by Timeframe and Ticker">
       <div class="section-head">
-        <h2 class="section-title">Paper Equity Curve</h2>
-        <span class="section-caption">Live snapshots · Updated automatically by bot</span>
+        <div>
+          <h2 class="section-title">Profit Breakdown (Day · Month · Year · Ticker)</h2>
+          <span class="section-caption" id="breakdown-caption">Realized + live unrealized P&amp;L rolled up by period</span>
+        </div>
+        <div class="filter-group" id="period-tabs" role="tablist" aria-label="Profit breakdown timeframe">
+          <button type="button" class="filter-btn active" data-period="daily" role="tab" aria-selected="true">By Day</button>
+          <button type="button" class="filter-btn" data-period="monthly" role="tab" aria-selected="false">By Month</button>
+          <button type="button" class="filter-btn" data-period="yearly" role="tab" aria-selected="false">By Year</button>
+          <button type="button" class="filter-btn" data-period="weekly" role="tab" aria-selected="false">By Week</button>
+          <button type="button" class="filter-btn" data-period="by_symbol" role="tab" aria-selected="false">By Ticker</button>
+        </div>
+      </div>
+
+      <div class="breakdown-body">
+        <div class="bar-chart-wrap" id="period-chart-container">
+          <div class="empty-row">Loading profit breakdown…</div>
+        </div>
+
+        <div class="table-scroll">
+          <table id="period-table">
+            <thead id="period-thead">
+              <tr>
+                <th>Period</th>
+                <th class="num">Closed Trades</th>
+                <th class="num">W / L</th>
+                <th class="num">Win Rate</th>
+                <th class="num">Best Trade</th>
+                <th class="num">Worst Trade</th>
+                <th class="num">Realized P&amp;L</th>
+                <th class="num">Open Unrealized</th>
+                <th class="num">Total Period P&amp;L</th>
+                <th class="num">Cumulative Realized</th>
+              </tr>
+            </thead>
+            <tbody id="period-tbody">
+              <tr><td colspan="10" class="empty-row">Loading breakdown…</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="metrics-strip" id="trade-quality-strip" aria-label="Trade Quality Metrics">
+          <div class="metric-item"><span class="metric-k">Win Rate</span><span class="metric-v" id="stat-winrate">—</span></div>
+          <div class="metric-item"><span class="metric-k">Profit Factor</span><span class="metric-v" id="stat-pf">—</span></div>
+          <div class="metric-item"><span class="metric-k">Avg Win</span><span class="metric-v num-pos" id="stat-avg-win">—</span></div>
+          <div class="metric-item"><span class="metric-k">Avg Loss</span><span class="metric-v num-neg" id="stat-avg-loss">—</span></div>
+          <div class="metric-item"><span class="metric-k">Avg / Trade</span><span class="metric-v" id="stat-avg-trade">—</span></div>
+          <div class="metric-item"><span class="metric-k">Best Trade</span><span class="metric-v num-pos" id="stat-best">—</span></div>
+          <div class="metric-item"><span class="metric-k">Worst Trade</span><span class="metric-v num-neg" id="stat-worst">—</span></div>
+          <div class="metric-item"><span class="metric-k">Closed Volume</span><span class="metric-v" id="stat-volume">—</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual Interactive Chart: Equity Curve / Cumulative Profit After Each Transaction -->
+    <section class="section-card" aria-label="Performance Curve">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="chart-heading">Paper Equity Curve</h2>
+          <span class="section-caption" id="chart-caption">Hover over any point to inspect exact values</span>
+        </div>
+        <div class="filter-group" id="chart-mode-tabs" role="tablist" aria-label="Chart mode">
+          <button type="button" class="filter-btn active" data-chart="equity" role="tab" aria-selected="true">Equity Curve</button>
+          <button type="button" class="filter-btn" data-chart="profit" role="tab" aria-selected="false">Cumulative Profit / Trade</button>
+        </div>
       </div>
       <div class="chart-wrap" id="equity-chart-container">
-        <div class="empty-row">Loading equity history…</div>
+        <div class="empty-row">Loading chart data…</div>
       </div>
     </section>
 
+    <!-- Active Open Positions + Open Orders -->
     <section class="section-card" aria-label="Active Open Positions">
       <div class="section-head">
-        <h2 class="section-title">Active Open Positions</h2>
-        <span class="section-caption" id="positions-caption">0 active positions</span>
+        <div>
+          <h2 class="section-title">Active Open Positions</h2>
+          <span class="section-caption" id="positions-caption">0 active positions</span>
+        </div>
+        <span class="section-caption" id="positions-exposure-caption">Total Exposure: —</span>
       </div>
       <div class="table-scroll">
         <table>
@@ -77,67 +157,123 @@
             <tr>
               <th>Symbol</th>
               <th class="num">Qty</th>
-              <th class="num">Entry</th>
+              <th class="num">Entry Price</th>
               <th class="num">Current Price</th>
-              <th class="num">Value</th>
+              <th class="num">Move / Share</th>
+              <th class="num">Cost → Value</th>
               <th class="num">Stop Loss</th>
               <th class="num">Take Profit</th>
               <th>SL ↔ TP Range</th>
+              <th class="num">Hold</th>
               <th class="num">Unrealized P&amp;L</th>
             </tr>
           </thead>
           <tbody id="positions-body">
-            <tr><td colspan="9" class="empty-row">Loading positions…</td></tr>
+            <tr><td colspan="11" class="empty-row">Loading positions…</td></tr>
           </tbody>
         </table>
       </div>
+
+      <div class="subtable-wrap" id="open-orders-section" hidden>
+        <div class="subtable-head">
+          <span class="subtable-title">Resting Open Orders</span>
+          <span class="section-caption" id="orders-caption">0 open orders</span>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Symbol</th>
+                <th>Side</th>
+                <th class="num">Qty</th>
+                <th>Type</th>
+                <th class="num">Limit Price</th>
+                <th class="num">Stop Price</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="orders-body"></tbody>
+          </table>
+        </div>
+      </div>
     </section>
 
-    <section class="section-card" aria-label="Trade Ledger">
+    <!-- Transaction-by-Transaction Ledger (Profit After Each Transaction) -->
+    <section class="section-card" aria-label="Transaction History and Profit After Each Trade">
       <div class="section-head">
         <div>
-          <h2 class="section-title">Trade History &amp; Profit / Loss Ledger</h2>
-          <span class="section-caption" id="trades-caption">Loading ledger…</span>
+          <h2 class="section-title">Transaction Ledger &amp; Profit After Each Trade</h2>
+          <span class="section-caption" id="trades-caption">Click any row to expand full entry/exit, stop-loss, notional, and strategy details</span>
         </div>
         <div class="ledger-controls">
-          <div class="filter-group" role="tablist" aria-label="Filter trades">
+          <div class="filter-group" id="trade-filter-tabs" role="tablist" aria-label="Filter transactions">
             <button type="button" class="filter-btn active" data-filter="ALL">All</button>
-            <button type="button" class="filter-btn" data-filter="OPEN">Open</button>
             <button type="button" class="filter-btn" data-filter="CLOSED">Closed</button>
+            <button type="button" class="filter-btn" data-filter="OPEN">Open</button>
+            <button type="button" class="filter-btn" data-filter="WINS">Wins</button>
+            <button type="button" class="filter-btn" data-filter="LOSSES">Losses</button>
           </div>
-          <input type="search" id="trade-search" class="search-input" placeholder="Filter ticker or reason…" aria-label="Filter trades" />
+          <input type="search" id="trade-search" class="search-input" placeholder="Search ticker or reason…" aria-label="Filter trades" />
         </div>
       </div>
       <div class="table-scroll">
         <table>
           <thead>
             <tr>
-              <th>Time (UTC)</th>
+              <th class="num">#</th>
+              <th id="th-time-col">Time</th>
               <th>Symbol</th>
               <th>Action</th>
               <th class="num">Qty</th>
-              <th class="num">Entry</th>
-              <th class="num">Current Price</th>
-              <th class="num">Exit</th>
-              <th class="num">P&amp;L ($)</th>
-              <th class="num">P&amp;L (%)</th>
-              <th class="num">Cumul. P&amp;L ($)</th>
+              <th class="num">Entry Price</th>
+              <th class="num">Current / Exit</th>
+              <th class="num">Move</th>
+              <th class="num">Notional</th>
+              <th class="num">Trade P&amp;L ($)</th>
+              <th class="num">Trade P&amp;L (%)</th>
+              <th class="num">Profit After Tx</th>
+              <th class="num">Hold</th>
               <th>Status</th>
-              <th>Reason</th>
             </tr>
           </thead>
           <tbody id="trades-body">
-            <tr><td colspan="12" class="empty-row">Loading trade ledger…</td></tr>
+            <tr><td colspan="14" class="empty-row">Loading transaction ledger…</td></tr>
           </tbody>
         </table>
+      </div>
+    </section>
+
+    <!-- Live Detailed Audit Log Viewer -->
+    <section class="section-card" aria-label="Live Detailed Audit Log">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Detailed Live Audit Log</h2>
+          <span class="section-caption" id="audit-caption">Structured execution, fill, P&amp;L snapshot, and strategy decision trail</span>
+        </div>
+        <div class="ledger-controls">
+          <div class="filter-group" id="audit-filter-tabs" role="tablist" aria-label="Filter audit events">
+            <button type="button" class="filter-btn active" data-audit="ALL">All</button>
+            <button type="button" class="filter-btn" data-audit="TRADES">Fills &amp; Orders</button>
+            <button type="button" class="filter-btn" data-audit="PNL">P&amp;L Snapshots</button>
+            <button type="button" class="filter-btn" data-audit="DECISIONS">Strategy / Risk</button>
+            <button type="button" class="filter-btn" data-audit="SYSTEM">System</button>
+          </div>
+          <input type="search" id="audit-search" class="search-input" placeholder="Filter audit log…" aria-label="Filter audit events" />
+        </div>
+      </div>
+      <div class="audit-list" id="audit-list">
+        <div class="empty-row">Loading audit log…</div>
       </div>
     </section>
 
     <footer class="footer-note">
       <span>Simulated Paper Trading via Alpaca Paper API — Not financial advice.</span>
-      <span>Sanitized public feed · Zero credentials exposed</span>
+      <span>Sanitized public feed · Zero credentials or secrets exposed</span>
     </footer>
   </main>
+
+  <div class="chart-tooltip" id="chart-tooltip" role="tooltip" hidden></div>
 
   <script src="./app.js"></script>
 </body>

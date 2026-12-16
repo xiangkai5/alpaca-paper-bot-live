@@ -92,6 +92,37 @@ class OrderRecord:
     updated_at: str = ""
 
 
+@dataclass
+class ClosedTradeRecord:
+    id: int
+    trading_date: str
+    symbol: str
+    qty: float
+    entry_price: float
+    exit_price: float
+    realized_pnl: float
+    exit_reason: str | None
+    entry_order_id: str | None
+    closed_at: str
+
+    @property
+    def notional(self) -> float:
+        return round(self.entry_price * self.qty, 2)
+
+    @property
+    def proceeds(self) -> float:
+        return round(self.exit_price * self.qty, 2)
+
+    @property
+    def price_move(self) -> float:
+        return round(self.exit_price - self.entry_price, 4)
+
+    @property
+    def pnl_pct(self) -> float:
+        cost = self.entry_price * self.qty
+        return round((self.realized_pnl / cost) * 100.0, 2) if cost > 0 else 0.0
+
+
 class StateStore:
     """Thread-safe SQLite state ledger for the autonomous paper-trading bot."""
 
@@ -293,6 +324,73 @@ class StateStore:
                 (trading_date,),
             ).fetchone()
         return float(row["total"]) if row is not None else 0.0
+
+    def get_total_realized_pnl(self) -> float:
+        with self._connect() as conn:
+            row = conn.execute(
+                "SELECT COALESCE(SUM(realized_pnl), 0.0) AS total FROM closed_trades"
+            ).fetchone()
+        return float(row["total"]) if row is not None else 0.0
+
+    def get_closed_trades(self) -> list[ClosedTradeRecord]:
+        """Return all closed trades in chronological order."""
+        with self._connect() as conn:
+            rows = conn.execute(
+                "SELECT * FROM closed_trades ORDER BY closed_at ASC, id ASC"
+            ).fetchall()
+        return [
+            ClosedTradeRecord(
+                id=int(r["id"]),
+                trading_date=r["trading_date"],
+                symbol=r["symbol"],
+                qty=float(r["qty"]),
+                entry_price=float(r["entry_price"]),
+                exit_price=float(r["exit_price"]),
+                realized_pnl=float(r["realized_pnl"]),
+                exit_reason=r["exit_reason"],
+                entry_order_id=r["entry_order_id"],
+                closed_at=r["closed_at"],
+            )
+            for r in rows
+        ]
+
+    def get_daily_metrics_history(self) -> list[DailyState]:
+        """Return all stored daily metrics ordered chronologically by trading_date."""
+        with self._connect() as conn:
+            rows = conn.execute(
+                "SELECT * FROM daily_metrics ORDER BY trading_date ASC"
+            ).fetchall()
+        return [self._row_to_daily_state(r) for r in rows]
+
+    def get_pnl_summary_by_period(
+        self, reference_date: str | None = None
+    ) -> dict[str, float]:
+        """Compute realized P&L totals for Day, Month, Year, and All-Time."""
+        ref = reference_date or current_trading_date_et()
+        month_prefix = ref[:7]
+        year_prefix = ref[:4]
+        with self._connect() as conn:
+            day_val = conn.execute(
+                "SELECT COALESCE(SUM(realized_pnl), 0.0) AS total FROM closed_trades WHERE trading_date = ?",
+                (ref,),
+            ).fetchone()["total"]
+            month_val = conn.execute(
+                "SELECT COALESCE(SUM(realized_pnl), 0.0) AS total FROM closed_trades WHERE trading_date LIKE ?",
+                (f"{month_prefix}%",),
+            ).fetchone()["total"]
+            year_val = conn.execute(
+                "SELECT COALESCE(SUM(realized_pnl), 0.0) AS total FROM closed_trades WHERE trading_date LIKE ?",
+                (f"{year_prefix}%",),
+            ).fetchone()["total"]
+            all_val = conn.execute(
+                "SELECT COALESCE(SUM(realized_pnl), 0.0) AS total FROM closed_trades"
+            ).fetchone()["total"]
+        return {
+            "day": round(float(day_val), 2),
+            "month": round(float(month_val), 2),
+            "year": round(float(year_val), 2),
+            "all_time": round(float(all_val), 2),
+        }
 
     # ------------------------------------------------------------------
     # Position Ledger
