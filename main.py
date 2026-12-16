@@ -765,15 +765,18 @@ class AutonomousTradingBot:
         tracked_positions = self.state.get_open_positions()
 
         live_price_map: dict[str, float] = {}
+        # Lowest priority: last historical bar close (can be stale during overnight/pre-market)
         for dec in decisions:
             if dec.snapshot and dec.snapshot.close > 0:
                 live_price_map[dec.symbol] = dec.snapshot.close
+        # Higher priority: Alpaca's live broker mark-to-market price for open positions
+        for sym, pos in latest_positions.items():
+            if pos.current_price > 0:
+                live_price_map[sym] = pos.current_price
+        # Highest priority: fresh real-time snapshot quote when available
         for sym, snap in live_snaps.items():
             if snap and snap.price > 0:
                 live_price_map[sym] = snap.price
-        for sym, pos in latest_positions.items():
-            if sym not in live_price_map and pos.current_price > 0:
-                live_price_map[sym] = pos.current_price
 
         all_pending = pending_buy_symbols | {o.symbol for o in latest_orders if o.side == "buy"}
         self.audit.refresh_csv_prices(
