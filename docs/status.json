@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:56:18Z",
+  "updated_at": "2026-12-16T23:58:30Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,15 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-16T23:56:20Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-16T23:55:05Z",
       "level": "INFO",
       "category": "PNL",
@@ -6242,18 +6251,6 @@
       "fields": {
         "symbol": "PLTR",
         "reason": "In uptrend (>EMA100 181.14) \u2014 waiting for dip (<=BB_low 182.41 & RSI<42) or momentum impulse (EMA9=183.14/EMA21=182.87, RSI=52.2, prev=183.50)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T22:35:11Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "GOOGL",
-      "summary": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76",
-      "fields": {
-        "symbol": "GOOGL",
-        "reason": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76"
       }
     }
   ],
