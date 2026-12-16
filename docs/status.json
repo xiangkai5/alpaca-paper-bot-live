@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:26:08Z",
+  "updated_at": "2026-12-16T23:28:17Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,15 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-16T23:26:09Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-16T23:24:16Z",
       "level": "INFO",
       "category": "PNL",
@@ -6239,18 +6248,6 @@
       "fields": {
         "symbol": "RKLB",
         "reason": "Entry rejected: below EMA(100) trend filter (53.76 <= 53.82)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:25:24Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "PLTR",
-      "summary": "In uptrend (>EMA100 180.29) \u2014 waiting for dip (<=BB_low 178.71 & RSI<42) or momentum impulse (EMA9=182.41/EMA21=181.57, RSI=64.4, prev=182.80)",
-      "fields": {
-        "symbol": "PLTR",
-        "reason": "In uptrend (>EMA100 180.29) \u2014 waiting for dip (<=BB_low 178.71 & RSI<42) or momentum impulse (EMA9=182.41/EMA21=181.57, RSI=64.4, prev=182.80)"
       }
     }
   ],
