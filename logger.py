@@ -145,6 +145,8 @@ def parse_audit_log_events(
             "CIRCUIT_BREAKER_TRIGGERED": "BREAKER",
             "REJECTED_STRATEGY": "STRATEGY",
             "REJECTED_RISK": "RISK",
+            "REJECTED_AI": "RISK",
+            "AI_DECISION": "RISK",
             "SCAN_CYCLE": "CYCLE",
         }
         category = known_prefixes.get(event_type, "SYSTEM")
@@ -154,7 +156,8 @@ def parse_audit_log_events(
         else:
             event_label = event_type
             summary = (
-                fields.get("reason")
+                fields.get("summary")
+                or fields.get("reason")
                 or " · ".join(free_notes)
                 or " · ".join(f"{k}={v}" for k, v in list(fields.items())[:6])
             )
@@ -416,6 +419,33 @@ class TradeAuditLogger:
         # Record rejections in audit log only (keep trades.csv clean for actual trades & P&L)
         event_type = f"REJECTED_{stage.upper()}"
         self.logger.info("%s | symbol=%s | reason=%s", event_type, symbol, reason)
+
+    def log_ai_decision(self, ai_decision: Any) -> None:
+        """Log structured Hybrid AI gatekeeper verdict (Local ML + LLM News + Size Multiplier)."""
+        ml_str = (
+            f"{ai_decision.ml_probability * 100:.1f}%"
+            if ai_decision.ml_probability is not None
+            else "warming_up"
+        )
+        sent_str = (
+            f"{ai_decision.sentiment_score:+.2f}"
+            if ai_decision.sentiment_score is not None
+            else "n/a"
+        )
+        verdict = "APPROVED" if ai_decision.approved else "VETOED"
+        self.logger.info(
+            "AI_DECISION | symbol=%s | verdict=%s | size_mult=%.2fx | ml_prob=%s | "
+            "news_sent=%s | combined=%.1f%% | provider=%s | headlines=%d | summary=%s",
+            ai_decision.symbol,
+            verdict,
+            ai_decision.size_multiplier,
+            ml_str,
+            sent_str,
+            ai_decision.combined_score * 100.0,
+            ai_decision.llm_provider,
+            ai_decision.headlines_count,
+            ai_decision.news_summary or ai_decision.reason,
+        )
 
     def log_order_submitted(
         self,

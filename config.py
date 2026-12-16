@@ -92,6 +92,25 @@ class BotConfig:
     github_pages_push_interval_seconds: int = 120
     github_pages_docs_dir: Path = Path("docs")
 
+    # Hybrid AI Gatekeeper (Local ML confidence + LLM news/sentiment + dynamic sizing)
+    ai_enabled: bool = False
+    ai_ml_enabled: bool = True
+    ai_ml_min_confidence: float = 0.48
+    ai_min_combined_score: float = 0.50
+    ai_ml_retrain_hours: float = 6.0
+    ai_model_path: Path = Path("ai_model.joblib")
+    ai_llm_enabled: bool = True
+    ai_llm_provider: str = "auto"  # "auto", "gemini", "openai", "lexicon"
+    ai_gemini_model: str = "gemini-2.5-flash"
+    ai_openai_model: str = "gpt-4o-mini"
+    ai_llm_veto_threshold: float = -0.45
+    ai_news_cache_seconds: int = 900
+    ai_llm_timeout_seconds: float = 12.0
+    ai_min_size_multiplier: float = 0.50
+    ai_max_size_multiplier: float = 1.35
+    gemini_api_key: str = ""
+    openai_api_key: str = ""
+
     def __post_init__(self) -> None:
         normalized_url = self.alpaca_base_url.strip().rstrip("/")
         object.__setattr__(self, "alpaca_base_url", normalized_url)
@@ -102,6 +121,8 @@ class BotConfig:
         object.__setattr__(self, "audit_log_path", Path(self.audit_log_path))
         object.__setattr__(self, "trades_csv_path", Path(self.trades_csv_path))
         object.__setattr__(self, "github_pages_docs_dir", Path(self.github_pages_docs_dir))
+        object.__setattr__(self, "ai_model_path", Path(self.ai_model_path))
+        object.__setattr__(self, "ai_llm_provider", self.ai_llm_provider.strip().lower())
 
         # Strict paper-only guardrail
         if self.alpaca_base_url != PAPER_TRADING_BASE_URL:
@@ -141,6 +162,12 @@ class BotConfig:
             raise ValueError("BAR_REFRESH_SECONDS must be at least 10.")
         if not (0.0 <= self.extended_hours_limit_slippage_pct <= 0.05):
             raise ValueError("EXTENDED_HOURS_LIMIT_SLIPPAGE_PCT must be between 0 and 0.05.")
+        if self.ai_llm_provider not in {"auto", "gemini", "openai", "lexicon"}:
+            raise ValueError("AI_LLM_PROVIDER must be one of auto, gemini, openai, lexicon.")
+        if not (0.0 <= self.ai_ml_min_confidence <= 1.0):
+            raise ValueError("AI_ML_MIN_CONFIDENCE must be between 0 and 1.")
+        if not (0.1 <= self.ai_min_size_multiplier <= self.ai_max_size_multiplier <= 2.0):
+            raise ValueError("AI size multipliers must satisfy 0.1 <= min <= max <= 2.0.")
 
     def validate_credentials(self) -> None:
         """Ensure real API keys are present before initiating live network calls."""
@@ -213,4 +240,21 @@ class BotConfig:
                 os.getenv("GITHUB_PAGES_PUSH_INTERVAL_SECONDS", "120")
             ),
             github_pages_docs_dir=Path(os.getenv("GITHUB_PAGES_DOCS_DIR", "docs")),
+            ai_enabled=_parse_bool(os.getenv("AI_ENABLED"), True),
+            ai_ml_enabled=_parse_bool(os.getenv("AI_ML_ENABLED"), True),
+            ai_ml_min_confidence=float(os.getenv("AI_ML_MIN_CONFIDENCE", "0.48")),
+            ai_min_combined_score=float(os.getenv("AI_MIN_COMBINED_SCORE", "0.50")),
+            ai_ml_retrain_hours=float(os.getenv("AI_ML_RETRAIN_HOURS", "6.0")),
+            ai_model_path=Path(os.getenv("AI_MODEL_PATH", "ai_model.joblib")),
+            ai_llm_enabled=_parse_bool(os.getenv("AI_LLM_ENABLED"), True),
+            ai_llm_provider=os.getenv("AI_LLM_PROVIDER", "auto"),
+            ai_gemini_model=os.getenv("AI_GEMINI_MODEL", "gemini-2.5-flash"),
+            ai_openai_model=os.getenv("AI_OPENAI_MODEL", "gpt-4o-mini"),
+            ai_llm_veto_threshold=float(os.getenv("AI_LLM_VETO_THRESHOLD", "-0.45")),
+            ai_news_cache_seconds=int(os.getenv("AI_NEWS_CACHE_SECONDS", "900")),
+            ai_llm_timeout_seconds=float(os.getenv("AI_LLM_TIMEOUT_SECONDS", "12.0")),
+            ai_min_size_multiplier=float(os.getenv("AI_MIN_SIZE_MULTIPLIER", "0.50")),
+            ai_max_size_multiplier=float(os.getenv("AI_MAX_SIZE_MULTIPLIER", "1.35")),
+            gemini_api_key=os.getenv("GEMINI_API_KEY", "").strip(),
+            openai_api_key=os.getenv("OPENAI_API_KEY", "").strip(),
         )

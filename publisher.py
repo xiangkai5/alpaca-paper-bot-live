@@ -487,7 +487,12 @@ class GitHubPagesPublisher:
         """Ensure no configured API secrets can ever appear inside exported audit strings."""
         secrets = [
             s
-            for s in (self.config.alpaca_api_key.strip(), self.config.alpaca_secret_key.strip())
+            for s in (
+                self.config.alpaca_api_key.strip(),
+                self.config.alpaca_secret_key.strip(),
+                self.config.gemini_api_key.strip(),
+                self.config.openai_api_key.strip(),
+            )
             if len(s) >= 6
         ]
         if not secrets:
@@ -523,6 +528,7 @@ class GitHubPagesPublisher:
         live_prices: Mapping[str, float] | None = None,
         force_push: bool = False,
         state_store: StateStore | None = None,
+        ai_status: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         """Write sanitized `docs/status.json` and `docs/trades.csv`, then push if enabled."""
         now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -675,6 +681,7 @@ class GitHubPagesPublisher:
             "trades": list(reversed(enriched_trades[-250:])),
             "equity_history": history,
             "audit_events": audit_events,
+            "ai_engine": ai_status,
         }
 
         tmp_json = self.status_json_path.with_suffix(".json.tmp")

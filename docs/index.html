@@ -244,12 +244,55 @@
       </div>
     </section>
 
+    <!-- Hybrid AI Gatekeeper (Local ML + LLM News Sentiment & Position Sizer) -->
+    <section class="section-card" id="ai-section" aria-label="Hybrid AI Gatekeeper">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Hybrid AI Gatekeeper &amp; Position Sizer</h2>
+          <span class="section-caption" id="ai-caption">Local ML confidence model (0 tokens) + LLM news/sentiment check on BUY triggers</span>
+        </div>
+        <span class="tag tag-active" id="ai-status-badge">AI Loading…</span>
+      </div>
+
+      <div class="metrics-strip" id="ai-metrics-strip" aria-label="AI Engine Telemetry">
+        <div class="metric-item"><span class="metric-k">ML Model</span><span class="metric-v" id="ai-ml-status">—</span></div>
+        <div class="metric-item"><span class="metric-k">ML Out-of-Sample Acc</span><span class="metric-v" id="ai-ml-acc">—</span></div>
+        <div class="metric-item"><span class="metric-k">ML Validation AUC</span><span class="metric-v" id="ai-ml-auc">—</span></div>
+        <div class="metric-item"><span class="metric-k">Training Samples</span><span class="metric-v" id="ai-ml-samples">—</span></div>
+        <div class="metric-item"><span class="metric-k">News / LLM Gate</span><span class="metric-v" id="ai-llm-provider">—</span></div>
+        <div class="metric-item"><span class="metric-k">Size Range</span><span class="metric-v" id="ai-size-range">—</span></div>
+        <div class="metric-item"><span class="metric-k">Approved</span><span class="metric-v num-pos" id="ai-approved-count">0</span></div>
+        <div class="metric-item"><span class="metric-k">Vetoed</span><span class="metric-v num-neg" id="ai-vetoed-count">0</span></div>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Symbol</th>
+              <th>Verdict</th>
+              <th class="num">ML Prob</th>
+              <th class="num">News Sentiment</th>
+              <th class="num">Combined</th>
+              <th class="num">Size Mult</th>
+              <th>Provider</th>
+              <th>AI Rationale</th>
+            </tr>
+          </thead>
+          <tbody id="ai-decisions-body">
+            <tr><td colspan="9" class="empty-row">Waiting for next BUY signal to evaluate…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <!-- Live Detailed Audit Log Viewer -->
     <section class="section-card" aria-label="Live Detailed Audit Log">
       <div class="section-head">
         <div>
           <h2 class="section-title">Detailed Live Audit Log</h2>
-          <span class="section-caption" id="audit-caption">Structured execution, fill, P&amp;L snapshot, and strategy decision trail</span>
+          <span class="section-caption" id="audit-caption">Structured execution, fill, P&amp;L snapshot, AI, and strategy decision trail</span>
         </div>
         <div class="ledger-controls">
           <div class="filter-group" id="audit-filter-tabs" role="tablist" aria-label="Filter audit events">

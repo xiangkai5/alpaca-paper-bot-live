@@ -875,6 +875,12 @@
       "tp",
       "rr",
       "hold",
+      "verdict",
+      "size_mult",
+      "ml_prob",
+      "news_sent",
+      "combined",
+      "provider",
     ];
 
     els.auditList.innerHTML = filtered
@@ -886,7 +892,7 @@
           .map((k) => {
             const val = fields[k];
             const valCls =
-              k.includes("pnl") || k === "profit_after_tx" || k === "price_move"
+              k.includes("pnl") || k === "profit_after_tx" || k === "price_move" || k === "news_sent"
                 ? pnlClass(val)
                 : "";
             return `<span class="audit-chip"><span class="audit-chip-k">${escapeHtml(
@@ -905,6 +911,120 @@
               <div class="audit-summary">${escapeHtml(ev.summary)}</div>
             </div>
           </div>
+        `;
+      })
+      .join("");
+  }
+
+  /* ---------- Hybrid AI Gatekeeper Renderer ---------- */
+
+  function renderAIEngine(ai) {
+    const section = document.getElementById("ai-section");
+    if (!section) return;
+    if (!ai) {
+      section.hidden = true;
+      return;
+    }
+    section.hidden = false;
+
+    const badge = document.getElementById("ai-status-badge");
+    const caption = document.getElementById("ai-caption");
+    const mlStatus = document.getElementById("ai-ml-status");
+    const mlAcc = document.getElementById("ai-ml-acc");
+    const mlAuc = document.getElementById("ai-ml-auc");
+    const mlSamples = document.getElementById("ai-ml-samples");
+    const llmProv = document.getElementById("ai-llm-provider");
+    const sizeRange = document.getElementById("ai-size-range");
+    const approvedEl = document.getElementById("ai-approved-count");
+    const vetoedEl = document.getElementById("ai-vetoed-count");
+    const tbody = document.getElementById("ai-decisions-body");
+
+    const ml = ai.ml || {};
+    const llm = ai.llm || {};
+    const stats = ai.stats || {};
+    const sizing = ai.sizing || {};
+
+    if (badge) {
+      if (!ai.enabled) {
+        badge.textContent = "AI Disabled";
+        badge.className = "tag tag-session";
+      } else if (llm.api_key_configured) {
+        badge.textContent = `Hybrid AI Active (${String(llm.provider || "").toUpperCase()} + Local ML)`;
+        badge.className = "tag tag-active";
+      } else {
+        badge.textContent = "Hybrid AI Active (Local ML + News Lexicon)";
+        badge.className = "tag tag-active";
+      }
+    }
+
+    if (caption) {
+      caption.textContent = llm.api_key_configured
+        ? `Local ML (0 tokens) + ${String(llm.provider || "").toUpperCase()} (${llm.model}) on BUY triggers · ${
+            ml.trained_at ? `ML trained ${formatTimestamp(ml.trained_at)}` : "ML warming up"
+          }`
+        : `Local ML (0 tokens) + Alpaca News Lexicon (set GEMINI_API_KEY or OPENAI_API_KEY to activate LLM)`;
+    }
+
+    if (mlStatus) mlStatus.textContent = ml.ready ? "Ready" : "Warming up";
+    if (mlAcc) mlAcc.textContent = ml.ready ? `${Number(ml.val_accuracy_pct || 0).toFixed(1)}%` : "—";
+    if (mlAuc) mlAuc.textContent = ml.ready ? Number(ml.val_auc || 0).toFixed(3) : "—";
+    if (mlSamples) {
+      mlSamples.textContent = ml.ready
+        ? `${Number(ml.samples_total || 0).toLocaleString()} (${ml.symbols_used || 0} sym)`
+        : "—";
+    }
+    if (llmProv) {
+      llmProv.textContent = llm.api_key_configured
+        ? `${llm.provider} / ${llm.model}`
+        : `${llm.provider || "lexicon_fallback"}`;
+    }
+    if (sizeRange) {
+      sizeRange.textContent = `${Number(sizing.min_multiplier ?? 0.5).toFixed(2)}x – ${Number(
+        sizing.max_multiplier ?? 1.35
+      ).toFixed(2)}x`;
+    }
+    if (approvedEl) approvedEl.textContent = String(stats.approvals ?? 0);
+    if (vetoedEl) vetoedEl.textContent = String(stats.vetoes ?? 0);
+
+    const decisions = ai.recent_decisions || [];
+    if (!tbody) return;
+    if (!decisions.length) {
+      tbody.innerHTML =
+        '<tr><td colspan="9" class="empty-row">AI Gatekeeper armed — decisions appear here whenever a BUY signal triggers.</td></tr>';
+      return;
+    }
+
+    tbody.innerHTML = decisions
+      .map((d) => {
+        const verdictBadge = d.approved ? "badge-buy" : "badge-sell";
+        const mlTxt =
+          d.ml_probability !== null && d.ml_probability !== undefined
+            ? `${(Number(d.ml_probability) * 100).toFixed(1)}%`
+            : "—";
+        const sentNum =
+          d.sentiment_score !== null && d.sentiment_score !== undefined
+            ? Number(d.sentiment_score)
+            : null;
+        const sentTxt = sentNum !== null ? `${sentNum >= 0 ? "+" : ""}${sentNum.toFixed(2)}` : "—";
+        const sentCls = sentNum !== null ? pnlClass(sentNum) : "";
+        const combTxt = `${(Number(d.combined_score || 0) * 100).toFixed(1)}%`;
+        const multTxt = d.approved ? `${Number(d.size_multiplier || 1).toFixed(2)}x` : "0.00x";
+        return `
+          <tr>
+            <td class="num" style="text-align:left;color:var(--text-secondary)">${escapeHtml(
+              formatTimestamp(d.timestamp)
+            )}</td>
+            <td class="sym-cell">${escapeHtml(d.symbol)}</td>
+            <td><span class="badge ${verdictBadge}">${escapeHtml(d.verdict)}</span></td>
+            <td class="num">${mlTxt}</td>
+            <td class="num ${sentCls}">${sentTxt}</td>
+            <td class="num"><strong>${combTxt}</strong></td>
+            <td class="num">${multTxt}</td>
+            <td><span class="badge badge-neutral">${escapeHtml(d.llm_provider || "—")}</span></td>
+            <td style="max-width:340px;white-space:normal;font-size:12px;color:var(--text-secondary)">${escapeHtml(
+              d.news_summary || d.reason || ""
+            )}</td>
+          </tr>
         `;
       })
       .join("");
@@ -998,6 +1118,7 @@
     renderInteractiveChart(data);
     renderPositions(data.open_positions || [], data.open_orders || []);
     renderTrades(data.trades || []);
+    renderAIEngine(data.ai_engine || null);
     renderAuditLog(data.audit_events || []);
   }
 

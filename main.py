@@ -12,6 +12,7 @@ from typing import Any
 
 import schedule
 
+from ai_engine import HybridAIGatekeeper
 from broker import (
     AlpacaPaperBroker,
     BrokerOrder,
@@ -57,6 +58,7 @@ class AutonomousTradingBot:
         risk_manager: RiskManager | None = None,
         audit_logger: TradeAuditLogger | None = None,
         publisher: GitHubPagesPublisher | None = None,
+        ai_gatekeeper: HybridAIGatekeeper | None = None,
     ) -> None:
         self.config = config
         self.audit = audit_logger or TradeAuditLogger(config)
@@ -65,6 +67,9 @@ class AutonomousTradingBot:
         self.risk_manager = risk_manager or RiskManager(config, self.state)
         self.broker = broker or AlpacaPaperBroker(config, logger=self.audit.logger)
         self.data_feed = data_feed or MarketDataFeed(config, logger=self.audit.logger)
+        self.ai_gatekeeper = ai_gatekeeper or HybridAIGatekeeper(
+            config=config, logger=self.audit.logger
+        )
         self.publisher = publisher or (
             GitHubPagesPublisher(
                 config=config,
@@ -416,6 +421,13 @@ class AutonomousTradingBot:
         bars_by_symbol, live_snaps = self._get_bars_with_live_snapshots(
             session, reference_time=clock.timestamp
         )
+        # Train/refresh Local ML confidence model periodically (0 API tokens, uses cached bars)
+        if self.config.ai_enabled and self.config.ai_ml_enabled:
+            try:
+                self.ai_gatekeeper.maybe_train_ml(bars_by_symbol)
+            except Exception as exc:
+                self.audit.log_error(f"Local ML training error: {exc}")
+
         overnight_feed_active = session == MarketSession.OVERNIGHT and bool(live_snaps)
         relax_vol = session.is_extended and self.config.relax_volume_extended_hours
 
@@ -562,6 +574,35 @@ class AutonomousTradingBot:
                 summary.rejected_signals[dec.symbol] = reason
                 continue
 
+            # Hybrid AI Gatekeeper & Dynamic Position Sizer (only called if portfolio slots allow a new trade)
+            ai_size_multiplier = 1.0
+            ai_reason_suffix = ""
+            active_now = active_open_symbols | pending_buy_symbols
+            can_open_slot = (
+                not daily_state.circuit_breaker_triggered
+                and dec.symbol not in active_now
+                and len(active_now) < self.config.max_concurrent_positions
+            )
+            if self.config.ai_enabled and can_open_slot:
+                ai_dec = self.ai_gatekeeper.evaluate_buy(
+                    symbol=dec.symbol,
+                    df=bars_by_symbol.get(dec.symbol),
+                    strategy_reason=dec.reason,
+                    snapshot=dec.snapshot,
+                )
+                self.audit.log_ai_decision(ai_dec)
+                if not ai_dec.approved:
+                    self._log_rejection_deduped(
+                        symbol=dec.symbol,
+                        reason=ai_dec.reason,
+                        snapshot=dec.snapshot,
+                        stage="AI",
+                    )
+                    summary.rejected_signals[dec.symbol] = ai_dec.reason
+                    continue
+                ai_size_multiplier = ai_dec.size_multiplier
+                ai_reason_suffix = f" | {ai_dec.reason}"
+
             assessment = self.risk_manager.validate_new_entry(
                 symbol=dec.symbol,
                 entry_price=dec.entry_price,
@@ -571,6 +612,7 @@ class AutonomousTradingBot:
                 open_position_symbols=active_open_symbols,
                 pending_order_symbols=pending_buy_symbols,
                 daily_state=daily_state,
+                size_multiplier=ai_size_multiplier,
             )
 
             if not assessment.approved or assessment.trade_plan is None:
@@ -635,7 +677,7 @@ class AutonomousTradingBot:
                     order=order,
                     trade_plan=plan,
                     snapshot=dec.snapshot,
-                    reason=f"[{session.value}] {dec.reason} | {assessment.reason}",
+                    reason=f"[{session.value}] {dec.reason} | {assessment.reason}{ai_reason_suffix}",
                     session=session.value,
                 )
                 if order.status == "filled" and order.filled_avg_price is not None:
@@ -703,6 +745,7 @@ class AutonomousTradingBot:
                     live_prices=live_price_map,
                     force_push=had_trade_activity,
                     state_store=self.state,
+                    ai_status=self.ai_gatekeeper.get_status_payload(),
                 )
             except Exception as exc:
                 self.audit.log_error(f"Dashboard publish error: {exc}", exc_info=True)

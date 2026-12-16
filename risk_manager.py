@@ -120,6 +120,7 @@ class RiskManager:
         atr: float,
         equity: float,
         buying_power: float,
+        size_multiplier: float = 1.0,
     ) -> RiskAssessment:
         """Compute share quantity respecting 1% risk (2x ATR stop), 10% cap, and buying power."""
         sym = symbol.upper()
@@ -131,6 +132,8 @@ class RiskManager:
             return RiskAssessment(False, f"Non-positive ATR ({atr:.4f})")
         if buying_power <= 0:
             return RiskAssessment(False, f"Non-positive buying power ({buying_power:.2f})")
+        if size_multiplier <= 0:
+            return RiskAssessment(False, f"Non-positive AI size multiplier ({size_multiplier:.2f})")
 
         raw_stop_distance = self.config.atr_stop_multiplier * atr
         raw_tp_distance = self.config.atr_tp_multiplier * atr
@@ -150,12 +153,13 @@ class RiskManager:
                 f"Computed stop-loss ({stop_loss:.2f}) is non-positive for {sym}",
             )
 
-        # Use actual rounded stop distance so realized stop risk never exceeds 1%
+        # Use actual rounded stop distance so realized stop risk never exceeds target risk
         effective_stop_distance = entry_price - stop_loss
         if effective_stop_distance <= 0:
             return RiskAssessment(False, f"Invalid stop distance for {sym}")
 
-        max_risk_dollars = equity * self.config.risk_per_trade_pct
+        eff_mult = max(0.25, min(2.0, float(size_multiplier)))
+        max_risk_dollars = equity * self.config.risk_per_trade_pct * eff_mult
         max_position_dollars = equity * self.config.max_position_pct
 
         qty_by_risk = math.floor(max_risk_dollars / effective_stop_distance)
@@ -192,12 +196,13 @@ class RiskManager:
             allocation_pct=allocation_pct,
             reward_risk_ratio=reward_risk_ratio,
         )
+        mult_note = f", AI={eff_mult:.2f}x" if abs(eff_mult - 1.0) >= 0.01 else ""
         return RiskAssessment(
             approved=True,
             reason=(
                 f"Approved {qty} sh @ ${plan.entry_price:.2f} | "
                 f"SL=${plan.stop_loss:.2f}, TP=${plan.take_profit:.2f} | "
-                f"Risk=${plan.risk_dollars:.2f} ({plan.risk_pct * 100:.2f}%), "
+                f"Risk=${plan.risk_dollars:.2f} ({plan.risk_pct * 100:.2f}%{mult_note}), "
                 f"Alloc=${plan.position_value:,.2f} ({plan.allocation_pct * 100:.2f}%)"
             ),
             trade_plan=plan,
@@ -213,6 +218,7 @@ class RiskManager:
         open_position_symbols: Collection[str],
         pending_order_symbols: Collection[str],
         daily_state: DailyState,
+        size_multiplier: float = 1.0,
     ) -> RiskAssessment:
         """Run all portfolio guardrails and compute position sizing for a candidate entry."""
         sym = symbol.upper()
@@ -262,11 +268,12 @@ class RiskManager:
                 ),
             )
 
-        # 4. Dynamic position sizing (1% risk & 10% allocation cap)
+        # 4. Dynamic position sizing (1% risk * AI multiplier & 10% allocation cap)
         return self.calculate_position_size(
             symbol=sym,
             entry_price=entry_price,
             atr=atr,
             equity=equity,
             buying_power=buying_power,
+            size_multiplier=size_multiplier,
         )
