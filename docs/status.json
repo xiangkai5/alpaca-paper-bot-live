@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-16T09:50:53Z",
+  "updated_at": "2026-12-16T09:52:41Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "ActiveIntradayDual_5M",
   "timeframe": "5Min",
   "scan_interval_seconds": 15,
-  "watchlist_count": 24,
+  "watchlist_count": 29,
   "account": {
-    "equity": 1000.0,
+    "equity": 998.35,
     "starting_daily_equity": 1000.0,
-    "cash": 1000.0,
-    "buying_power": 1000.0,
-    "daily_pnl": 0.0,
-    "daily_pnl_pct": 0.0,
-    "unrealized_pnl": 0.0,
+    "cash": 395.08,
+    "buying_power": 30.75,
+    "daily_pnl": -1.65,
+    "daily_pnl_pct": -0.17,
+    "unrealized_pnl": -1.65,
     "realized_pnl": 0,
     "circuit_breaker_triggered": false,
-    "max_concurrent_positions": 5
+    "max_concurrent_positions": 6
   },
   "stats": {
     "closed_trades": 0,
@@ -34,27 +34,27 @@
     "summary": {
       "today_date": "2026-12-16",
       "today_realized_pnl": 0.0,
-      "today_unrealized_pnl": 0,
-      "today_total_pnl": 0.0,
+      "today_unrealized_pnl": -1.65,
+      "today_total_pnl": -1.65,
       "today_trades": 0,
       "today_wins": 0,
       "today_losses": 0,
       "mtd_key": "2026-12",
       "mtd_label": "Dec 2026",
       "mtd_realized_pnl": 0.0,
-      "mtd_total_pnl": 0.0,
+      "mtd_total_pnl": -1.65,
       "mtd_trades": 0,
       "mtd_wins": 0,
       "mtd_losses": 0,
       "ytd_key": "2026",
       "ytd_realized_pnl": 0.0,
-      "ytd_total_pnl": 0.0,
+      "ytd_total_pnl": -1.65,
       "ytd_trades": 0,
       "ytd_wins": 0,
       "ytd_losses": 0,
       "all_time_realized_pnl": 0,
-      "all_time_total_pnl": 0,
-      "open_unrealized_pnl": 0,
+      "all_time_total_pnl": -1.65,
+      "open_unrealized_pnl": -1.65,
       "closed_trades": 0,
       "wins": 0,
       "losses": 0,
@@ -78,16 +78,16 @@
         "losses": 0,
         "win_rate_pct": 0.0,
         "realized_pnl": 0.0,
-        "unrealized_pnl": 0,
-        "total_pnl": 0.0,
+        "unrealized_pnl": -1.65,
+        "total_pnl": -1.65,
         "cumulative_realized_pnl": 0.0,
         "notional": 0.0,
         "best_trade_pnl": null,
         "worst_trade_pnl": null,
         "is_current": true,
         "starting_equity": 1000.0,
-        "ending_equity": 1000.0,
-        "equity_change": 0.0
+        "ending_equity": 998.35,
+        "equity_change": -1.65
       }
     ],
     "weekly": [
@@ -99,8 +99,8 @@
         "losses": 0,
         "win_rate_pct": 0.0,
         "realized_pnl": 0.0,
-        "unrealized_pnl": 0,
-        "total_pnl": 0.0,
+        "unrealized_pnl": -1.65,
+        "total_pnl": -1.65,
         "cumulative_realized_pnl": 0.0,
         "notional": 0.0,
         "best_trade_pnl": null,
@@ -117,8 +117,8 @@
         "losses": 0,
         "win_rate_pct": 0.0,
         "realized_pnl": 0.0,
-        "unrealized_pnl": 0,
-        "total_pnl": 0.0,
+        "unrealized_pnl": -1.65,
+        "total_pnl": -1.65,
         "cumulative_realized_pnl": 0.0,
         "notional": 0.0,
         "best_trade_pnl": null,
@@ -135,8 +135,8 @@
         "losses": 0,
         "win_rate_pct": 0.0,
         "realized_pnl": 0.0,
-        "unrealized_pnl": 0,
-        "total_pnl": 0.0,
+        "unrealized_pnl": -1.65,
+        "total_pnl": -1.65,
         "cumulative_realized_pnl": 0.0,
         "notional": 0.0,
         "best_trade_pnl": null,
@@ -144,12 +144,190 @@
         "is_current": true
       }
     ],
-    "by_symbol": [],
+    "by_symbol": [
+      {
+        "symbol": "SOXS",
+        "closed_trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": 0.0,
+        "realized_pnl": 0.0,
+        "open_qty": 6.0,
+        "open_entry_price": 50.35,
+        "open_current_price": 50.32,
+        "unrealized_pnl": -0.18,
+        "net_pnl": -0.18,
+        "avg_entry_price": 50.35,
+        "avg_exit_price": null,
+        "notional_traded": 0.0,
+        "best_trade_pnl": null,
+        "worst_trade_pnl": null
+      },
+      {
+        "symbol": "TSLQ",
+        "closed_trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": 0.0,
+        "realized_pnl": 0.0,
+        "open_qty": 21.0,
+        "open_entry_price": 14.42,
+        "open_current_price": 14.35,
+        "unrealized_pnl": -1.47,
+        "net_pnl": -1.47,
+        "avg_entry_price": 14.42,
+        "avg_exit_price": null,
+        "notional_traded": 0.0,
+        "best_trade_pnl": null,
+        "worst_trade_pnl": null
+      }
+    ],
     "profit_curve": []
   },
-  "open_positions": [],
-  "open_orders": [],
-  "trades": [],
+  "open_positions": [
+    {
+      "symbol": "SOXS",
+      "qty": 6.0,
+      "entry_price": 50.35,
+      "current_price": 50.32,
+      "price_move": -0.03,
+      "cost_basis": 302.1,
+      "market_value": 301.92,
+      "stop_loss": 53.0,
+      "take_profit": 55.7,
+      "unrealized_pnl": -0.18,
+      "unrealized_pnl_pct": -0.06,
+      "entry_time": "2026-12-16T09:52:39.496844+00:00",
+      "hold_duration": "1s"
+    },
+    {
+      "symbol": "TSLQ",
+      "qty": 21.0,
+      "entry_price": 14.42,
+      "current_price": 14.35,
+      "price_move": -0.07,
+      "cost_basis": 302.82,
+      "market_value": 301.35,
+      "stop_loss": 14.79,
+      "take_profit": 15.09,
+      "unrealized_pnl": -1.47,
+      "unrealized_pnl_pct": -0.49,
+      "entry_time": "2026-12-16T09:52:40.489631+00:00",
+      "hold_duration": "0s"
+    }
+  ],
+  "open_orders": [
+    {
+      "order_id": "d3f9eb32-37d",
+      "symbol": "HAIN",
+      "side": "BUY",
+      "qty": 119.0,
+      "type": "LIMIT",
+      "limit_price": 0.12,
+      "stop_price": null,
+      "status": "new"
+    },
+    {
+      "order_id": "21c98195-778",
+      "symbol": "HIMS",
+      "side": "BUY",
+      "qty": 29.0,
+      "type": "LIMIT",
+      "limit_price": 12.07,
+      "stop_price": null,
+      "status": "new"
+    }
+  ],
+  "trades": [
+    {
+      "Time (UTC)": "2026-12-16 09:52:41",
+      "Symbol": "HAIN",
+      "Action": "BUY",
+      "Qty": "119",
+      "Entry Price": "0.12",
+      "Current Price": "0.12",
+      "Exit Price": "",
+      "Stop Loss": "0.10",
+      "Take Profit": "0.17",
+      "Profit/Loss ($)": "+0.00",
+      "Profit/Loss (%)": "+0.00%",
+      "Cumulative P&L ($)": "+0.00",
+      "Status": "OPEN",
+      "Order ID": "d3f9eb32-37d",
+      "Reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=0.12 > prev=0.12, EMA9=0.13 > EMA21=0.12 > EMA100=0.09, RSI=56.0 in [50,68] | Approved 119 sh @ $0.12 | SL=$0.10, TP=$0.17 | Risk=$2.50 (0.25%, AI=0.50x), Alloc=$14.40 (1.44%) | AI SIZED (0.50x size) | ML=44.9%, News=-0.65 (gemini), Combined=35.3%",
+      "Notional ($)": "14.28",
+      "Price Move ($)": "+0.00",
+      "Hold Duration": "0m",
+      "Session": "PRE_MARKET",
+      "tx_number": 4
+    },
+    {
+      "Time (UTC)": "2026-12-16 09:52:40",
+      "Symbol": "TSLQ",
+      "Action": "BUY",
+      "Qty": "21",
+      "Entry Price": "14.42",
+      "Current Price": "14.35",
+      "Exit Price": "",
+      "Stop Loss": "14.79",
+      "Take Profit": "15.09",
+      "Profit/Loss ($)": "-1.47",
+      "Profit/Loss (%)": "-0.49%",
+      "Cumulative P&L ($)": "+0.00",
+      "Status": "OPEN",
+      "Order ID": "92ea90aa-ac5",
+      "Reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=14.89 > prev=14.80, EMA9=14.82 > EMA21=14.80 > EMA100=14.87, RSI=60.4 in [50,68] | Approved 21 sh @ $14.89 | SL=$14.79, TP=$15.09 | Risk=$2.10 (0.21%, AI=0.91x), Alloc=$312.69 (31.27%) | AI SIZED (0.91x size) | ML=41.5%, News=+0.45 (gemini), Combined=52.4%",
+      "Notional ($)": "302.82",
+      "Price Move ($)": "-0.07",
+      "Hold Duration": "0s",
+      "Session": "PRE_MARKET",
+      "tx_number": 3
+    },
+    {
+      "Time (UTC)": "2026-12-16 09:52:39",
+      "Symbol": "SOXS",
+      "Action": "BUY",
+      "Qty": "6",
+      "Entry Price": "50.35",
+      "Current Price": "50.32",
+      "Exit Price": "",
+      "Stop Loss": "53.00",
+      "Take Profit": "55.70",
+      "Profit/Loss ($)": "-0.18",
+      "Profit/Loss (%)": "-0.06%",
+      "Cumulative P&L ($)": "+0.00",
+      "Status": "OPEN",
+      "Order ID": "b71ded0d-1b0",
+      "Reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=53.90 > prev=53.75, EMA9=53.62 > EMA21=53.05 > EMA100=51.97, RSI=62.1 in [50,68] | Approved 6 sh @ $53.90 | SL=$53.00, TP=$55.70 | Risk=$5.40 (0.54%, AI=0.51x), Alloc=$323.40 (32.34%) | AI SIZED (0.51x size) | ML=40.4%, News=no_news, Combined=40.4%",
+      "Notional ($)": "302.10",
+      "Price Move ($)": "-0.03",
+      "Hold Duration": "1s",
+      "Session": "PRE_MARKET",
+      "tx_number": 2
+    },
+    {
+      "Time (UTC)": "2026-12-16 09:52:39",
+      "Symbol": "HIMS",
+      "Action": "BUY",
+      "Qty": "29",
+      "Entry Price": "12.05",
+      "Current Price": "12.05",
+      "Exit Price": "",
+      "Stop Loss": "11.93",
+      "Take Profit": "12.29",
+      "Profit/Loss ($)": "+0.00",
+      "Profit/Loss (%)": "+0.00%",
+      "Cumulative P&L ($)": "+0.00",
+      "Status": "OPEN",
+      "Order ID": "21c98195-778",
+      "Reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=12.05 > prev=11.94, EMA9=12.03 > EMA21=12.01 > EMA100=11.98, RSI=54.9 in [50,68] | Approved 29 sh @ $12.05 | SL=$11.93, TP=$12.29 | Risk=$3.48 (0.35%, AI=0.50x), Alloc=$349.45 (34.95%) | AI SIZED (0.50x size) | ML=41.7%, News=-0.65 (gemini), Combined=33.3%",
+      "Notional ($)": "349.45",
+      "Price Move ($)": "+0.00",
+      "Hold Duration": "0m",
+      "Session": "PRE_MARKET",
+      "tx_number": 1
+    }
+  ],
   "equity_history": [
     {
       "t": "2026-12-16T09:24:49Z",
@@ -158,9 +336,900 @@
     {
       "t": "2026-12-16T09:25:07Z",
       "equity": 1000.0
+    },
+    {
+      "t": "2026-12-16T09:52:41Z",
+      "equity": 998.35
     }
   ],
   "audit_events": [
+    {
+      "timestamp": "2026-12-16T09:52:41Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "ORCL",
+      "summary": "In uptrend (>EMA100 107.13) \u2014 waiting for dip (<=BB_low 108.43 & RSI<42) or momentum impulse (EMA9=108.96/EMA21=109.04, RSI=43.1, prev=109.46)",
+      "fields": {
+        "symbol": "ORCL",
+        "reason": "In uptrend (>EMA100 107.13) \u2014 waiting for dip (<=BB_low 108.43 & RSI<42) or momentum impulse (EMA9=108.96/EMA21=109.04, RSI=43.1, prev=109.46)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:41Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "PFE",
+      "summary": "Entry rejected: below EMA(100) trend filter (26.59 <= 26.94)",
+      "fields": {
+        "symbol": "PFE",
+        "reason": "Entry rejected: below EMA(100) trend filter (26.59 <= 26.94)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:41Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SPCX",
+      "summary": "In uptrend (>EMA100 147.93) \u2014 waiting for dip (<=BB_low 147.86 & RSI<42) or momentum impulse (EMA9=149.27/EMA21=148.96, RSI=51.1, prev=149.21)",
+      "fields": {
+        "symbol": "SPCX",
+        "reason": "In uptrend (>EMA100 147.93) \u2014 waiting for dip (<=BB_low 147.86 & RSI<42) or momentum impulse (EMA9=149.27/EMA21=148.96, RSI=51.1, prev=149.21)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:41Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SPDN",
+      "summary": "In uptrend (>EMA100 9.34) \u2014 waiting for dip (<=BB_low 9.36 & RSI<42) or momentum impulse (EMA9=9.41/EMA21=9.39, RSI=77.3, prev=9.41)",
+      "fields": {
+        "symbol": "SPDN",
+        "reason": "In uptrend (>EMA100 9.34) \u2014 waiting for dip (<=BB_low 9.36 & RSI<42) or momentum impulse (EMA9=9.41/EMA21=9.39, RSI=77.3, prev=9.41)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:41Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "CDT",
+      "summary": "Entry rejected: below EMA(100) trend filter (0.04 <= 0.06)",
+      "fields": {
+        "symbol": "CDT",
+        "reason": "Entry rejected: below EMA(100) trend filter (0.04 <= 0.06)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:41Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "ANT",
+      "summary": "In uptrend (>EMA100 128.62) \u2014 waiting for dip (<=BB_low 129.14 & RSI<42) or momentum impulse (EMA9=129.84/EMA21=129.84, RSI=45.8, prev=129.18)",
+      "fields": {
+        "symbol": "ANT",
+        "reason": "In uptrend (>EMA100 128.62) \u2014 waiting for dip (<=BB_low 129.14 & RSI<42) or momentum impulse (EMA9=129.84/EMA21=129.84, RSI=45.8, prev=129.18)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:41Z",
+      "level": "INFO",
+      "category": "ORDER",
+      "event_type": "ORDER_SUBMITTED",
+      "symbol": "HAIN",
+      "summary": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=0.12 > prev=0.12, EMA9=0.13 > EMA21=0.12 > EMA100=0.09, RSI=56.0 in [50,68]",
+      "fields": {
+        "order_id": "d3f9eb32-37de-4ce7-a99c-c5792231b513",
+        "symbol": "HAIN",
+        "side": "buy",
+        "qty": "119.00",
+        "entry_price": "0.12",
+        "notional": "$14.28",
+        "sl": "0.10",
+        "tp": "0.17",
+        "risk": "$2.38",
+        "rr": "2.50x",
+        "cum_pnl_before": "+0.00",
+        "session": "PRE_MARKET",
+        "status": "pending_new",
+        "reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=0.12 > prev=0.12, EMA9=0.13 > EMA21=0.12 > EMA100=0.09, RSI=56.0 in [50,68]",
+        "SL": "$0.10, TP=$0.17",
+        "Risk": "$2.50 (0.25%, AI=0.50x), Alloc=$14.40 (1.44%)",
+        "ML": "44.9%, News=-0.65 (gemini), Combined=35.3%"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:41Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Submitting EXTENDED-HOURS LIMIT BUY: HAIN qty=119 limit=$0.12 (local SL=$0.10 TP=$0.17)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-16T09:52:41Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "HAIN",
+      "summary": "Barclays lowered price target to $0.10, missed revenue expectations, and macro indexes are weak.",
+      "fields": {
+        "symbol": "HAIN",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "44.9%",
+        "news_sent": "-0.65",
+        "combined": "35.3%",
+        "provider": "gemini",
+        "headlines": "5",
+        "summary": "Barclays lowered price target to $0.10, missed revenue expectations, and macro indexes are weak."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:40Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "ZBAO",
+      "summary": "In uptrend (>EMA100 0.14) \u2014 waiting for dip (<=BB_low 0.15 & RSI<42) or momentum impulse (EMA9=0.15/EMA21=0.15, RSI=49.4, prev=0.15)",
+      "fields": {
+        "symbol": "ZBAO",
+        "reason": "In uptrend (>EMA100 0.14) \u2014 waiting for dip (<=BB_low 0.15 & RSI<42) or momentum impulse (EMA9=0.15/EMA21=0.15, RSI=49.4, prev=0.15)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:40Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "BZAI",
+      "summary": "In uptrend (>EMA100 0.22) \u2014 waiting for dip (<=BB_low 0.20 & RSI<42) or momentum impulse (EMA9=0.24/EMA21=0.23, RSI=52.8, prev=0.24)",
+      "fields": {
+        "symbol": "BZAI",
+        "reason": "In uptrend (>EMA100 0.22) \u2014 waiting for dip (<=BB_low 0.20 & RSI<42) or momentum impulse (EMA9=0.24/EMA21=0.23, RSI=52.8, prev=0.24)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:40Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "UVXY",
+      "summary": "In uptrend (>EMA100 22.90) \u2014 waiting for dip (<=BB_low 22.50 & RSI<42) or momentum impulse (EMA9=23.30/EMA21=23.14, RSI=73.3, prev=23.42)",
+      "fields": {
+        "symbol": "UVXY",
+        "reason": "In uptrend (>EMA100 22.90) \u2014 waiting for dip (<=BB_low 22.50 & RSI<42) or momentum impulse (EMA9=23.30/EMA21=23.14, RSI=73.3, prev=23.42)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:40Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "NVD",
+      "summary": "In uptrend (>EMA100 6.74) \u2014 waiting for dip (<=BB_low 6.81 & RSI<42) or momentum impulse (EMA9=6.96/EMA21=6.92, RSI=72.2, prev=7.04)",
+      "fields": {
+        "symbol": "NVD",
+        "reason": "In uptrend (>EMA100 6.74) \u2014 waiting for dip (<=BB_low 6.81 & RSI<42) or momentum impulse (EMA9=6.96/EMA21=6.92, RSI=72.2, prev=7.04)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:40Z",
+      "level": "INFO",
+      "category": "ORDER",
+      "event_type": "ORDER_SUBMITTED",
+      "symbol": "TSLQ",
+      "summary": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=14.89 > prev=14.80, EMA9=14.82 > EMA21=14.80 > EMA100=14.87, RSI=60.4 in [50,68]",
+      "fields": {
+        "order_id": "92ea90aa-ac59-4bc0-96d6-6c9b846e06c9",
+        "symbol": "TSLQ",
+        "side": "buy",
+        "qty": "21.00",
+        "entry_price": "14.89",
+        "notional": "$312.69",
+        "sl": "14.79",
+        "tp": "15.09",
+        "risk": "$2.10",
+        "rr": "2.00x",
+        "cum_pnl_before": "+0.00",
+        "session": "PRE_MARKET",
+        "status": "pending_new",
+        "reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=14.89 > prev=14.80, EMA9=14.82 > EMA21=14.80 > EMA100=14.87, RSI=60.4 in [50,68]",
+        "SL": "$14.79, TP=$15.09",
+        "Risk": "$2.10 (0.21%, AI=0.91x), Alloc=$312.69 (31.27%)",
+        "ML": "41.5%, News=+0.45 (gemini), Combined=52.4%"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Submitting EXTENDED-HOURS LIMIT BUY: TSLQ qty=21 limit=$14.92 (local SL=$14.79 TP=$15.09)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-16T09:52:40Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TSLQ",
+      "summary": "TSLA EU regulatory approval is bullish for TSLA, but overall mixed news and strong tech uptrend support TSLQ buy.",
+      "fields": {
+        "symbol": "TSLQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.91x",
+        "ml_prob": "41.5%",
+        "news_sent": "+0.45",
+        "combined": "52.4%",
+        "provider": "gemini",
+        "headlines": "5",
+        "summary": "TSLA EU regulatory approval is bullish for TSLA, but overall mixed news and strong tech uptrend support TSLQ buy."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SDOW",
+      "summary": "In uptrend (>EMA100 30.19) \u2014 waiting for dip (<=BB_low 30.40 & RSI<42) or momentum impulse (EMA9=30.80/EMA21=30.70, RSI=69.9, prev=30.88)",
+      "fields": {
+        "symbol": "SDOW",
+        "reason": "In uptrend (>EMA100 30.19) \u2014 waiting for dip (<=BB_low 30.40 & RSI<42) or momentum impulse (EMA9=30.80/EMA21=30.70, RSI=69.9, prev=30.88)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "ORDER",
+      "event_type": "ORDER_SUBMITTED",
+      "symbol": "SOXS",
+      "summary": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=53.90 > prev=53.75, EMA9=53.62 > EMA21=53.05 > EMA100=51.97, RSI=62.1 in [50,68]",
+      "fields": {
+        "order_id": "b71ded0d-1b08-4cd8-a208-f34849aea35e",
+        "symbol": "SOXS",
+        "side": "buy",
+        "qty": "6.00",
+        "entry_price": "53.90",
+        "notional": "$323.40",
+        "sl": "53.00",
+        "tp": "55.70",
+        "risk": "$5.40",
+        "rr": "2.00x",
+        "cum_pnl_before": "+0.00",
+        "session": "PRE_MARKET",
+        "status": "pending_new",
+        "reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=53.90 > prev=53.75, EMA9=53.62 > EMA21=53.05 > EMA100=51.97, RSI=62.1 in [50,68]",
+        "SL": "$53.00, TP=$55.70",
+        "Risk": "$5.40 (0.54%, AI=0.51x), Alloc=$323.40 (32.34%)",
+        "ML": "40.4%, News=no_news, Combined=40.4%"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Submitting EXTENDED-HOURS LIMIT BUY: SOXS qty=6 limit=$54.01 (local SL=$53.00 TP=$55.70)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "APPROVED",
+        "size_mult": "0.51x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SPXS",
+      "summary": "In uptrend (>EMA100 31.68) \u2014 waiting for dip (<=BB_low 31.76 & RSI<42) or momentum impulse (EMA9=32.35/EMA21=32.20, RSI=73.5, prev=32.67)",
+      "fields": {
+        "symbol": "SPXS",
+        "reason": "In uptrend (>EMA100 31.68) \u2014 waiting for dip (<=BB_low 31.76 & RSI<42) or momentum impulse (EMA9=32.35/EMA21=32.20, RSI=73.5, prev=32.67)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SH",
+      "summary": "In uptrend (>EMA100 35.64) \u2014 waiting for dip (<=BB_low 35.75 & RSI<42) or momentum impulse (EMA9=35.90/EMA21=35.86, RSI=72.9, prev=35.93)",
+      "fields": {
+        "symbol": "SH",
+        "reason": "In uptrend (>EMA100 35.64) \u2014 waiting for dip (<=BB_low 35.75 & RSI<42) or momentum impulse (EMA9=35.90/EMA21=35.86, RSI=72.9, prev=35.93)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "PSQ",
+      "summary": "In uptrend (>EMA100 28.67) \u2014 waiting for dip (<=BB_low 28.67 & RSI<42) or momentum impulse (EMA9=28.85/EMA21=28.81, RSI=74.2, prev=28.87)",
+      "fields": {
+        "symbol": "PSQ",
+        "reason": "In uptrend (>EMA100 28.67) \u2014 waiting for dip (<=BB_low 28.67 & RSI<42) or momentum impulse (EMA9=28.85/EMA21=28.81, RSI=74.2, prev=28.87)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SQQQ",
+      "summary": "In uptrend (>EMA100 49.08) \u2014 waiting for dip (<=BB_low 48.85 & RSI<42) or momentum impulse (EMA9=50.05/EMA21=49.75, RSI=62.5, prev=50.68)",
+      "fields": {
+        "symbol": "SQQQ",
+        "reason": "In uptrend (>EMA100 49.08) \u2014 waiting for dip (<=BB_low 48.85 & RSI<42) or momentum impulse (EMA9=50.05/EMA21=49.75, RSI=62.5, prev=50.68)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SOXL",
+      "summary": "Entry rejected: below EMA(100) trend filter (30.42 <= 31.58)",
+      "fields": {
+        "symbol": "SOXL",
+        "reason": "Entry rejected: below EMA(100) trend filter (30.42 <= 31.58)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "TQQQ",
+      "summary": "Entry rejected: below EMA(100) trend filter (43.22 <= 44.36)",
+      "fields": {
+        "symbol": "TQQQ",
+        "reason": "Entry rejected: below EMA(100) trend filter (43.22 <= 44.36)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "QQQ",
+      "summary": "Entry rejected: below EMA(100) trend filter (627.07 <= 633.30)",
+      "fields": {
+        "symbol": "QQQ",
+        "reason": "Entry rejected: below EMA(100) trend filter (627.07 <= 633.30)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SPY",
+      "summary": "Entry rejected: below EMA(100) trend filter (689.42 <= 695.46)",
+      "fields": {
+        "symbol": "SPY",
+        "reason": "Entry rejected: below EMA(100) trend filter (689.42 <= 695.46)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SMCI",
+      "summary": "Entry rejected: below EMA(100) trend filter (21.08 <= 21.34)",
+      "fields": {
+        "symbol": "SMCI",
+        "reason": "Entry rejected: below EMA(100) trend filter (21.08 <= 21.34)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "INTC",
+      "summary": "Entry rejected: below EMA(100) trend filter (51.32 <= 52.35)",
+      "fields": {
+        "symbol": "INTC",
+        "reason": "Entry rejected: below EMA(100) trend filter (51.32 <= 52.35)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "ORDER",
+      "event_type": "ORDER_SUBMITTED",
+      "symbol": "HIMS",
+      "summary": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=12.05 > prev=11.94, EMA9=12.03 > EMA21=12.01 > EMA100=11.98, RSI=54.9 in [50,68]",
+      "fields": {
+        "order_id": "21c98195-7784-42d9-8391-358695958b6a",
+        "symbol": "HIMS",
+        "side": "buy",
+        "qty": "29.00",
+        "entry_price": "12.05",
+        "notional": "$349.45",
+        "sl": "11.93",
+        "tp": "12.29",
+        "risk": "$3.48",
+        "rr": "2.00x",
+        "cum_pnl_before": "+0.00",
+        "session": "PRE_MARKET",
+        "status": "pending_new",
+        "reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=12.05 > prev=11.94, EMA9=12.03 > EMA21=12.01 > EMA100=11.98, RSI=54.9 in [50,68]",
+        "SL": "$11.93, TP=$12.29",
+        "Risk": "$3.48 (0.35%, AI=0.50x), Alloc=$349.45 (34.95%)",
+        "ML": "41.7%, News=-0.65 (gemini), Combined=33.3%"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Submitting EXTENDED-HOURS LIMIT BUY: HIMS qty=29 limit=$12.07 (local SL=$11.93 TP=$12.29)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-16T09:52:39Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "HIMS",
+      "summary": "Recent downgrades and severe price target cuts from major banks create strong negative macro headwinds.",
+      "fields": {
+        "symbol": "HIMS",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "41.7%",
+        "news_sent": "-0.65",
+        "combined": "33.3%",
+        "provider": "gemini",
+        "headlines": "5",
+        "summary": "Recent downgrades and severe price target cuts from major banks create strong negative macro headwinds."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "RKLB",
+      "summary": "Entry rejected: below EMA(100) trend filter (56.17 <= 57.93)",
+      "fields": {
+        "symbol": "RKLB",
+        "reason": "Entry rejected: below EMA(100) trend filter (56.17 <= 57.93)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "IONQ",
+      "summary": "In uptrend (>EMA100 29.69) \u2014 waiting for dip (<=BB_low 29.68 & RSI<42) or momentum impulse (EMA9=29.95/EMA21=29.91, RSI=45.5, prev=30.14)",
+      "fields": {
+        "symbol": "IONQ",
+        "reason": "In uptrend (>EMA100 29.69) \u2014 waiting for dip (<=BB_low 29.68 & RSI<42) or momentum impulse (EMA9=29.95/EMA21=29.91, RSI=45.5, prev=30.14)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "RIOT",
+      "summary": "Entry rejected: below EMA(100) trend filter (16.23 <= 16.28)",
+      "fields": {
+        "symbol": "RIOT",
+        "reason": "Entry rejected: below EMA(100) trend filter (16.23 <= 16.28)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "MARA",
+      "summary": "Entry rejected: below EMA(100) trend filter (4.31 <= 4.33)",
+      "fields": {
+        "symbol": "MARA",
+        "reason": "Entry rejected: below EMA(100) trend filter (4.31 <= 4.33)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SOFI",
+      "summary": "Entry rejected: below EMA(100) trend filter (12.03 <= 12.28)",
+      "fields": {
+        "symbol": "SOFI",
+        "reason": "Entry rejected: below EMA(100) trend filter (12.03 <= 12.28)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "HOOD",
+      "summary": "Entry rejected: below EMA(100) trend filter (64.16 <= 65.25)",
+      "fields": {
+        "symbol": "HOOD",
+        "reason": "Entry rejected: below EMA(100) trend filter (64.16 <= 65.25)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "MU",
+      "summary": "Entry rejected: below EMA(100) trend filter (747.02 <= 761.38)",
+      "fields": {
+        "symbol": "MU",
+        "reason": "Entry rejected: below EMA(100) trend filter (747.02 <= 761.38)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "COIN",
+      "summary": "Entry rejected: below EMA(100) trend filter (90.25 <= 91.85)",
+      "fields": {
+        "symbol": "COIN",
+        "reason": "Entry rejected: below EMA(100) trend filter (90.25 <= 91.85)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "PLTR",
+      "summary": "Entry rejected: below EMA(100) trend filter (177.64 <= 179.22)",
+      "fields": {
+        "symbol": "PLTR",
+        "reason": "Entry rejected: below EMA(100) trend filter (177.64 <= 179.22)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "GOOGL",
+      "summary": "Entry rejected: below EMA(100) trend filter (262.85 <= 265.56)",
+      "fields": {
+        "symbol": "GOOGL",
+        "reason": "Entry rejected: below EMA(100) trend filter (262.85 <= 265.56)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "AMZN",
+      "summary": "Entry rejected: below EMA(100) trend filter (250.92 <= 253.89)",
+      "fields": {
+        "symbol": "AMZN",
+        "reason": "Entry rejected: below EMA(100) trend filter (250.92 <= 253.89)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "AAPL",
+      "summary": "Entry rejected: below EMA(100) trend filter (327.67 <= 330.59)",
+      "fields": {
+        "symbol": "AAPL",
+        "reason": "Entry rejected: below EMA(100) trend filter (327.67 <= 330.59)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "NVDA",
+      "summary": "Entry rejected: below EMA(100) trend filter (118.86 <= 121.73)",
+      "fields": {
+        "symbol": "NVDA",
+        "reason": "Entry rejected: below EMA(100) trend filter (118.86 <= 121.73)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:28Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (BZAI,NVDA,SOXL,ZBAO,HAIN,ANT,CDT,SPDN,SPCX,TQQQ,PFE,ORCL)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-16T09:52:28Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=1 \u00b7 date=2026-12-16 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "1",
+        "date": "2026-12-16",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:28Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Starting Alpaca Autonomous Paper-Trading Bot | mode=24/5 (Overnight + Pre/After + Regular) | strategy=ActiveIntradayDual_5M | watchlist=NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY | scan_interval=15s | bar_refresh=60s | endpoint=https://paper-api.alpaca.markets",
+      "fields": {
+        "mode": "24/5 (Overnight + Pre/After + Regular)",
+        "strategy": "ActiveIntradayDual_5M",
+        "watchlist": "NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY",
+        "scan_interval": "15s",
+        "bar_refresh": "60s",
+        "endpoint": "https://paper-api.alpaca.markets"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:28Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Loaded cached Local ML ensemble (44724 samples, val_acc=60.3%, val_auc=0.545).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-16T09:52:11Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Bot stopped cleanly.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-16T09:52:11Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Shutdown signal received; finishing current step cleanly.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-16T09:52:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TSLQ",
+      "summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval",
+      "fields": {
+        "symbol": "TSLQ",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "41.5%",
+        "news_sent": "+0.25",
+        "combined": "48.9%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:52:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:51:46Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$1000.00 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=+0.00 \u00b7 year_pnl=+0.00 \u00b7 all_time_realized=+0.00",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$1000.00",
+        "day_pnl": "+0.00",
+        "month_pnl": "+0.00",
+        "year_pnl": "+0.00",
+        "all_time_realized": "+0.00",
+        "open_unrealized": "+0.00",
+        "closed_trades": "0",
+        "win_rate": "0.0%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:51:45Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TSLQ",
+      "summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval",
+      "fields": {
+        "symbol": "TSLQ",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "41.5%",
+        "news_sent": "+0.25",
+        "combined": "48.9%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:51:45Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:51:44Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=60 \u00b7 date=2026-12-16 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "60",
+        "date": "2026-12-16",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:51:29Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TSLQ",
+      "summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval",
+      "fields": {
+        "symbol": "TSLQ",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "41.5%",
+        "news_sent": "+0.25",
+        "combined": "48.9%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:51:28Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:51:12Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TSLQ",
+      "summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval",
+      "fields": {
+        "symbol": "TSLQ",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "41.5%",
+        "news_sent": "+0.25",
+        "combined": "48.9%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:51:12Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:50:55Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
     {
       "timestamp": "2026-12-16T09:50:53Z",
       "level": "INFO",
@@ -813,1153 +1882,6 @@
         "headlines": "0",
         "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       }
-    },
-    {
-      "timestamp": "2026-12-16T09:36:41Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:36:41Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:36:21Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=PRE_MARKET \u00b7 equity=$1000.00 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=+0.00 \u00b7 year_pnl=+0.00 \u00b7 all_time_realized=+0.00",
-      "fields": {
-        "session": "PRE_MARKET",
-        "equity": "$1000.00",
-        "day_pnl": "+0.00",
-        "month_pnl": "+0.00",
-        "year_pnl": "+0.00",
-        "all_time_realized": "+0.00",
-        "open_unrealized": "+0.00",
-        "closed_trades": "0",
-        "win_rate": "0.0%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:36:20Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:36:20Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:36:20Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=40 \u00b7 date=2026-12-16 \u00b7 session=PRE_MARKET",
-      "fields": {
-        "cycle": "40",
-        "date": "2026-12-16",
-        "session": "PRE_MARKET"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:36:04Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:36:04Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:35:47Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:35:47Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:35:31Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:35:31Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:35:11Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T09:35:09Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:35:09Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:34:52Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:34:52Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:34:36Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:34:36Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:34:19Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:34:19Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:33:59Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:33:59Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:33:42Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:33:42Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:33:26Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:33:26Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:33:09Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T09:33:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:33:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:32:45Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:32:45Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:32:29Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:32:29Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:32:12Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:32:12Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:31:56Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:31:55Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:31:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:31:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:31:18Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:31:18Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:31:02Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T09:31:00Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:31:00Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:30:43Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:30:43Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:30:24Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=PRE_MARKET \u00b7 equity=$1000.00 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=+0.00 \u00b7 year_pnl=+0.00 \u00b7 all_time_realized=+0.00",
-      "fields": {
-        "session": "PRE_MARKET",
-        "equity": "$1000.00",
-        "day_pnl": "+0.00",
-        "month_pnl": "+0.00",
-        "year_pnl": "+0.00",
-        "all_time_realized": "+0.00",
-        "open_unrealized": "+0.00",
-        "closed_trades": "0",
-        "win_rate": "0.0%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:30:23Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:30:23Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:30:23Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=20 \u00b7 date=2026-12-16 \u00b7 session=PRE_MARKET",
-      "fields": {
-        "cycle": "20",
-        "date": "2026-12-16",
-        "session": "PRE_MARKET"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:30:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:30:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:29:50Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:29:50Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:29:34Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:29:34Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:29:14Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:29:14Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:28:57Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T09:28:55Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:28:55Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:28:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
     }
   ],
   "ai_engine": {
@@ -1975,7 +1897,7 @@
       "feature_count": 22,
       "val_accuracy_pct": 60.3,
       "val_auc": 0.545,
-      "min_confidence_pct": 48.0
+      "min_confidence_pct": 38.0
     },
     "llm": {
       "enabled": true,
@@ -1987,313 +1909,73 @@
     },
     "sizing": {
       "min_multiplier": 0.5,
-      "max_multiplier": 1.35
+      "max_multiplier": 1.5
     },
     "stats": {
-      "approvals": 0,
-      "vetoes": 114,
-      "total_evaluated": 114
+      "approvals": 4,
+      "vetoes": 0,
+      "total_evaluated": 4
     },
     "recent_decisions": [
       {
-        "timestamp": "2026-12-16T09:50:53.822200+00:00",
-        "symbol": "TSLQ",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4153,
-        "sentiment_score": 0.25,
-        "combined_score": 0.4887,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI VETOED | Low ML confidence (ml=41.5% < 48%, combined=48.9%) | ML=41.5%, News=+0.25 (lexicon_fallback)",
-        "news_summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval"
-      },
-      {
-        "timestamp": "2026-12-16T09:50:53.753265+00:00",
-        "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4039,
-        "sentiment_score": null,
-        "combined_score": 0.4039,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-16T09:50:33.420064+00:00",
-        "symbol": "TSLQ",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4153,
-        "sentiment_score": 0.25,
-        "combined_score": 0.4887,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI VETOED | Low ML confidence (ml=41.5% < 48%, combined=48.9%) | ML=41.5%, News=+0.25 (lexicon_fallback)",
-        "news_summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval"
-      },
-      {
-        "timestamp": "2026-12-16T09:50:33.360280+00:00",
-        "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4039,
-        "sentiment_score": null,
-        "combined_score": 0.4039,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-16T09:50:16.725909+00:00",
-        "symbol": "TSLQ",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4153,
-        "sentiment_score": 0.25,
-        "combined_score": 0.4887,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI VETOED | Low ML confidence (ml=41.5% < 48%, combined=48.9%) | ML=41.5%, News=+0.25 (lexicon_fallback)",
-        "news_summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval"
-      },
-      {
-        "timestamp": "2026-12-16T09:50:16.663884+00:00",
-        "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4039,
-        "sentiment_score": null,
-        "combined_score": 0.4039,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-16T09:50:00.106108+00:00",
-        "symbol": "TSLQ",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4153,
-        "sentiment_score": 0.25,
-        "combined_score": 0.4887,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI VETOED | Low ML confidence (ml=41.5% < 48%, combined=48.9%) | ML=41.5%, News=+0.25 (lexicon_fallback)",
-        "news_summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval"
-      },
-      {
-        "timestamp": "2026-12-16T09:50:00.040971+00:00",
-        "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4039,
-        "sentiment_score": null,
-        "combined_score": 0.4039,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-16T09:49:43.521448+00:00",
-        "symbol": "TSLQ",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4153,
-        "sentiment_score": 0.25,
-        "combined_score": 0.4887,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI VETOED | Low ML confidence (ml=41.5% < 48%, combined=48.9%) | ML=41.5%, News=+0.25 (lexicon_fallback)",
-        "news_summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval"
-      },
-      {
-        "timestamp": "2026-12-16T09:49:43.464339+00:00",
-        "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4039,
-        "sentiment_score": null,
-        "combined_score": 0.4039,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-16T09:49:22.749803+00:00",
-        "symbol": "TSLQ",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4153,
-        "sentiment_score": 0.25,
-        "combined_score": 0.4887,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI VETOED | Low ML confidence (ml=41.5% < 48%, combined=48.9%) | ML=41.5%, News=+0.25 (lexicon_fallback)",
-        "news_summary": "Local news lexicon [inverted TSLA] (5 headlines, bullish +0.25): Tesla Assisted Driving Receives EU-Wide Approval"
-      },
-      {
-        "timestamp": "2026-12-16T09:49:22.684054+00:00",
-        "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4039,
-        "sentiment_score": null,
-        "combined_score": 0.4039,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-16T09:49:05.972062+00:00",
-        "symbol": "TSLQ",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4153,
+        "timestamp": "2026-12-16T09:52:40.503025+00:00",
+        "symbol": "HAIN",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.5,
+        "ml_probability": 0.4489,
         "sentiment_score": -0.65,
-        "combined_score": 0.3312,
+        "combined_score": 0.353,
         "llm_provider": "gemini",
         "llm_model": "gemini-2.5-flash",
         "headlines_count": 5,
-        "reason": "AI VETOED | News/LLM veto (sentiment=-0.65, provider=gemini); Low ML confidence (ml=41.5% < 48%, combined=33.1%) | ML=41.5%, News=-0.65 (gemini)",
-        "news_summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
+        "reason": "AI SIZED (0.50x size) | ML=44.9%, News=-0.65 (gemini), Combined=35.3%",
+        "news_summary": "Barclays lowered price target to $0.10, missed revenue expectations, and macro indexes are weak."
       },
       {
-        "timestamp": "2026-12-16T09:49:05.900139+00:00",
-        "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4039,
-        "sentiment_score": null,
-        "combined_score": 0.4039,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-16T09:48:47.681697+00:00",
+        "timestamp": "2026-12-16T09:52:39.511480+00:00",
         "symbol": "TSLQ",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.91,
         "ml_probability": 0.4153,
-        "sentiment_score": -0.65,
-        "combined_score": 0.3312,
+        "sentiment_score": 0.45,
+        "combined_score": 0.5237,
         "llm_provider": "gemini",
         "llm_model": "gemini-2.5-flash",
         "headlines_count": 5,
-        "reason": "AI VETOED | News/LLM veto (sentiment=-0.65, provider=gemini); Low ML confidence (ml=41.5% < 48%, combined=33.1%) | ML=41.5%, News=-0.65 (gemini)",
-        "news_summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
+        "reason": "AI SIZED (0.91x size) | ML=41.5%, News=+0.45 (gemini), Combined=52.4%",
+        "news_summary": "TSLA EU regulatory approval is bullish for TSLA, but overall mixed news and strong tech uptrend support TSLQ buy."
       },
       {
-        "timestamp": "2026-12-16T09:48:47.623767+00:00",
+        "timestamp": "2026-12-16T09:52:39.336379+00:00",
         "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.51,
         "ml_probability": 0.4039,
         "sentiment_score": null,
         "combined_score": 0.4039,
         "llm_provider": "no_news",
         "llm_model": "none",
         "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "reason": "AI SIZED (0.51x size) | ML=40.4%, News=no_news, Combined=40.4%",
         "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       },
       {
-        "timestamp": "2026-12-16T09:48:31.122685+00:00",
-        "symbol": "TSLQ",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4153,
+        "timestamp": "2026-12-16T09:52:35.325021+00:00",
+        "symbol": "HIMS",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.5,
+        "ml_probability": 0.4175,
         "sentiment_score": -0.65,
-        "combined_score": 0.3312,
+        "combined_score": 0.3326,
         "llm_provider": "gemini",
         "llm_model": "gemini-2.5-flash",
         "headlines_count": 5,
-        "reason": "AI VETOED | News/LLM veto (sentiment=-0.65, provider=gemini); Low ML confidence (ml=41.5% < 48%, combined=33.1%) | ML=41.5%, News=-0.65 (gemini)",
-        "news_summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      },
-      {
-        "timestamp": "2026-12-16T09:48:31.063227+00:00",
-        "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4039,
-        "sentiment_score": null,
-        "combined_score": 0.4039,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-16T09:48:10.897655+00:00",
-        "symbol": "TSLQ",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4153,
-        "sentiment_score": -0.65,
-        "combined_score": 0.3312,
-        "llm_provider": "gemini",
-        "llm_model": "gemini-2.5-flash",
-        "headlines_count": 5,
-        "reason": "AI VETOED | News/LLM veto (sentiment=-0.65, provider=gemini); Low ML confidence (ml=41.5% < 48%, combined=33.1%) | ML=41.5%, News=-0.65 (gemini)",
-        "news_summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      },
-      {
-        "timestamp": "2026-12-16T09:48:10.837990+00:00",
-        "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4039,
-        "sentiment_score": null,
-        "combined_score": 0.4039,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+        "reason": "AI SIZED (0.50x size) | ML=41.7%, News=-0.65 (gemini), Combined=33.3%",
+        "news_summary": "Recent downgrades and severe price target cuts from major banks create strong negative macro headwinds."
       }
     ]
   }
