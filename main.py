@@ -589,6 +589,7 @@ class AutonomousTradingBot:
                     df=bars_by_symbol.get(dec.symbol),
                     strategy_reason=dec.reason,
                     snapshot=dec.snapshot,
+                    bars_by_symbol=bars_by_symbol,
                 )
                 self.audit.log_ai_decision(ai_dec)
                 if not ai_dec.approved:

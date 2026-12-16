@@ -1,37 +1,46 @@
-"""Hybrid AI Gatekeeper: Local ML Confidence Model + LLM News/Sentiment Gate.
+"""Hybrid AI Gatekeeper: Calibrated LightGBM+HGB+LogReg Ensemble + Inverse-Aware Gemini News Gate.
 
 Architecture:
 1. LocalMLModel (0 API tokens):
-   - Trains a scikit-learn HistGradientBoostingClassifier on causal technical &
-     price-action features extracted from the bot's historical OHLCV bars.
-   - Uses triple-barrier forward labeling (1.5x ATR take-profit vs 1.5x ATR stop
-     within a 12-bar horizon) and chronological 80/20 walk-forward validation so
-     accuracy/AUC metrics are strictly out-of-sample.
+   - Extracts 22 strictly causal features per bar: multi-horizon returns (1/3/6/12/24),
+     RSI(14) & delta, Bollinger position & width, EMA distance, ATR%, volatility regime,
+     relative volume, candle microstructure, cyclical time-of-day (sin/cos), inverse-ETF
+     flag, and live SPY/QQQ market-regime & relative-strength features.
+   - Uses strategy-aligned triple-barrier meta-labeling (3.0x ATR take-profit vs
+     2.0x ATR stop-loss over a 24-bar horizon) with 3x sample weights on near-active
+     strategy setups so tree splits focus on real entry candidates.
+   - Trains a diverse blended ensemble (LightGBM + HistGradientBoosting + scaled
+     LogisticRegression) evaluated on a chronological 80/20 walk-forward split with
+     Platt probability calibration on out-of-sample logits.
    - Persists to `ai_model.joblib` and auto-retrains periodically.
 
 2. LLMNewsAnalyzer (triggered ONLY when a BUY signal fires):
-   - Fetches recent headlines for the candidate ticker from Alpaca News API
-     (`data.alpaca.markets/v1beta1/news`, free with existing Alpaca keys) with
-     per-symbol TTL caching to avoid duplicate API calls.
-   - Evaluates headline sentiment & event risk using:
-       a) Gemini (`GEMINI_API_KEY`, default `gemini-2.5-flash`), or
-       b) OpenAI (`OPENAI_API_KEY`, default `gpt-4o-mini`), or
-       c) Deterministic financial lexicon fallback when no LLM key is set.
+   - Maps inverse ETFs to their underlying tickers (`NVD->NVDA`, `SQQQ->QQQ`,
+     `TSLQ->TSLA`, `SPXS->SPY`, etc.) so Alpaca News returns real headlines and
+     explicitly instructs Gemini/OpenAI that bearish underlying news is BULLISH for
+     an inverse ETF (and bullish underlying news is BEARISH / veto risk).
+   - Passes live SPY/QQQ macro regime context into `gemini-2.5-flash` (or OpenAI
+     `gpt-4o-mini`) via Bearer auth with 15-minute per-ticker TTL caching.
+   - Falls back cleanly to an inverse-aware financial headline lexicon when no LLM
+     API key is configured.
 
 3. HybridAIGatekeeper:
-   - Combines ML probability + news sentiment into a unified confidence score.
+   - Combines calibrated ML probability + inverse-aware LLM news sentiment into a
+     unified confidence score.
    - Approves or vetoes BUY entries and outputs a dynamic position-size multiplier
-     (e.g. 0.50x to 1.35x) that still respects RiskManager's hard 10% cap.
+     (0.50x to 1.35x) that strictly respects RiskManager's hard 10% allocation cap.
 """
 
 from __future__ import annotations
 
 import json
 import logging
+import math
 import re
 import time
+import warnings
 from collections import deque
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Mapping
@@ -41,10 +50,21 @@ import numpy as np
 import pandas as pd
 import requests
 from sklearn.ensemble import HistGradientBoostingClassifier
+from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, roc_auc_score
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import StandardScaler
 from ta.momentum import RSIIndicator
 from ta.trend import EMAIndicator
 from ta.volatility import AverageTrueRange, BollingerBands
+
+try:
+    from lightgbm import LGBMClassifier
+
+    HAS_LIGHTGBM = True
+except Exception:  # pragma: no cover - optional fallback if lightgbm unavailable
+    LGBMClassifier = None
+    HAS_LIGHTGBM = False
 
 from config import BotConfig
 from strategy import IndicatorSnapshot
@@ -55,21 +75,44 @@ GEMINI_OPENAI_COMPAT_URL = (
 )
 OPENAI_CHAT_URL = "https://api.openai.com/v1/chat/completions"
 
+# Inverse ETF -> Underlying ticker for news fetching & sentiment inversion
+INVERSE_ETF_UNDERLYING: dict[str, str] = {
+    "SQQQ": "QQQ",
+    "PSQ": "QQQ",
+    "SH": "SPY",
+    "SPXS": "SPY",
+    "SPXU": "SPY",
+    "SOXS": "SOXL",
+    "SDOW": "SPY",
+    "TSLQ": "TSLA",
+    "TSLZ": "TSLA",
+    "NVD": "NVDA",
+    "NVDS": "NVDA",
+}
+
 ML_FEATURE_COLUMNS: tuple[str, ...] = (
     "ret_1",
     "ret_3",
     "ret_6",
     "ret_12",
+    "ret_24",
     "rsi_14",
     "rsi_delta",
     "bb_pos",
     "bb_width",
     "ema_dist",
     "atr_pct",
+    "vol_regime",
     "rel_vol",
     "candle_body",
     "upper_wick",
     "lower_wick",
+    "spy_ret_6",
+    "qqq_ret_6",
+    "rel_strength_qqq",
+    "tod_sin",
+    "tod_cos",
+    "is_inverse_etf",
 )
 
 # Financial headline lexicon for zero-token fallback when no LLM key is configured
@@ -133,7 +176,7 @@ _BEARISH_TERMS: dict[str, float] = {
 
 @dataclass(frozen=True)
 class MLModelMetadata:
-    """Training summary & out-of-sample validation stats for the local ML model."""
+    """Training summary & out-of-sample validation stats for the local ML ensemble."""
 
     trained_at: str = ""
     samples_total: int = 0
@@ -142,7 +185,11 @@ class MLModelMetadata:
     val_accuracy: float = 0.0
     val_auc: float = 0.5
     feature_count: int = len(ML_FEATURE_COLUMNS)
-    model_type: str = "HistGradientBoostingClassifier"
+    model_type: str = (
+        "LGBM+HGB+LogReg Calibrated Ensemble"
+        if HAS_LIGHTGBM
+        else "HGB+LogReg Calibrated Ensemble"
+    )
     ready: bool = False
 
 
@@ -153,7 +200,7 @@ class NewsSentimentResult:
     symbol: str
     provider: str  # "gemini", "openai", "lexicon_fallback", "no_news", "disabled"
     model: str
-    sentiment_score: float  # -1.0 (very bearish) to +1.0 (very bullish)
+    sentiment_score: float  # -1.0 (very bearish) to +1.0 (very bullish) FOR THE TRADED TICKER
     confidence: float  # 0.0 to 1.0
     veto: bool
     summary: str
@@ -201,8 +248,48 @@ def _utc_now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
 
 
-def extract_ml_features(df: pd.DataFrame, ema_window: int = 100) -> pd.DataFrame:
-    """Compute strictly causal technical & price-action features from an OHLCV DataFrame."""
+def _align_benchmark_return(
+    target_index: pd.Index,
+    bench_df: pd.DataFrame | None,
+    periods: int = 6,
+) -> pd.Series:
+    """Align a benchmark's rolling return onto `target_index` without lookahead (ffill only)."""
+    if bench_df is None or bench_df.empty or "close" not in bench_df.columns:
+        return pd.Series(0.0, index=target_index, dtype=float)
+    try:
+        bench_ret = bench_df["close"].astype(float).pct_change(periods)
+        aligned = bench_ret.reindex(target_index, method="ffill").fillna(0.0)
+        return aligned.clip(-0.15, 0.15)
+    except Exception:
+        return pd.Series(0.0, index=target_index, dtype=float)
+
+
+def compute_macro_regime_summary(
+    bars_by_symbol: Mapping[str, pd.DataFrame | None] | None,
+) -> str:
+    """Build a concise live SPY/QQQ macro regime string for the LLM prompt."""
+    if not bars_by_symbol:
+        return "Macro regime unavailable."
+    parts: list[str] = []
+    for idx_sym in ("SPY", "QQQ"):
+        df = bars_by_symbol.get(idx_sym)
+        if df is None or len(df) < 13:
+            continue
+        closes = df["close"].astype(float)
+        r30m = (closes.iloc[-1] / closes.iloc[-7] - 1.0) * 100.0 if len(closes) >= 7 else 0.0
+        r1h = (closes.iloc[-1] / closes.iloc[-13] - 1.0) * 100.0
+        parts.append(f"{idx_sym} 30m={r30m:+.2f}% 1h={r1h:+.2f}%")
+    return ", ".join(parts) if parts else "Macro regime unavailable."
+
+
+def extract_ml_features(
+    df: pd.DataFrame,
+    ema_window: int = 100,
+    symbol: str = "",
+    spy_df: pd.DataFrame | None = None,
+    qqq_df: pd.DataFrame | None = None,
+) -> pd.DataFrame:
+    """Compute 22 strictly causal technical, regime, session & microstructure features."""
     if df is None or df.empty:
         return pd.DataFrame(columns=list(ML_FEATURE_COLUMNS))
 
@@ -218,6 +305,7 @@ def extract_ml_features(df: pd.DataFrame, ema_window: int = 100) -> pd.DataFrame
     ret_3 = close.pct_change(3)
     ret_6 = close.pct_change(6)
     ret_12 = close.pct_change(12)
+    ret_24 = close.pct_change(24)
 
     # Momentum & volatility indicators
     rsi = RSIIndicator(close=close, window=14, fillna=False).rsi()
@@ -237,6 +325,8 @@ def extract_ml_features(df: pd.DataFrame, ema_window: int = 100) -> pd.DataFrame
 
     atr = AverageTrueRange(high=high, low=low, close=close, window=14, fillna=False).average_true_range()
     atr_pct = atr / close.replace(0.0, np.nan)
+    atr_baseline = atr_pct.rolling(window=48, min_periods=10).mean().replace(0.0, np.nan)
+    vol_regime = (atr_pct / atr_baseline).fillna(1.0).clip(0.2, 5.0)
 
     avg_vol = volume.rolling(window=20, min_periods=5).mean().replace(0.0, np.nan)
     rel_vol = (volume / avg_vol).clip(upper=10.0)
@@ -247,40 +337,66 @@ def extract_ml_features(df: pd.DataFrame, ema_window: int = 100) -> pd.DataFrame
     upper_wick = (high - np.maximum(open_, close)) / bar_range
     lower_wick = (np.minimum(open_, close) - low) / bar_range
 
+    # Market regime & relative strength (SPY & QQQ)
+    sym_u = symbol.upper()
+    is_inv = 1.0 if sym_u in INVERSE_ETF_UNDERLYING else 0.0
+    spy_ret_6 = _align_benchmark_return(data.index, spy_df, periods=6)
+    qqq_ret_6 = _align_benchmark_return(data.index, qqq_df, periods=6)
+    rel_strength_qqq = (
+        (ret_6.fillna(0.0) + qqq_ret_6) if is_inv > 0.5 else (ret_6.fillna(0.0) - qqq_ret_6)
+    ).clip(-0.15, 0.15)
+
+    # Cyclical time-of-day encoding (UTC)
+    dt_idx = pd.to_datetime(data.index, utc=True, errors="coerce")
+    if dt_idx.notna().any():
+        minutes_of_day = (dt_idx.hour.fillna(0) * 60 + dt_idx.minute.fillna(0)).to_numpy(dtype=float)
+        angles = 2.0 * math.pi * minutes_of_day / 1440.0
+        tod_sin = pd.Series(np.sin(angles), index=data.index)
+        tod_cos = pd.Series(np.cos(angles), index=data.index)
+    else:
+        tod_sin = pd.Series(0.0, index=data.index)
+        tod_cos = pd.Series(1.0, index=data.index)
+
     feats = pd.DataFrame(
         {
-            "ret_1": ret_1,
-            "ret_3": ret_3,
-            "ret_6": ret_6,
-            "ret_12": ret_12,
+            "ret_1": ret_1.clip(-0.15, 0.15),
+            "ret_3": ret_3.clip(-0.20, 0.20),
+            "ret_6": ret_6.clip(-0.25, 0.25),
+            "ret_12": ret_12.clip(-0.30, 0.30),
+            "ret_24": ret_24.fillna(0.0).clip(-0.35, 0.35),
             "rsi_14": rsi / 100.0,
             "rsi_delta": rsi_delta / 100.0,
             "bb_pos": bb_pos.clip(-2.0, 3.0),
             "bb_width": bb_width.clip(0.0, 0.5),
             "ema_dist": ema_dist.clip(-0.3, 0.3),
             "atr_pct": atr_pct.clip(0.0, 0.2),
+            "vol_regime": vol_regime,
             "rel_vol": rel_vol.fillna(1.0),
             "candle_body": candle_body.fillna(0.0).clip(-1.0, 1.0),
             "upper_wick": upper_wick.fillna(0.0).clip(0.0, 1.0),
             "lower_wick": lower_wick.fillna(0.0).clip(0.0, 1.0),
+            "spy_ret_6": spy_ret_6,
+            "qqq_ret_6": qqq_ret_6,
+            "rel_strength_qqq": rel_strength_qqq,
+            "tod_sin": tod_sin,
+            "tod_cos": tod_cos,
+            "is_inverse_etf": pd.Series(is_inv, index=data.index, dtype=float),
         },
         index=data.index,
     )
     feats["__atr"] = atr
     feats["__close"] = close
-    feats["__high"] = high
-    feats["__low"] = low
     return feats
 
 
 def build_triple_barrier_labels(
     df: pd.DataFrame,
     atr_series: pd.Series,
-    horizon: int = 12,
-    tp_mult: float = 1.5,
-    sl_mult: float = 1.5,
+    horizon: int = 24,
+    tp_mult: float = 3.0,
+    sl_mult: float = 2.0,
 ) -> pd.Series:
-    """Label each bar 1 if forward price hits +tp_mult*ATR before -sl_mult*ATR (or closes higher)."""
+    """Strategy-aligned triple-barrier label: 1 if +tp_mult*ATR hits before -sl_mult*ATR."""
     closes = df["close"].astype(float).to_numpy()
     highs = df["high"].astype(float).to_numpy()
     lows = df["low"].astype(float).to_numpy()
@@ -302,23 +418,170 @@ def build_triple_barrier_labels(
             if hit_tp and not hit_sl:
                 outcome = 1.0
                 break
-            if hit_sl and not hit_tp:
-                outcome = 0.0
-                break
-            if hit_tp and hit_sl:
+            if hit_sl:
                 outcome = 0.0
                 break
         if np.isnan(outcome):
-            # Fallback at horizon expiry: positive net return > +0.10% counts as win
             end_close = closes[min(n - 1, i + horizon)]
-            outcome = 1.0 if end_close > entry * 1.001 else 0.0
+            outcome = 1.0 if end_close > entry * 1.0015 else 0.0
         labels[i] = outcome
 
     return pd.Series(labels, index=df.index, name="target")
 
 
+def _compute_meta_sample_weights(feats_df: pd.DataFrame) -> np.ndarray:
+    """Soft meta-labeling: upweight bars near active pullback/momentum setups (3x weight)."""
+    rsi = feats_df["rsi_14"].to_numpy(dtype=float)
+    bb_pos = feats_df["bb_pos"].to_numpy(dtype=float)
+    rel_vol = feats_df["rel_vol"].to_numpy(dtype=float)
+    ret_1 = feats_df["ret_1"].to_numpy(dtype=float)
+
+    near_pullback = (rsi <= 0.45) | (bb_pos <= 0.35)
+    near_momentum = (ret_1 > 0.0015) & (rel_vol >= 0.85) & (rsi >= 0.48) & (rsi <= 0.72)
+    weights = np.where(near_pullback | near_momentum, 3.0, 1.0)
+    return weights.astype(float)
+
+
+class _CalibratedEnsemble:
+    """Blended LightGBM + HistGradientBoosting + LogisticRegression with Platt calibration."""
+
+    def __init__(self) -> None:
+        self.models: list[tuple[str, float, Any]] = []
+        self.calibrator: LogisticRegression | None = None
+
+    @staticmethod
+    def _build_base_learners() -> list[tuple[str, float, Any]]:
+        learners: list[tuple[str, float, Any]] = []
+        if HAS_LIGHTGBM and LGBMClassifier is not None:
+            learners.append(
+                (
+                    "lgbm",
+                    0.45,
+                    LGBMClassifier(
+                        n_estimators=120,
+                        max_depth=4,
+                        num_leaves=15,
+                        learning_rate=0.05,
+                        subsample=0.8,
+                        colsample_bytree=0.8,
+                        min_child_samples=25,
+                        reg_alpha=0.5,
+                        reg_lambda=1.5,
+                        random_state=42,
+                        verbosity=-1,
+                        n_jobs=2,
+                    ),
+                )
+            )
+            hgb_w = 0.35
+        else:
+            hgb_w = 0.75
+
+        learners.append(
+            (
+                "hgb",
+                hgb_w,
+                HistGradientBoostingClassifier(
+                    max_iter=100,
+                    max_depth=4,
+                    learning_rate=0.06,
+                    min_samples_leaf=25,
+                    l2_regularization=1.5,
+                    random_state=42,
+                ),
+            )
+        )
+        learners.append(
+            (
+                "logreg",
+                0.20,
+                Pipeline(
+                    [
+                        ("scaler", StandardScaler()),
+                        ("clf", LogisticRegression(C=0.5, max_iter=300, random_state=42)),
+                    ]
+                ),
+            )
+        )
+        return learners
+
+    def fit_and_validate(
+        self,
+        x_mat: np.ndarray,
+        y_vec: np.ndarray,
+        sample_weight: np.ndarray,
+    ) -> tuple[float, float]:
+        """Walk-forward 80/20 validation + Platt calibration + full refit."""
+        split_idx = int(len(y_vec) * 0.80)
+        x_tr, x_va = x_mat[:split_idx], x_mat[split_idx:]
+        y_tr, y_va = y_vec[:split_idx], y_vec[split_idx:]
+        w_tr = sample_weight[:split_idx]
+
+        # 1. Fit validation learners on first 80%
+        val_learners = self._build_base_learners()
+        val_blend = np.zeros(len(y_va), dtype=float)
+        total_w = 0.0
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            for name, weight, clf in val_learners:
+                if name == "logreg":
+                    clf.fit(x_tr, y_tr, clf__sample_weight=w_tr)
+                else:
+                    clf.fit(x_tr, y_tr, sample_weight=w_tr)
+                probs = clf.predict_proba(x_va)[:, 1]
+                val_blend += weight * probs
+                total_w += weight
+        val_blend = np.clip(val_blend / max(total_w, 1e-6), 1e-5, 1.0 - 1e-5)
+
+        val_preds = (val_blend >= 0.5).astype(int)
+        val_acc = float(accuracy_score(y_va, val_preds))
+        val_auc = (
+            float(roc_auc_score(y_va, val_blend)) if len(np.unique(y_va)) > 1 else 0.5
+        )
+
+        # 2. Fit Platt calibrator on out-of-sample validation logits
+        calibrator: LogisticRegression | None = None
+        if len(y_va) >= 40 and len(np.unique(y_va)) > 1:
+            logits = np.log(val_blend / (1.0 - val_blend)).reshape(-1, 1)
+            cal = LogisticRegression(C=1.0, max_iter=200)
+            cal.fit(logits, y_va)
+            # Only keep calibrator if slope is positive (preserves ranking)
+            if float(cal.coef_[0, 0]) > 0.05:
+                calibrator = cal
+
+        # 3. Refit final production ensemble on 100% of labeled data
+        final_learners = self._build_base_learners()
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            for name, _weight, clf in final_learners:
+                if name == "logreg":
+                    clf.fit(x_mat, y_vec, clf__sample_weight=sample_weight)
+                else:
+                    clf.fit(x_mat, y_vec, sample_weight=sample_weight)
+
+        self.models = final_learners
+        self.calibrator = calibrator
+        return val_acc, val_auc
+
+    def predict_proba_positive(self, x_row: np.ndarray) -> float:
+        blend = 0.0
+        total_w = 0.0
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            for _name, weight, clf in self.models:
+                p = float(clf.predict_proba(x_row)[0, 1])
+                blend += weight * p
+                total_w += weight
+        raw_p = float(np.clip(blend / max(total_w, 1e-6), 1e-5, 1.0 - 1e-5))
+        if self.calibrator is not None:
+            logit = np.array([[math.log(raw_p / (1.0 - raw_p))]], dtype=float)
+            cal_p = float(self.calibrator.predict_proba(logit)[0, 1])
+            return max(0.0, min(1.0, cal_p))
+        return max(0.0, min(1.0, raw_p))
+
+
 class LocalMLModel:
-    """Zero-token local scikit-learn classifier predicting probability of profitable BUY setups."""
+    """Zero-token local calibrated ML ensemble predicting probability of profitable BUY setups."""
 
     def __init__(
         self,
@@ -331,7 +594,7 @@ class LocalMLModel:
         self.ema_window = ema_window
         self.retrain_hours = max(0.5, float(retrain_hours))
         self.logger = logger or logging.getLogger("alpaca_bot.ai_ml")
-        self.model: HistGradientBoostingClassifier | None = None
+        self.ensemble: _CalibratedEnsemble | None = None
         self.metadata = MLModelMetadata()
         self._last_train_mono: float = 0.0
         self._load_if_exists()
@@ -341,24 +604,30 @@ class LocalMLModel:
             return
         try:
             bundle = joblib.load(self.model_path)
-            if isinstance(bundle, dict) and "model" in bundle and "metadata" in bundle:
-                self.model = bundle["model"]
-                meta_dict = bundle["metadata"]
-                self.metadata = MLModelMetadata(**meta_dict)
+            if (
+                isinstance(bundle, dict)
+                and "ensemble" in bundle
+                and "metadata" in bundle
+                and bundle["metadata"].get("feature_count") == len(ML_FEATURE_COLUMNS)
+            ):
+                self.ensemble = bundle["ensemble"]
+                self.metadata = MLModelMetadata(**bundle["metadata"])
                 self._last_train_mono = time.monotonic()
                 self.logger.info(
-                    "Loaded cached Local ML model (%d samples, val_acc=%.1f%%, val_auc=%.3f).",
+                    "Loaded cached Local ML ensemble (%d samples, val_acc=%.1f%%, val_auc=%.3f).",
                     self.metadata.samples_total,
                     self.metadata.val_accuracy * 100.0,
                     self.metadata.val_auc,
                 )
         except Exception as exc:
-            self.logger.warning("Could not load cached ML model %s: %s", self.model_path, exc)
-            self.model = None
+            self.logger.warning("Could not load cached ML model %s (will retrain): %s", self.model_path, exc)
+            self.ensemble = None
             self.metadata = MLModelMetadata()
 
     def needs_retraining(self) -> bool:
-        if self.model is None or not self.metadata.ready:
+        if self.ensemble is None or not self.metadata.ready:
+            return True
+        if self.metadata.feature_count != len(ML_FEATURE_COLUMNS):
             return True
         if self.metadata.trained_at:
             try:
@@ -371,15 +640,25 @@ class LocalMLModel:
         return (time.monotonic() - self._last_train_mono) >= self.retrain_hours * 3600.0
 
     def train(self, bars_by_symbol: Mapping[str, pd.DataFrame | None]) -> MLModelMetadata:
-        """Train on historical OHLCV bars across the watchlist using walk-forward validation."""
+        """Train calibrated LightGBM+HGB+LogReg ensemble on historical OHLCV bars."""
+        spy_df = bars_by_symbol.get("SPY")
+        qqq_df = bars_by_symbol.get("QQQ")
+
         frames_x: list[pd.DataFrame] = []
         frames_y: list[pd.Series] = []
+        frames_w: list[np.ndarray] = []
         symbols_used = 0
 
         for sym, df in bars_by_symbol.items():
             if df is None or len(df) < 80:
                 continue
-            feats = extract_ml_features(df, ema_window=self.ema_window)
+            feats = extract_ml_features(
+                df,
+                ema_window=self.ema_window,
+                symbol=sym,
+                spy_df=spy_df,
+                qqq_df=qqq_df,
+            )
             labels = build_triple_barrier_labels(df, feats["__atr"])
             valid_mask = labels.notna() & feats[list(ML_FEATURE_COLUMNS)].notna().all(axis=1)
             if int(valid_mask.sum()) < 25:
@@ -387,8 +666,10 @@ class LocalMLModel:
             x_sym = feats.loc[valid_mask, list(ML_FEATURE_COLUMNS)].copy()
             x_sym["__ts"] = pd.to_datetime(x_sym.index, utc=True, errors="coerce")
             y_sym = labels.loc[valid_mask].astype(int)
+            w_sym = _compute_meta_sample_weights(x_sym)
             frames_x.append(x_sym)
             frames_y.append(y_sym)
+            frames_w.append(w_sym)
             symbols_used += 1
 
         if not frames_x:
@@ -397,12 +678,14 @@ class LocalMLModel:
 
         all_x = pd.concat(frames_x, ignore_index=True)
         all_y = pd.concat(frames_y, ignore_index=True)
+        all_w = np.concatenate(frames_w)
 
         # Chronological ordering for honest walk-forward split
         if "__ts" in all_x.columns and all_x["__ts"].notna().any():
-            order = all_x["__ts"].argsort(kind="mergesort")
+            order = all_x["__ts"].argsort(kind="mergesort").to_numpy()
             all_x = all_x.iloc[order].reset_index(drop=True)
             all_y = all_y.iloc[order].reset_index(drop=True)
+            all_w = all_w[order]
 
         x_mat = all_x[list(ML_FEATURE_COLUMNS)].to_numpy(dtype=float)
         y_vec = all_y.to_numpy(dtype=int)
@@ -414,40 +697,10 @@ class LocalMLModel:
             )
             return self.metadata
 
-        split_idx = int(len(y_vec) * 0.80)
-        x_train, x_val = x_mat[:split_idx], x_mat[split_idx:]
-        y_train, y_val = y_vec[:split_idx], y_vec[split_idx:]
+        ensemble = _CalibratedEnsemble()
+        val_acc, val_auc = ensemble.fit_and_validate(x_mat, y_vec, all_w)
 
-        val_model = HistGradientBoostingClassifier(
-            max_iter=80,
-            max_depth=4,
-            learning_rate=0.08,
-            min_samples_leaf=20,
-            l2_regularization=1.0,
-            random_state=42,
-        )
-        val_model.fit(x_train, y_train)
-        val_probs = val_model.predict_proba(x_val)[:, 1]
-        val_preds = (val_probs >= 0.5).astype(int)
-        val_acc = float(accuracy_score(y_val, val_preds))
-        val_auc = (
-            float(roc_auc_score(y_val, val_probs))
-            if len(np.unique(y_val)) > 1
-            else 0.5
-        )
-
-        # Refit final production model on all labeled samples
-        final_model = HistGradientBoostingClassifier(
-            max_iter=80,
-            max_depth=4,
-            learning_rate=0.08,
-            min_samples_leaf=20,
-            l2_regularization=1.0,
-            random_state=42,
-        )
-        final_model.fit(x_mat, y_vec)
-
-        self.model = final_model
+        self.ensemble = ensemble
         self.metadata = MLModelMetadata(
             trained_at=_utc_now_iso(),
             samples_total=int(len(y_vec)),
@@ -456,7 +709,11 @@ class LocalMLModel:
             val_accuracy=round(val_acc, 4),
             val_auc=round(val_auc, 4),
             feature_count=len(ML_FEATURE_COLUMNS),
-            model_type="HistGradientBoostingClassifier",
+            model_type=(
+                "LGBM+HGB+LogReg Calibrated Ensemble"
+                if HAS_LIGHTGBM
+                else "HGB+LogReg Calibrated Ensemble"
+            ),
             ready=True,
         )
         self._last_train_mono = time.monotonic()
@@ -465,7 +722,7 @@ class LocalMLModel:
             self.model_path.parent.mkdir(parents=True, exist_ok=True)
             tmp_path = self.model_path.with_suffix(".joblib.tmp")
             joblib.dump(
-                {"model": self.model, "metadata": asdict(self.metadata)},
+                {"ensemble": self.ensemble, "metadata": asdict(self.metadata)},
                 tmp_path,
             )
             tmp_path.replace(self.model_path)
@@ -473,7 +730,8 @@ class LocalMLModel:
             self.logger.warning("Failed to persist Local ML model to %s: %s", self.model_path, exc)
 
         self.logger.info(
-            "Local ML model trained | samples=%d across %d symbols | val_acc=%.1f%% | val_auc=%.3f",
+            "Local ML ensemble trained (%s) | samples=%d across %d symbols | val_acc=%.1f%% | val_auc=%.3f",
+            self.metadata.model_type,
             self.metadata.samples_total,
             self.metadata.symbols_used,
             self.metadata.val_accuracy * 100.0,
@@ -481,24 +739,33 @@ class LocalMLModel:
         )
         return self.metadata
 
-    def predict_probability(self, df: pd.DataFrame | None) -> float | None:
-        """Predict probability [0.0, 1.0] that the latest bar leads to a profitable move."""
-        if self.model is None or not self.metadata.ready or df is None or len(df) < 25:
+    def predict_probability(
+        self,
+        df: pd.DataFrame | None,
+        symbol: str = "",
+        spy_df: pd.DataFrame | None = None,
+        qqq_df: pd.DataFrame | None = None,
+    ) -> float | None:
+        """Predict calibrated probability [0.0, 1.0] that the latest bar leads to a win."""
+        if self.ensemble is None or not self.metadata.ready or df is None or len(df) < 25:
             return None
         try:
-            feats = extract_ml_features(df, ema_window=self.ema_window)
-            latest = feats[list(ML_FEATURE_COLUMNS)].iloc[[-1]]
-            if latest.isna().any(axis=None):
-                latest = latest.fillna(0.0)
-            prob = float(self.model.predict_proba(latest.to_numpy(dtype=float))[0, 1])
-            return max(0.0, min(1.0, prob))
+            feats = extract_ml_features(
+                df,
+                ema_window=self.ema_window,
+                symbol=symbol,
+                spy_df=spy_df,
+                qqq_df=qqq_df,
+            )
+            latest = feats[list(ML_FEATURE_COLUMNS)].iloc[[-1]].fillna(0.0)
+            return self.ensemble.predict_proba_positive(latest.to_numpy(dtype=float))
         except Exception as exc:
             self.logger.warning("Local ML prediction error: %s", exc)
             return None
 
 
 class LLMNewsAnalyzer:
-    """Fetches live Alpaca News and evaluates sentiment via Gemini, OpenAI, or local lexicon fallback."""
+    """Fetches live Alpaca News (with inverse-ETF mapping) and evaluates via Gemini/OpenAI/lexicon."""
 
     def __init__(
         self,
@@ -524,13 +791,15 @@ class LLMNewsAnalyzer:
         return ("lexicon_fallback", "financial-lexicon-v1")
 
     def fetch_recent_news(self, symbol: str, limit: int = 5) -> list[dict[str, str]]:
-        """Fetch latest headlines for `symbol` from Alpaca's free News endpoint."""
+        """Fetch latest headlines for `symbol` (or its underlying if inverse ETF)."""
         if not self.config.alpaca_api_key or not self.config.alpaca_secret_key:
             return []
+        sym = symbol.upper()
+        news_symbol = INVERSE_ETF_UNDERLYING.get(sym, sym)
         try:
             resp = self.http.get(
                 ALPACA_NEWS_URL,
-                params={"symbols": symbol.upper(), "limit": limit, "sort": "desc"},
+                params={"symbols": news_symbol, "limit": limit, "sort": "desc"},
                 headers={
                     "APCA-API-KEY-ID": self.config.alpaca_api_key,
                     "APCA-API-SECRET-KEY": self.config.alpaca_secret_key,
@@ -539,7 +808,10 @@ class LLMNewsAnalyzer:
             )
             if resp.status_code != 200:
                 self.logger.debug(
-                    "Alpaca News returned HTTP %s for %s", resp.status_code, symbol
+                    "Alpaca News returned HTTP %s for %s (queried %s)",
+                    resp.status_code,
+                    sym,
+                    news_symbol,
                 )
                 return []
             payload = resp.json()
@@ -560,7 +832,7 @@ class LLMNewsAnalyzer:
                 )
             return out
         except Exception as exc:
-            self.logger.debug("Alpaca News fetch error for %s: %s", symbol, exc)
+            self.logger.debug("Alpaca News fetch error for %s: %s", sym, exc)
             return []
 
     @staticmethod
@@ -568,7 +840,6 @@ class LLMNewsAnalyzer:
         text = raw_text.strip()
         if not text:
             return None
-        # Strip optional markdown code fences
         if text.startswith("```"):
             text = re.sub(r"^```(?:json)?\s*", "", text)
             text = re.sub(r"\s*```$", "", text)
@@ -591,7 +862,10 @@ class LLMNewsAnalyzer:
         strategy_reason: str,
         snapshot: IndicatorSnapshot | None,
         news_items: list[dict[str, str]],
+        macro_context: str = "",
     ) -> str:
+        sym = symbol.upper()
+        underlying = INVERSE_ETF_UNDERLYING.get(sym)
         news_lines = []
         for idx, item in enumerate(news_items[:5], start=1):
             ts = item.get("created_at", "")[:16]
@@ -608,18 +882,28 @@ class LLMNewsAnalyzer:
                 f"RelVol={snapshot.rel_volume:.2f}x, ATR=${snapshot.atr:.2f}."
             )
 
+        inverse_note = ""
+        if underlying:
+            inverse_note = (
+                f"CRITICAL: {sym} is an INVERSE (short) ETF tracking {underlying}. "
+                f"The headlines below are for {underlying}. "
+                f"Bearish/bad news for {underlying} is BULLISH (positive sentiment_score) for buying {sym}. "
+                f"Strong bullish catalysts for {underlying} (earnings beat, upgrade, surge) are BEARISH for {sym} and should set veto=true.\n"
+            )
+
         return (
-            "You are a quantitative risk-gate analyst for an automated US equity paper-trading bot.\n"
-            f"Candidate BUY ticker: {symbol}\n"
+            "You are a quantitative risk-gate analyst for an automated 5-minute US equity paper-trading bot.\n"
+            f"Candidate BUY ticker: {sym}\n"
+            f"{inverse_note}"
             f"Technical trigger: {strategy_reason}\n"
             f"Market snapshot: {snap_line}\n"
-            f"Latest news:\n{news_block}\n\n"
-            "Evaluate whether recent news supports, is neutral to, or contradicts a short-term long entry.\n"
-            "Set veto=true ONLY if there is a clear major negative catalyst (earnings miss, guidance cut, "
-            "fraud/SEC investigation, dilution/offering, crash/downgrade shock).\n"
+            f"Macro regime: {macro_context or 'Unavailable'}\n"
+            f"Latest news ({underlying or sym}):\n{news_block}\n\n"
+            f"Score sentiment_score strictly from the perspective of BUYING {sym} right now.\n"
+            "Set veto=true ONLY if there is a clear major catalyst against this trade.\n"
             "Respond with ONLY a valid JSON object matching this exact schema:\n"
             '{"sentiment_score": <float -1.0 to 1.0>, "confidence": <float 0.0 to 1.0>, '
-            '"veto": <true|false>, "summary": "<concise 1-sentence reason <= 110 chars>"}'
+            '"veto": <true|false>, "summary": "<concise 1-sentence reason <= 115 chars>"}'
         )
 
     def _call_gemini(self, prompt: str) -> dict[str, Any] | None:
@@ -683,15 +967,17 @@ class LLMNewsAnalyzer:
     def _lexicon_score(
         symbol: str, news_items: list[dict[str, str]]
     ) -> NewsSentimentResult:
+        sym = symbol.upper()
+        underlying = INVERSE_ETF_UNDERLYING.get(sym)
         if not news_items:
             return NewsSentimentResult(
-                symbol=symbol,
+                symbol=sym,
                 provider="no_news",
                 model="none",
                 sentiment_score=0.0,
                 confidence=0.3,
                 veto=False,
-                summary="No recent Alpaca news headlines; relying on Local ML score.",
+                summary="No recent Alpaca news headlines; relying on Local ML ensemble.",
                 headlines=(),
                 timestamp=_utc_now_iso(),
             )
@@ -710,18 +996,21 @@ class LLMNewsAnalyzer:
                     total += weight
                     hits += 1
 
-        score = max(-1.0, min(1.0, round(total / max(1.0, len(news_items) * 0.6), 3)))
+        raw_score = max(-1.0, min(1.0, round(total / max(1.0, len(news_items) * 0.6), 3)))
+        # Invert polarity for inverse ETFs (bad underlying news = bullish for inverse ETF)
+        score = round(-raw_score, 3) if underlying else raw_score
         veto = score <= -0.50
         tone = "bullish" if score >= 0.20 else ("bearish" if score <= -0.20 else "neutral")
-        top_headline = headlines[0][:75] if headlines else ""
+        inv_tag = f" [inverted {underlying}]" if underlying else ""
+        top_headline = headlines[0][:70] if headlines else ""
         return NewsSentimentResult(
-            symbol=symbol,
+            symbol=sym,
             provider="lexicon_fallback",
             model="financial-lexicon-v1",
             sentiment_score=score,
             confidence=min(0.85, 0.35 + 0.1 * hits),
             veto=veto,
-            summary=f"Local news lexicon ({len(headlines)} headlines, {tone} {score:+.2f}): {top_headline}",
+            summary=f"Local news lexicon{inv_tag} ({len(headlines)} headlines, {tone} {score:+.2f}): {top_headline}",
             headlines=headlines,
             timestamp=_utc_now_iso(),
         )
@@ -731,6 +1020,7 @@ class LLMNewsAnalyzer:
         symbol: str,
         strategy_reason: str = "",
         snapshot: IndicatorSnapshot | None = None,
+        macro_context: str = "",
     ) -> NewsSentimentResult:
         """Analyze live news sentiment for a BUY candidate with TTL caching."""
         sym = symbol.upper()
@@ -770,7 +1060,13 @@ class LLMNewsAnalyzer:
 
         result: NewsSentimentResult | None = None
         if news_items and provider in {"gemini", "openai"}:
-            prompt = self._build_llm_prompt(sym, strategy_reason, snapshot, news_items)
+            prompt = self._build_llm_prompt(
+                sym,
+                strategy_reason,
+                snapshot,
+                news_items,
+                macro_context=macro_context,
+            )
             try:
                 parsed = (
                     self._call_gemini(prompt)
@@ -809,7 +1105,7 @@ class LLMNewsAnalyzer:
 
 
 class HybridAIGatekeeper:
-    """Combines Local ML confidence + LLM news/sentiment into entry approval & position sizing."""
+    """Combines Calibrated Local ML Ensemble + Inverse-Aware LLM News Gate into approval & sizing."""
 
     def __init__(
         self,
@@ -832,7 +1128,7 @@ class HybridAIGatekeeper:
         self._vetoes_count: int = 0
 
     def maybe_train_ml(self, bars_by_symbol: Mapping[str, pd.DataFrame | None]) -> bool:
-        """Train or refresh the local ML model when needed using already-fetched bars."""
+        """Train or refresh the local ML ensemble when needed using already-fetched bars."""
         if not self.config.ai_enabled or not self.config.ai_ml_enabled:
             return False
         if not self.ml_model.needs_retraining():
@@ -846,7 +1142,6 @@ class HybridAIGatekeeper:
         max_m = self.config.ai_max_size_multiplier
         if max_m <= min_m:
             return round(min_m, 2)
-        # Neutral baseline at 0.55 -> ~1.0x; lower scales down, higher scales up
         if combined_score >= 0.55:
             frac = min(1.0, (combined_score - 0.55) / 0.25)
             mult = 1.0 + frac * (max_m - 1.0)
@@ -861,6 +1156,7 @@ class HybridAIGatekeeper:
         df: pd.DataFrame | None,
         strategy_reason: str = "",
         snapshot: IndicatorSnapshot | None = None,
+        bars_by_symbol: Mapping[str, pd.DataFrame | None] | None = None,
     ) -> AIDecision:
         """Run Hybrid AI gatekeeper on a candidate BUY signal."""
         sym = symbol.upper()
@@ -881,16 +1177,26 @@ class HybridAIGatekeeper:
                 timestamp=now_iso,
             )
 
-        # 1. Local ML probability (0 tokens)
+        spy_df = bars_by_symbol.get("SPY") if bars_by_symbol else None
+        qqq_df = bars_by_symbol.get("QQQ") if bars_by_symbol else None
+        macro_context = compute_macro_regime_summary(bars_by_symbol)
+
+        # 1. Local ML calibrated probability (0 tokens)
         ml_prob: float | None = None
         if self.config.ai_ml_enabled:
-            ml_prob = self.ml_model.predict_probability(df)
+            ml_prob = self.ml_model.predict_probability(
+                df,
+                symbol=sym,
+                spy_df=spy_df,
+                qqq_df=qqq_df,
+            )
 
-        # 2. LLM / News sentiment gate (only called here, on BUY signals)
+        # 2. Inverse-aware LLM / News sentiment gate (only called on BUY signals)
         news_res = self.news_analyzer.analyze(
             symbol=sym,
             strategy_reason=strategy_reason,
             snapshot=snapshot,
+            macro_context=macro_context,
         )
 
         # 3. Blend ML confidence and News sentiment
@@ -966,7 +1272,7 @@ class HybridAIGatekeeper:
         meta = self.ml_model.metadata
         return {
             "enabled": self.config.ai_enabled,
-            "mode": "Hybrid (Local ML + LLM News Gatekeeper & Sizer)",
+            "mode": "Hybrid (Calibrated LGBM Ensemble + Inverse-Aware LLM Gate)",
             "ml": {
                 "enabled": self.config.ai_ml_enabled,
                 "ready": meta.ready,
@@ -974,6 +1280,7 @@ class HybridAIGatekeeper:
                 "trained_at": meta.trained_at,
                 "samples_total": meta.samples_total,
                 "symbols_used": meta.symbols_used,
+                "feature_count": meta.feature_count,
                 "val_accuracy_pct": round(meta.val_accuracy * 100.0, 1),
                 "val_auc": round(meta.val_auc, 3),
                 "min_confidence_pct": round(self.config.ai_ml_min_confidence * 100.0, 1),

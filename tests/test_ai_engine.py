@@ -258,3 +258,34 @@ def test_risk_manager_respects_ai_size_multiplier_and_hard_cap(tmp_path: Path) -
     assert reduced.trade_plan.qty < base.trade_plan.qty < boosted.trade_plan.qty
     # Hard 10% allocation cap still holds even when AI boosts sizing
     assert boosted.trade_plan.allocation_pct <= 0.10
+
+
+def test_inverse_etf_maps_to_underlying_news_and_inverts_sentiment(tmp_path: Path) -> None:
+    cfg = BotConfig(
+        alpaca_api_key="test_key",
+        alpaca_secret_key="test_secret",
+        ai_enabled=True,
+        ai_model_path=tmp_path / "ai_model.joblib",
+    )
+    mock_http = MagicMock()
+    news_resp = MagicMock()
+    news_resp.status_code = 200
+    news_resp.json.return_value = {
+        "news": [
+            {
+                "headline": "NVDA plunges after SEC probe and guidance cut",
+                "summary": "Shares crash on investigation.",
+                "created_at": "2026-12-16T06:00:00Z",
+            }
+        ]
+    }
+    mock_http.get.return_value = news_resp
+
+    analyzer = LLMNewsAnalyzer(cfg, http_session=mock_http)
+    res = analyzer.analyze("NVD")
+    # Must query underlying NVDA news
+    assert mock_http.get.call_args.kwargs["params"]["symbols"] == "NVDA"
+    # Bad news for NVDA must be BULLISH (+) for inverse ETF NVD
+    assert res.sentiment_score > 0.3
+    assert res.veto is False
+

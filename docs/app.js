@@ -965,7 +965,11 @@
         : `Local ML (0 tokens) + Alpaca News Lexicon (set GEMINI_API_KEY or OPENAI_API_KEY to activate LLM)`;
     }
 
-    if (mlStatus) mlStatus.textContent = ml.ready ? "Ready" : "Warming up";
+    if (mlStatus) {
+      mlStatus.textContent = ml.ready
+        ? `${ml.model_type || "Ensemble"} (${ml.feature_count || 22}f)`
+        : "Warming up";
+    }
     if (mlAcc) mlAcc.textContent = ml.ready ? `${Number(ml.val_accuracy_pct || 0).toFixed(1)}%` : "—";
     if (mlAuc) mlAuc.textContent = ml.ready ? Number(ml.val_auc || 0).toFixed(3) : "—";
     if (mlSamples) {
