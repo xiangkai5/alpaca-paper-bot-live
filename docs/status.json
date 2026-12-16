@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:17:39Z",
+  "updated_at": "2026-12-16T23:19:44Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,48 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-16T23:18:12Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$911.48 \u00b7 day_pnl=-26.96 \u00b7 month_pnl=-26.96 \u00b7 year_pnl=-26.96 \u00b7 all_time_realized=-26.96",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$911.48",
+        "day_pnl": "-26.96",
+        "month_pnl": "-26.96",
+        "year_pnl": "-26.96",
+        "all_time_realized": "-26.96",
+        "open_unrealized": "+0.00",
+        "closed_trades": "27",
+        "win_rate": "7.4%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T23:18:11Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=140 \u00b7 date=2026-12-16 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "140",
+        "date": "2026-12-16",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T23:17:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-16T23:15:29Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -6206,42 +6248,6 @@
       "fields": {
         "symbol": "UVXY",
         "reason": "Entry rejected: below EMA(100) trend filter (22.37 <= 22.95)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:25:05Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "NVD",
-      "summary": "Entry rejected: below EMA(100) trend filter (6.70 <= 6.81)",
-      "fields": {
-        "symbol": "NVD",
-        "reason": "Entry rejected: below EMA(100) trend filter (6.70 <= 6.81)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:25:05Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "TSLQ",
-      "summary": "Entry rejected: below EMA(100) trend filter (14.77 <= 15.00)",
-      "fields": {
-        "symbol": "TSLQ",
-        "reason": "Entry rejected: below EMA(100) trend filter (14.77 <= 15.00)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:25:05Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SDOW",
-      "summary": "Entry rejected: below EMA(100) trend filter (30.39 <= 30.58)",
-      "fields": {
-        "symbol": "SDOW",
-        "reason": "Entry rejected: below EMA(100) trend filter (30.39 <= 30.58)"
       }
     }
   ],
