@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:28:17Z",
+  "updated_at": "2026-12-16T23:30:21Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,28 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-16T23:30:20Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=180 \u00b7 date=2026-12-16 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "180",
+        "date": "2026-12-16",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T23:28:19Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-16T23:26:09Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -6224,30 +6246,6 @@
       "fields": {
         "symbol": "CSAI",
         "reason": "In uptrend (>EMA100 0.74) \u2014 waiting for dip (<=BB_low 0.73 & RSI<42) or momentum impulse (EMA9=0.76/EMA21=0.76, RSI=51.3, prev=0.72)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:25:24Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "OLB",
-      "summary": "In uptrend (>EMA100 0.20) \u2014 waiting for dip (<=BB_low 0.19 & RSI<42) or momentum impulse (EMA9=0.21/EMA21=0.21, RSI=58.2, prev=0.23)",
-      "fields": {
-        "symbol": "OLB",
-        "reason": "In uptrend (>EMA100 0.20) \u2014 waiting for dip (<=BB_low 0.19 & RSI<42) or momentum impulse (EMA9=0.21/EMA21=0.21, RSI=58.2, prev=0.23)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:25:24Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "RKLB",
-      "summary": "Entry rejected: below EMA(100) trend filter (53.76 <= 53.82)",
-      "fields": {
-        "symbol": "RKLB",
-        "reason": "Entry rejected: below EMA(100) trend filter (53.76 <= 53.82)"
       }
     }
   ],
