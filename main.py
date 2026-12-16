@@ -694,6 +694,36 @@ class AutonomousTradingBot:
                         f"Failed to exit position {dec.symbol}: {exc}", exc_info=True
                     )
 
+        # Pass 1C: Cancel stale resting unfilled BUY limit orders (>= 15 min old)
+        # Prevents buying power from staying locked all day in missed extended-hours limit buys.
+        stale_cancelled_buy_syms: set[str] = set()
+        for o in open_orders:
+            if o.side != "buy" or o.order_type != "limit" or o.symbol in broker_positions:
+                continue
+            if not o.created_at:
+                continue
+            try:
+                created_dt = datetime.fromisoformat(o.created_at.replace("Z", "+00:00"))
+                if created_dt.tzinfo is None:
+                    created_dt = created_dt.replace(tzinfo=timezone.utc)
+                age_sec = (clock.timestamp - created_dt).total_seconds()
+            except ValueError:
+                age_sec = 0.0
+            if age_sec >= 900.0:
+                try:
+                    self.broker.cancel_open_orders_for_symbol(o.symbol)
+                    stale_cancelled_buy_syms.add(o.symbol)
+                    self.audit.log_info(
+                        f"Cancelled stale unfilled BUY limit order for {o.symbol} "
+                        f"(limit=${o.limit_price or 0:.2f}, age={int(age_sec // 60)}m) to free buying power."
+                    )
+                except Exception as exc:
+                    self.audit.log_error(f"Failed to cancel stale BUY order for {o.symbol}: {exc}")
+
+        if stale_cancelled_buy_syms:
+            account = self.broker.get_account()
+            open_orders = [o for o in open_orders if o.symbol not in stale_cancelled_buy_syms]
+
         # Pass 2: Process BUY signals & log rejected signals
         active_open_symbols = set(broker_positions.keys())
         pending_buy_symbols = {

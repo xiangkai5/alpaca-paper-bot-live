@@ -2,9 +2,11 @@ name: Autonomous Alpaca 24/5 Hybrid AI Bot
 
 on:
   schedule:
-    # Run every 5 minutes Mon-Fri (24/5) + Sunday overnight open (23:00-23:55 UTC)
-    - cron: "*/5 * * * 1-5"
-    - cron: "*/5 23 * * 0"
+    # Run every 15 minutes Mon-Fri (24/5) + Sunday overnight open (23:00-23:45 UTC).
+    # Each job runs 3 scan cycles (3m apart) for near-continuous 3-minute monitoring
+    # while avoiding GitHub's 5-minute cron throttling.
+    - cron: "*/15 * * * 1-5"
+    - cron: "*/15 23 * * 0"
   workflow_dispatch:
 
 permissions:
@@ -17,7 +19,7 @@ concurrency:
 jobs:
   trade-cycle:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 13
 
     steps:
       - name: Checkout repository
@@ -64,7 +66,7 @@ jobs:
           fi
           echo "SECRETS_READY=true" >> "$GITHUB_ENV"
 
-      - name: Run one autonomous Hybrid AI trading cycle
+      - name: Run 3 autonomous Hybrid AI trading cycles (3m apart)
         if: env.SECRETS_READY == 'true'
         env:
           # Credentials from GitHub Repository Secrets
@@ -129,7 +131,26 @@ jobs:
           # Workflow handles git commit/push cleanly below
           GITHUB_PAGES_ENABLED: "true"
           GITHUB_PAGES_AUTO_PUSH: "false"
-        run: python3 -u main.py --once
+        run: |
+          git config user.name "alpaca-paper-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for i in 1 2 3; do
+            echo "=== Autonomous Cycle $i / 3 ($(date -u +"%Y-%m-%d %H:%M:%S UTC")) ==="
+            python3 -u main.py --once || echo "::warning::Cycle $i encountered an error; continuing."
+
+            git add docs/status.json docs/trades.csv
+            if ! git diff --cached --quiet; then
+              TS=$(date -u +"%Y-%m-%d %H:%M:%S UTC")
+              git commit -m "chore(dashboard): update live paper results ($TS)"
+              git pull --rebase origin main || true
+              git push origin HEAD:main || echo "::warning::Push skipped on cycle $i"
+            fi
+
+            if [ "$i" -lt 3 ]; then
+              sleep 180
+            fi
+          done
 
       - name: Save bot state & ML model cache
         if: always() && env.SECRETS_READY == 'true'
@@ -141,18 +162,3 @@ jobs:
             trades.csv
             ai_model.joblib
           key: alpaca-bot-state-${{ github.run_id }}
-
-      - name: Publish live dashboard updates to GitHub Pages
-        if: env.SECRETS_READY == 'true'
-        run: |
-          git config user.name "alpaca-paper-bot[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/status.json docs/trades.csv
-          if ! git diff --cached --quiet; then
-            TS=$(date -u +"%Y-%m-%d %H:%M:%S UTC")
-            git commit -m "chore(dashboard): update live paper results ($TS)"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          else
-            echo "No dashboard changes to publish."
-          fi
