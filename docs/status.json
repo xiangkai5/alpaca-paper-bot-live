@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:41:40Z",
+  "updated_at": "2026-12-16T06:43:55Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "OVERNIGHT",
   "strategy": "ActiveIntradayDual_5M",
@@ -7,13 +7,13 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 24,
   "account": {
-    "equity": 100962.83,
+    "equity": 100919.73,
     "starting_daily_equity": 100920.51,
     "cash": 71614.84,
-    "buying_power": 163231.47,
-    "daily_pnl": 42.32,
-    "daily_pnl_pct": 0.04,
-    "unrealized_pnl": 1697.91,
+    "buying_power": 163216.12,
+    "daily_pnl": -0.78,
+    "daily_pnl_pct": -0.0,
+    "unrealized_pnl": 1743.05,
     "realized_pnl": -5.4,
     "circuit_breaker_triggered": false,
     "max_concurrent_positions": 5
@@ -44,27 +44,27 @@
     "summary": {
       "today_date": "2026-12-16",
       "today_realized_pnl": -5.4,
-      "today_unrealized_pnl": 1697.91,
-      "today_total_pnl": 1692.51,
+      "today_unrealized_pnl": 1743.05,
+      "today_total_pnl": 1737.65,
       "today_trades": 6,
       "today_wins": 3,
       "today_losses": 3,
       "mtd_key": "2026-12",
       "mtd_label": "Dec 2026",
       "mtd_realized_pnl": -5.4,
-      "mtd_total_pnl": 1692.51,
+      "mtd_total_pnl": 1737.65,
       "mtd_trades": 6,
       "mtd_wins": 3,
       "mtd_losses": 3,
       "ytd_key": "2026",
       "ytd_realized_pnl": -5.4,
-      "ytd_total_pnl": 1692.51,
+      "ytd_total_pnl": 1737.65,
       "ytd_trades": 6,
       "ytd_wins": 3,
       "ytd_losses": 3,
       "all_time_realized_pnl": -5.4,
-      "all_time_total_pnl": 1692.51,
-      "open_unrealized_pnl": 1697.91,
+      "all_time_total_pnl": 1737.65,
+      "open_unrealized_pnl": 1743.05,
       "closed_trades": 6,
       "wins": 3,
       "losses": 3,
@@ -98,16 +98,16 @@
         "losses": 3,
         "win_rate_pct": 50.0,
         "realized_pnl": -5.4,
-        "unrealized_pnl": 1697.91,
-        "total_pnl": 1692.51,
+        "unrealized_pnl": 1743.05,
+        "total_pnl": 1737.65,
         "cumulative_realized_pnl": -5.4,
         "notional": 69250.25,
         "best_trade_pnl": 82.34,
         "worst_trade_pnl": -68.48,
         "is_current": true,
         "starting_equity": 100920.51,
-        "ending_equity": 100962.83,
-        "equity_change": 42.32
+        "ending_equity": 100919.73,
+        "equity_change": -0.78
       }
     ],
     "weekly": [
@@ -119,8 +119,8 @@
         "losses": 3,
         "win_rate_pct": 50.0,
         "realized_pnl": -5.4,
-        "unrealized_pnl": 1697.91,
-        "total_pnl": 1692.51,
+        "unrealized_pnl": 1743.05,
+        "total_pnl": 1737.65,
         "cumulative_realized_pnl": -5.4,
         "notional": 69250.25,
         "best_trade_pnl": 82.34,
@@ -137,8 +137,8 @@
         "losses": 3,
         "win_rate_pct": 50.0,
         "realized_pnl": -5.4,
-        "unrealized_pnl": 1697.91,
-        "total_pnl": 1692.51,
+        "unrealized_pnl": 1743.05,
+        "total_pnl": 1737.65,
         "cumulative_realized_pnl": -5.4,
         "notional": 69250.25,
         "best_trade_pnl": 82.34,
@@ -155,8 +155,8 @@
         "losses": 3,
         "win_rate_pct": 50.0,
         "realized_pnl": -5.4,
-        "unrealized_pnl": 1697.91,
-        "total_pnl": 1692.51,
+        "unrealized_pnl": 1743.05,
+        "total_pnl": 1737.65,
         "cumulative_realized_pnl": -5.4,
         "notional": 69250.25,
         "best_trade_pnl": 82.34,
@@ -210,9 +210,9 @@
         "realized_pnl": 0.0,
         "open_qty": 1492.0,
         "open_entry_price": 6.77,
-        "open_current_price": 6.79,
-        "unrealized_pnl": 22.38,
-        "net_pnl": 22.38,
+        "open_current_price": 6.8,
+        "unrealized_pnl": 52.22,
+        "net_pnl": 52.22,
         "avg_entry_price": 6.77,
         "avg_exit_price": null,
         "notional_traded": 0.0,
@@ -228,9 +228,9 @@
         "realized_pnl": 13.86,
         "open_qty": 23.0,
         "open_entry_price": 428.81,
-        "open_current_price": 428.7,
-        "unrealized_pnl": -2.42,
-        "net_pnl": 11.44,
+        "open_current_price": 429.37,
+        "unrealized_pnl": 12.88,
+        "net_pnl": 26.74,
         "avg_entry_price": 427.83,
         "avg_exit_price": 428.88,
         "notional_traded": 29566.73,
@@ -344,31 +344,31 @@
       "symbol": "AMD",
       "qty": 23.0,
       "entry_price": 428.81,
-      "current_price": 428.7,
-      "price_move": -0.11,
+      "current_price": 429.37,
+      "price_move": 0.56,
       "cost_basis": 9862.63,
-      "market_value": 9860.22,
+      "market_value": 9875.51,
       "stop_loss": 422.5,
       "take_profit": 437.19,
-      "unrealized_pnl": -2.42,
-      "unrealized_pnl_pct": -0.02,
+      "unrealized_pnl": 12.88,
+      "unrealized_pnl_pct": 0.13,
       "entry_time": "2026-12-16T06:39:26.007325+00:00",
-      "hold_duration": "2m"
+      "hold_duration": "4m"
     },
     {
       "symbol": "NVD",
       "qty": 1492.0,
       "entry_price": 6.77,
-      "current_price": 6.79,
-      "price_move": 0.02,
+      "current_price": 6.8,
+      "price_move": 0.04,
       "cost_basis": 10100.84,
-      "market_value": 10123.22,
+      "market_value": 10153.06,
       "stop_loss": null,
       "take_profit": null,
-      "unrealized_pnl": 22.38,
-      "unrealized_pnl_pct": 0.22,
+      "unrealized_pnl": 52.22,
+      "unrealized_pnl_pct": 0.52,
       "entry_time": "2026-12-16T05:20:36.922175+00:00",
-      "hold_duration": "1h 21m"
+      "hold_duration": "1h 23m"
     },
     {
       "symbol": "SOXS",
@@ -383,7 +383,7 @@
       "unrealized_pnl": 1677.95,
       "unrealized_pnl_pct": 20.23,
       "entry_time": "2026-12-16T05:20:36.939871+00:00",
-      "hold_duration": "1h 21m"
+      "hold_duration": "1h 23m"
     }
   ],
   "open_orders": [
@@ -405,7 +405,7 @@
       "Action": "SELL",
       "Qty": "678",
       "Entry Price": "14.57",
-      "Current Price": "14.49",
+      "Current Price": "14.47",
       "Exit Price": "14.47",
       "Stop Loss": "",
       "Take Profit": "",
@@ -427,19 +427,19 @@
       "Action": "BUY",
       "Qty": "23",
       "Entry Price": "428.81",
-      "Current Price": "428.70",
+      "Current Price": "429.37",
       "Exit Price": "",
       "Stop Loss": "422.50",
       "Take Profit": "437.19",
-      "Profit/Loss ($)": "-2.42",
-      "Profit/Loss (%)": "-0.02%",
+      "Profit/Loss ($)": "+12.88",
+      "Profit/Loss (%)": "+0.13%",
       "Cumulative P&L ($)": "+62.40",
       "Status": "OPEN",
       "Order ID": "c8574367-def",
       "Reason": "[OVERNIGHT] [MOMENTUM] Uptrend continuation: close=428.38 > prev=415.79, EMA9=422.90 > EMA21=422.35 > EMA100=418.88, RSI=61.0 in [50,68] | Approved 23 sh @ $428.38 | SL=$422.50, TP=$437.19 | Risk=$135.12 (0.13%), Alloc=$9,852.62 (9.76%)",
       "Notional ($)": "9862.63",
-      "Price Move ($)": "-0.11",
-      "Hold Duration": "2m",
+      "Price Move ($)": "+0.56",
+      "Hold Duration": "4m",
       "Session": "OVERNIGHT",
       "tx_number": 9
     },
@@ -449,7 +449,7 @@
       "Action": "SELL",
       "Qty": "27",
       "Entry Price": "371.00",
-      "Current Price": "371.06",
+      "Current Price": "371.04",
       "Exit Price": "371.05",
       "Stop Loss": "",
       "Take Profit": "",
@@ -471,7 +471,7 @@
       "Action": "SELL",
       "Qty": "46",
       "Entry Price": "429.85",
-      "Current Price": "428.70",
+      "Current Price": "429.37",
       "Exit Price": "428.36",
       "Stop Loss": "",
       "Take Profit": "",
@@ -493,7 +493,7 @@
       "Action": "BUY",
       "Qty": "678",
       "Entry Price": "14.89",
-      "Current Price": "14.49",
+      "Current Price": "14.47",
       "Exit Price": "",
       "Stop Loss": "14.79",
       "Take Profit": "15.04",
@@ -515,7 +515,7 @@
       "Action": "BUY",
       "Qty": "27",
       "Entry Price": "371.00",
-      "Current Price": "371.06",
+      "Current Price": "371.04",
       "Exit Price": "",
       "Stop Loss": "368.51",
       "Take Profit": "373.91",
@@ -537,7 +537,7 @@
       "Action": "SELL",
       "Qty": "678",
       "Entry Price": "14.50",
-      "Current Price": "14.49",
+      "Current Price": "14.47",
       "Exit Price": "14.48",
       "Stop Loss": "",
       "Take Profit": "",
@@ -559,19 +559,19 @@
       "Action": "BUY",
       "Qty": "23",
       "Entry Price": "428.81",
-      "Current Price": "428.70",
+      "Current Price": "429.37",
       "Exit Price": "",
       "Stop Loss": "423.40",
       "Take Profit": "438.46",
-      "Profit/Loss ($)": "-2.42",
-      "Profit/Loss (%)": "-0.02%",
+      "Profit/Loss ($)": "+12.88",
+      "Profit/Loss (%)": "+0.13%",
       "Cumulative P&L ($)": "143.09",
       "Status": "OPEN",
       "Order ID": "f602f9cd-029",
       "Reason": "[OVERNIGHT] [MOMENTUM] Uptrend continuation: close=429.42 > prev=415.79, EMA9=423.11 > EMA21=422.44 > EMA100=418.90, RSI=62.3 in [50,68] | Approved 23 sh @ $429.42 | SL=$423.40, TP=$438.46 | Risk=$138.46 (0.14%), Alloc=$9,876.66 (9.78%)",
       "Notional ($)": "9862.63",
-      "Price Move ($)": "-0.11",
-      "Hold Duration": "2m",
+      "Price Move ($)": "+0.56",
+      "Hold Duration": "4m",
       "Session": "",
       "tx_number": 3
     },
@@ -581,7 +581,7 @@
       "Action": "SELL",
       "Qty": "27",
       "Entry Price": "368.78",
-      "Current Price": "371.06",
+      "Current Price": "371.04",
       "Exit Price": "371.03",
       "Stop Loss": "",
       "Take Profit": "",
@@ -603,7 +603,7 @@
       "Action": "SELL",
       "Qty": "23",
       "Entry Price": "425.81",
-      "Current Price": "428.70",
+      "Current Price": "429.37",
       "Exit Price": "429.39",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1572,9 +1572,71 @@
     {
       "t": "2026-12-16T06:41:40Z",
       "equity": 100962.83
+    },
+    {
+      "t": "2026-12-16T06:42:00Z",
+      "equity": 100943.64
+    },
+    {
+      "t": "2026-12-16T06:42:16Z",
+      "equity": 100912.07
+    },
+    {
+      "t": "2026-12-16T06:42:32Z",
+      "equity": 100915.2
+    },
+    {
+      "t": "2026-12-16T06:42:49Z",
+      "equity": 100907.68
+    },
+    {
+      "t": "2026-12-16T06:43:06Z",
+      "equity": 100909.78
+    },
+    {
+      "t": "2026-12-16T06:43:23Z",
+      "equity": 100916.03
+    },
+    {
+      "t": "2026-12-16T06:43:55Z",
+      "equity": 100919.73
     }
   ],
   "audit_events": [
+    {
+      "timestamp": "2026-12-16T06:43:55Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=120 \u00b7 date=2026-12-16 \u00b7 session=OVERNIGHT",
+      "fields": {
+        "cycle": "120",
+        "date": "2026-12-16",
+        "session": "OVERNIGHT"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:42:16Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "PLTR",
+      "summary": "In uptrend (>EMA100 179.24) \u2014 waiting for dip (<=BB_low 177.78 & RSI<38) or momentum impulse (EMA9=178.72/EMA21=178.92, RSI=59.7, prev=177.64)",
+      "fields": {
+        "symbol": "PLTR",
+        "reason": "In uptrend (>EMA100 179.24) \u2014 waiting for dip (<=BB_low 177.78 & RSI<38) or momentum impulse (EMA9=178.72/EMA21=178.92, RSI=59.7, prev=177.64)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:41:42Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
     {
       "timestamp": "2026-12-16T06:41:08Z",
       "level": "INFO",
@@ -2853,48 +2915,6 @@
         "symbol": "NVDA",
         "reason": "Entry rejected: below EMA(100) trend filter (121.22 <= 121.72)"
       }
-    },
-    {
-      "timestamp": "2026-12-16T06:19:31Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=OVERNIGHT \u00b7 equity=$101020.52 \u00b7 day_pnl=+1819.26 \u00b7 month_pnl=+1819.26 \u00b7 year_pnl=+1819.26 \u00b7 all_time_realized=+129.53",
-      "fields": {
-        "session": "OVERNIGHT",
-        "equity": "$101020.52",
-        "day_pnl": "+1819.26",
-        "month_pnl": "+1819.26",
-        "year_pnl": "+1819.26",
-        "all_time_realized": "+129.53",
-        "open_unrealized": "+1689.73",
-        "closed_trades": "3",
-        "win_rate": "66.7%",
-        "open_positions": "AMD(46@$429.85->$428.76 -50.14), NVD(1492@$6.77->$6.78 +14.92), SOXS(185@$44.83->$50.50 +1048.95), TSLA(27@$371.00->$371.00 +0.00)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:19:30Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=100 \u00b7 date=2026-12-16 \u00b7 session=OVERNIGHT",
-      "fields": {
-        "cycle": "100",
-        "date": "2026-12-16",
-        "session": "OVERNIGHT"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:19:14Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
     }
   ]
 }
