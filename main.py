@@ -8,7 +8,7 @@ import sys
 import time
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
+from typing import Any, Collection
 
 import schedule
 
@@ -86,6 +86,8 @@ class AutonomousTradingBot:
         self._stop_requested = False
         self._cached_bars: dict[str, Any] = {}
         self._last_bars_fetch_mono: float = 0.0
+        self._dynamic_symbols: list[str] = []
+        self._last_screener_mono: float = 0.0
         self._last_rejection_key: dict[str, tuple[str, str]] = {}
 
     def request_stop(self, *_args: Any) -> None:
@@ -99,28 +101,64 @@ class AutonomousTradingBot:
             return True
         return False
 
+    def _get_active_watchlist(self, open_position_symbols: Collection[str] = ()) -> list[str]:
+        """Combine core watchlist + open positions + live Alpaca Top Movers / Most Actives."""
+        if self.config.dynamic_screener_enabled:
+            now_mono = time.monotonic()
+            if (
+                not self._dynamic_symbols
+                or (now_mono - self._last_screener_mono) >= self.config.dynamic_screener_refresh_seconds
+            ):
+                try:
+                    found = self.data_feed.fetch_dynamic_screener_symbols(
+                        top=self.config.dynamic_screener_top
+                    )
+                    if found:
+                        self._dynamic_symbols = found
+                        self._last_screener_mono = now_mono
+                        self.audit.log_info(
+                            f"Dynamic Market Screener refreshed: +{len(found)} hot tickers ({','.join(found)})"
+                        )
+                except Exception as exc:
+                    self.audit.log_error(f"Dynamic screener refresh failed: {exc}")
+
+        merged: list[str] = []
+        seen: set[str] = set()
+        for sym in (*self.config.watchlist, *open_position_symbols, *self._dynamic_symbols):
+            s = str(sym).upper()
+            if s and s not in seen:
+                seen.add(s)
+                merged.append(s)
+        return merged
+
     def _get_bars_with_live_snapshots(
-        self, session: MarketSession, reference_time: datetime | None = None
+        self,
+        session: MarketSession,
+        reference_time: datetime | None = None,
+        symbols: list[str] | None = None,
     ) -> tuple[dict[str, Any], dict[str, Any]]:
         """Refresh historical bars periodically and overlay live snapshots every cycle."""
+        active_symbols = symbols or list(self.config.watchlist)
         now_mono = time.monotonic()
+        missing_cached = any(s not in self._cached_bars for s in active_symbols)
         if (
             not self._cached_bars
+            or missing_cached
             or (now_mono - self._last_bars_fetch_mono) >= self.config.bar_refresh_seconds
         ):
-            self._cached_bars = self.data_feed.fetch_hourly_bars(self.config.watchlist)
+            self._cached_bars = self.data_feed.fetch_hourly_bars(active_symbols)
             self._last_bars_fetch_mono = now_mono
 
         use_overnight = session == MarketSession.OVERNIGHT
         live_snaps = self.data_feed.fetch_live_snapshots(
-            self.config.watchlist,
+            active_symbols,
             use_overnight_feed=use_overnight,
             reference_time=reference_time,
         )
 
         merged_bars: dict[str, Any] = {}
         freq = self.data_feed.pandas_freq
-        for sym in self.config.watchlist:
+        for sym in active_symbols:
             base_df = self._cached_bars.get(sym)
             snap = live_snaps.get(sym)
             merged_bars[sym] = MarketDataFeed.merge_live_snapshot_into_bars(
@@ -423,9 +461,12 @@ class AutonomousTradingBot:
                 daily_state.halted_reason or "Daily 3% drawdown threshold breached"
             )
 
+        # Build dynamic active watchlist (core tickers + open positions + Alpaca Top Movers / Most Actives)
+        active_watchlist = self._get_active_watchlist(broker_positions.keys())
+
         # Fetch historical bars (cached) + fresh live snapshots (`OVERNIGHT` overnight, `IEX`/`SIP` daytime)
         bars_by_symbol, live_snaps = self._get_bars_with_live_snapshots(
-            session, reference_time=clock.timestamp
+            session, reference_time=clock.timestamp, symbols=active_watchlist
         )
         # Train/refresh Local ML confidence model periodically (0 API tokens, uses cached bars)
         if self.config.ai_enabled and self.config.ai_ml_enabled:
@@ -439,7 +480,7 @@ class AutonomousTradingBot:
 
         decisions = []
         decision_map = {}
-        for sym in self.config.watchlist:
+        for sym in active_watchlist:
             df = bars_by_symbol.get(sym)
             has_pos = sym in broker_positions
             decision = self.strategy.evaluate(

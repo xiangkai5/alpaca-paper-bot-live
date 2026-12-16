@@ -95,6 +95,7 @@ class BotConfig:
 
     # Hybrid AI Gatekeeper (Local ML confidence + LLM news/sentiment + dynamic sizing)
     ai_enabled: bool = False
+    ai_allow_veto: bool = True  # False = supportive sizing mode (news & ML boost/reduce size without blocking)
     ai_ml_enabled: bool = True
     ai_ml_min_confidence: float = 0.48
     ai_min_combined_score: float = 0.50
@@ -111,6 +112,11 @@ class BotConfig:
     ai_max_size_multiplier: float = 1.35
     gemini_api_key: str = ""
     openai_api_key: str = ""
+
+    # Dynamic US Market Screener (discovers top active / top moving stocks automatically)
+    dynamic_screener_enabled: bool = False
+    dynamic_screener_top: int = 12
+    dynamic_screener_refresh_seconds: int = 1800
 
     def __post_init__(self) -> None:
         normalized_url = self.alpaca_base_url.strip().rstrip("/")
@@ -247,6 +253,7 @@ class BotConfig:
             ),
             github_pages_docs_dir=Path(os.getenv("GITHUB_PAGES_DOCS_DIR", "docs")),
             ai_enabled=_parse_bool(os.getenv("AI_ENABLED"), True),
+            ai_allow_veto=_parse_bool(os.getenv("AI_ALLOW_VETO"), True),
             ai_ml_enabled=_parse_bool(os.getenv("AI_ML_ENABLED"), True),
             ai_ml_min_confidence=float(os.getenv("AI_ML_MIN_CONFIDENCE", "0.48")),
             ai_min_combined_score=float(os.getenv("AI_MIN_COMBINED_SCORE", "0.50")),
@@ -263,4 +270,9 @@ class BotConfig:
             ai_max_size_multiplier=float(os.getenv("AI_MAX_SIZE_MULTIPLIER", "1.35")),
             gemini_api_key=os.getenv("GEMINI_API_KEY", "").strip(),
             openai_api_key=os.getenv("OPENAI_API_KEY", "").strip(),
+            dynamic_screener_enabled=_parse_bool(os.getenv("DYNAMIC_SCREENER_ENABLED"), False),
+            dynamic_screener_top=int(os.getenv("DYNAMIC_SCREENER_TOP", "12")),
+            dynamic_screener_refresh_seconds=int(
+                os.getenv("DYNAMIC_SCREENER_REFRESH_SECONDS", "1800")
+            ),
         )

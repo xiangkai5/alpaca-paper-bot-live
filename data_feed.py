@@ -339,3 +339,50 @@ class MarketDataFeed:
         cleaned = cleaned.dropna(subset=["open", "high", "low", "close", "volume"])
         cleaned = cleaned[cleaned["close"] > 0]
         return cleaned
+
+    def fetch_dynamic_screener_symbols(
+        self, top: int = 12, min_price: float = 3.0
+    ) -> list[str]:
+        """Discover live most-active & top-moving US equities via Alpaca Screener API."""
+        import requests
+
+        if not self.config.alpaca_api_key or not self.config.alpaca_secret_key:
+            return []
+        headers = {
+            "APCA-API-KEY-ID": self.config.alpaca_api_key,
+            "APCA-API-SECRET-KEY": self.config.alpaca_secret_key,
+        }
+        discovered: list[str] = []
+        seen: set[str] = set()
+
+        def _is_clean_ticker(sym: str) -> bool:
+            s = sym.strip().upper()
+            if not s or not s.isalpha() or len(s) > 4:
+                return False
+            return True
+
+        endpoints = [
+            ("https://data.alpaca.markets/v1beta1/screener/stocks/most-actives", "most_actives", top),
+            ("https://data.alpaca.markets/v1beta1/screener/stocks/movers", "gainers", max(6, top // 2)),
+        ]
+        for url, key, limit in endpoints:
+            try:
+                resp = requests.get(url, params={"top": limit}, headers=headers, timeout=6)
+                if resp.status_code != 200:
+                    continue
+                items = resp.json().get(key) or []
+                for item in items:
+                    sym = str(item.get("symbol") or "").strip().upper()
+                    price = float(item.get("price") or 0.0)
+                    if not _is_clean_ticker(sym) or sym in seen:
+                        continue
+                    if price > 0 and price < min_price:
+                        continue
+                    seen.add(sym)
+                    discovered.append(sym)
+                    if len(discovered) >= top:
+                        return discovered
+            except Exception as exc:
+                self.logger.debug("Screener endpoint %s skipped: %s", key, exc)
+
+        return discovered

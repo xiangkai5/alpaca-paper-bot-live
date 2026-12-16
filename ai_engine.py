@@ -1208,28 +1208,35 @@ class HybridAIGatekeeper:
         else:
             combined = round(effective_ml, 4)
 
-        # 4. Gatekeeper veto checks
+        # 4. Gatekeeper veto checks (only block when ai_allow_veto=True; otherwise supportive sizing mode)
         approved = True
         veto_reasons: list[str] = []
 
-        if news_res.veto or news_res.sentiment_score <= self.config.ai_llm_veto_threshold:
-            approved = False
-            veto_reasons.append(
-                f"News/LLM veto (sentiment={news_res.sentiment_score:+.2f}, provider={news_res.provider})"
-            )
+        if self.config.ai_allow_veto:
+            if news_res.veto or news_res.sentiment_score <= self.config.ai_llm_veto_threshold:
+                approved = False
+                veto_reasons.append(
+                    f"News/LLM veto (sentiment={news_res.sentiment_score:+.2f}, provider={news_res.provider})"
+                )
 
-        if (
-            ml_prob is not None
-            and ml_prob < self.config.ai_ml_min_confidence
-            and combined < self.config.ai_min_combined_score
-        ):
-            approved = False
-            veto_reasons.append(
-                f"Low ML confidence (ml={ml_prob * 100:.1f}% < {self.config.ai_ml_min_confidence * 100:.0f}%, "
-                f"combined={combined * 100:.1f}%)"
-            )
+            if (
+                ml_prob is not None
+                and ml_prob < self.config.ai_ml_min_confidence
+                and combined < self.config.ai_min_combined_score
+            ):
+                approved = False
+                veto_reasons.append(
+                    f"Low ML confidence (ml={ml_prob * 100:.1f}% < {self.config.ai_ml_min_confidence * 100:.0f}%, "
+                    f"combined={combined * 100:.1f}%)"
+                )
 
         size_mult = self._compute_size_multiplier(combined) if approved else 0.0
+        # In supportive (non-veto) mode, cautiously trim size if news flagged headwinds
+        if approved and not self.config.ai_allow_veto and (
+            news_res.veto or news_res.sentiment_score <= self.config.ai_llm_veto_threshold
+        ):
+            size_mult = round(max(self.config.ai_min_size_multiplier, size_mult * 0.75), 2)
+
         ml_txt = f"ML={ml_prob * 100:.1f}%" if ml_prob is not None else "ML=warming_up"
         news_txt = (
             f"News={news_res.sentiment_score:+.2f} ({news_res.provider})"
@@ -1238,8 +1245,9 @@ class HybridAIGatekeeper:
         )
 
         if approved:
+            mode_tag = "AI SIZED" if not self.config.ai_allow_veto else "AI APPROVED"
             reason = (
-                f"AI APPROVED ({size_mult:.2f}x size) | {ml_txt}, {news_txt}, "
+                f"{mode_tag} ({size_mult:.2f}x size) | {ml_txt}, {news_txt}, "
                 f"Combined={combined * 100:.1f}%"
             )
             self._approvals_count += 1
