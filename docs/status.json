@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:38:35Z",
+  "updated_at": "2026-12-16T05:40:50Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "OVERNIGHT",
   "strategy": "ActiveIntradayDual_5M",
@@ -7,13 +7,13 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 24,
   "account": {
-    "equity": 101005.76,
+    "equity": 101056.02,
     "starting_daily_equity": 100920.51,
     "cash": 52021.86,
-    "buying_power": 143696.22,
-    "daily_pnl": 85.25,
-    "daily_pnl_pct": 0.08,
-    "unrealized_pnl": 1694.24,
+    "buying_power": 143716.88,
+    "daily_pnl": 135.51,
+    "daily_pnl_pct": 0.13,
+    "unrealized_pnl": 1650.05,
     "realized_pnl": 143.09,
     "circuit_breaker_triggered": false,
     "max_concurrent_positions": 5
@@ -29,23 +29,23 @@
       "symbol": "AMD",
       "qty": 46.0,
       "entry_price": 429.85,
-      "current_price": 429.29,
-      "market_value": 19747.34,
+      "current_price": 428.58,
+      "market_value": 19714.68,
       "stop_loss": 423.4,
       "take_profit": 438.46,
-      "unrealized_pnl": -25.76,
-      "unrealized_pnl_pct": -0.13
+      "unrealized_pnl": -58.42,
+      "unrealized_pnl_pct": -0.3
     },
     {
       "symbol": "NVD",
       "qty": 1492.0,
       "entry_price": 6.77,
-      "current_price": 6.8,
-      "market_value": 10153.06,
+      "current_price": 6.79,
+      "market_value": 10138.14,
       "stop_loss": null,
       "take_profit": null,
-      "unrealized_pnl": 52.22,
-      "unrealized_pnl_pct": 0.52
+      "unrealized_pnl": 37.3,
+      "unrealized_pnl_pct": 0.37
     },
     {
       "symbol": "SOXS",
@@ -62,12 +62,12 @@
       "symbol": "TSLQ",
       "qty": 678.0,
       "entry_price": 14.5,
-      "current_price": 14.48,
-      "market_value": 9820.83,
+      "current_price": 14.49,
+      "market_value": 9824.22,
       "stop_loss": null,
       "take_profit": 14.47,
-      "unrealized_pnl": -10.17,
-      "unrealized_pnl_pct": -0.1
+      "unrealized_pnl": -6.78,
+      "unrealized_pnl_pct": -0.07
     }
   ],
   "open_orders": [
@@ -99,12 +99,12 @@
       "Action": "BUY",
       "Qty": "23",
       "Entry Price": "429.85",
-      "Current Price": "429.29",
+      "Current Price": "428.58",
       "Exit Price": "",
       "Stop Loss": "423.40",
       "Take Profit": "438.46",
-      "Profit/Loss ($)": "-25.76",
-      "Profit/Loss (%)": "-0.13%",
+      "Profit/Loss ($)": "-58.42",
+      "Profit/Loss (%)": "-0.30%",
       "Cumulative P&L ($)": "143.09",
       "Status": "OPEN",
       "Order ID": "f602f9cd-029",
@@ -116,7 +116,7 @@
       "Action": "SELL",
       "Qty": "27",
       "Entry Price": "368.78",
-      "Current Price": "371.31",
+      "Current Price": "371.01",
       "Exit Price": "371.03",
       "Stop Loss": "",
       "Take Profit": "",
@@ -133,7 +133,7 @@
       "Action": "SELL",
       "Qty": "23",
       "Entry Price": "425.81",
-      "Current Price": "429.29",
+      "Current Price": "428.58",
       "Exit Price": "429.39",
       "Stop Loss": "",
       "Take Profit": "",
@@ -497,6 +497,38 @@
     {
       "t": "2026-12-16T05:38:35Z",
       "equity": 101005.76
+    },
+    {
+      "t": "2026-12-16T05:38:54Z",
+      "equity": 101015.71
+    },
+    {
+      "t": "2026-12-16T05:39:11Z",
+      "equity": 101025.14
+    },
+    {
+      "t": "2026-12-16T05:39:28Z",
+      "equity": 101048.71
+    },
+    {
+      "t": "2026-12-16T05:39:44Z",
+      "equity": 101044.62
+    },
+    {
+      "t": "2026-12-16T05:40:00Z",
+      "equity": 101046.77
+    },
+    {
+      "t": "2026-12-16T05:40:18Z",
+      "equity": 101050.47
+    },
+    {
+      "t": "2026-12-16T05:40:34Z",
+      "equity": 101054.17
+    },
+    {
+      "t": "2026-12-16T05:40:50Z",
+      "equity": 101056.02
     }
   ]
 }
