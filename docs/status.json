@@ -1,0 +1,378 @@
+{
+  "updated_at": "2026-12-16T03:47:20Z",
+  "mode": "PAPER TRADING (SIMULATED)",
+  "session": "OVERNIGHT",
+  "strategy": "ActiveIntradayDual_5M",
+  "timeframe": "5Min",
+  "scan_interval_seconds": 15,
+  "watchlist_count": 24,
+  "account": {
+    "equity": 101091.44,
+    "starting_daily_equity": 99993.8,
+    "cash": 71833.02,
+    "buying_power": 163487.24,
+    "daily_pnl": 1097.64,
+    "daily_pnl_pct": 1.1,
+    "unrealized_pnl": 1741.61,
+    "realized_pnl": -122.9,
+    "circuit_breaker_triggered": false,
+    "max_concurrent_positions": 5
+  },
+  "stats": {
+    "closed_trades": 5,
+    "wins": 1,
+    "losses": 4,
+    "win_rate_pct": 20.0
+  },
+  "open_positions": [
+    {
+      "symbol": "AMD",
+      "qty": 23.0,
+      "entry_price": 425.81,
+      "current_price": 428.29,
+      "market_value": 9850.67,
+      "stop_loss": 420.08,
+      "take_profit": 433.76,
+      "unrealized_pnl": 57.04,
+      "unrealized_pnl_pct": 0.58
+    },
+    {
+      "symbol": "SOXS",
+      "qty": 185.0,
+      "entry_price": 44.83,
+      "current_price": 53.9,
+      "market_value": 9971.5,
+      "stop_loss": 52.0,
+      "take_profit": 51.53,
+      "unrealized_pnl": 1677.95,
+      "unrealized_pnl_pct": 20.23
+    },
+    {
+      "symbol": "TSLA",
+      "qty": 27.0,
+      "entry_price": 368.78,
+      "current_price": 369.02,
+      "market_value": 9963.67,
+      "stop_loss": 366.88,
+      "take_profit": 371.6,
+      "unrealized_pnl": 6.62,
+      "unrealized_pnl_pct": 0.07
+    }
+  ],
+  "open_orders": [
+    {
+      "order_id": "2796264b-61b",
+      "symbol": "SOXS",
+      "side": "SELL",
+      "qty": 185.0,
+      "type": "LIMIT",
+      "limit_price": 51.53,
+      "stop_price": null,
+      "status": "new"
+    }
+  ],
+  "trades": [
+    {
+      "Time (UTC)": "2026-12-16 03:35:38",
+      "Symbol": "TSLA",
+      "Action": "BUY",
+      "Qty": "27",
+      "Entry Price": "368.78",
+      "Current Price": "369.02",
+      "Exit Price": "",
+      "Stop Loss": "366.88",
+      "Take Profit": "371.60",
+      "Profit/Loss ($)": "+6.62",
+      "Profit/Loss (%)": "+0.07%",
+      "Cumulative P&L ($)": "-122.90",
+      "Status": "OPEN",
+      "Order ID": "d748f98d-079",
+      "Reason": "[OVERNIGHT] [MOMENTUM] Uptrend continuation: close=368.77 > prev=366.00, EMA9=367.15 > EMA21=367.14 > EMA100=366.75, RSI=60.4 in [50,68] | Approved 27 sh @ $368.77 | SL=$366.88, TP=$371.60 | Risk=$51.03 (0.05%), Alloc=$9,956.79 (9.85%)"
+    },
+    {
+      "Time (UTC)": "2026-12-16 03:32:19",
+      "Symbol": "TSLQ",
+      "Action": "SELL",
+      "Qty": "679",
+      "Entry Price": "14.78",
+      "Current Price": "14.66",
+      "Exit Price": "14.71",
+      "Stop Loss": "",
+      "Take Profit": "",
+      "Profit/Loss ($)": "-47.53",
+      "Profit/Loss (%)": "-0.47%",
+      "Cumulative P&L ($)": "-122.90",
+      "Status": "CLOSED",
+      "Order ID": "41ab08cd-290",
+      "Reason": "Bracket Stop-Loss filled"
+    },
+    {
+      "Time (UTC)": "2026-12-16 03:32:03",
+      "Symbol": "AMD",
+      "Action": "BUY",
+      "Qty": "23",
+      "Entry Price": "425.81",
+      "Current Price": "428.29",
+      "Exit Price": "",
+      "Stop Loss": "420.08",
+      "Take Profit": "433.76",
+      "Profit/Loss ($)": "+57.04",
+      "Profit/Loss (%)": "+0.58%",
+      "Cumulative P&L ($)": "-75.37",
+      "Status": "OPEN",
+      "Order ID": "d34c8196-b74",
+      "Reason": "[OVERNIGHT] [MOMENTUM] Uptrend continuation: close=425.55 > prev=415.79, EMA9=422.33 > EMA21=422.09 > EMA100=418.82, RSI=57.2 in [50,68] | Approved 23 sh @ $425.55 | SL=$420.08, TP=$433.76 | Risk=$125.81 (0.12%), Alloc=$9,787.65 (9.68%)"
+    },
+    {
+      "Time (UTC)": "2026-12-16 03:32:02",
+      "Symbol": "TSLA",
+      "Action": "SELL",
+      "Qty": "27",
+      "Entry Price": "368.87",
+      "Current Price": "369.02",
+      "Exit Price": "367.79",
+      "Stop Loss": "",
+      "Take Profit": "",
+      "Profit/Loss ($)": "-29.16",
+      "Profit/Loss (%)": "-0.29%",
+      "Cumulative P&L ($)": "-75.37",
+      "Status": "CLOSED",
+      "Order ID": "c75b295b-53f",
+      "Reason": "Server-side bracket SL/TP fill"
+    },
+    {
+      "Time (UTC)": "2026-12-16 03:32:02",
+      "Symbol": "AMD",
+      "Action": "SELL",
+      "Qty": "23",
+      "Entry Price": "423.67",
+      "Current Price": "428.29",
+      "Exit Price": "424.85",
+      "Stop Loss": "",
+      "Take Profit": "",
+      "Profit/Loss ($)": "+27.14",
+      "Profit/Loss (%)": "+0.28%",
+      "Cumulative P&L ($)": "-46.21",
+      "Status": "CLOSED",
+      "Order ID": "9d8e9105-e2b",
+      "Reason": "Server-side bracket SL/TP fill"
+    },
+    {
+      "Time (UTC)": "2026-12-16 03:31:46",
+      "Symbol": "TSLQ",
+      "Action": "BUY",
+      "Qty": "679",
+      "Entry Price": "14.78",
+      "Current Price": "14.66",
+      "Exit Price": "",
+      "Stop Loss": "14.79",
+      "Take Profit": "15.04",
+      "Profit/Loss ($)": "+74.69",
+      "Profit/Loss (%)": "+0.74%",
+      "Cumulative P&L ($)": "-73.35",
+      "Status": "FILLED",
+      "Order ID": "e1d0dde6-69f",
+      "Reason": "[OVERNIGHT] [MOMENTUM] Uptrend continuation: close=14.89 > prev=14.80, EMA9=14.82 > EMA21=14.80 > EMA100=14.87, RSI=60.4 in [50,68] | Approved 679 sh @ $14.89 | SL=$14.79, TP=$15.04 | Risk=$67.90 (0.07%), Alloc=$10,110.31 (9.99%)"
+    },
+    {
+      "Time (UTC)": "2026-12-16 03:10:43",
+      "Symbol": "TSLA",
+      "Action": "BUY",
+      "Qty": "27",
+      "Entry Price": "368.87",
+      "Current Price": "369.02",
+      "Exit Price": "",
+      "Stop Loss": "366.81",
+      "Take Profit": "371.50",
+      "Profit/Loss ($)": "-77.49",
+      "Profit/Loss (%)": "-0.78%",
+      "Cumulative P&L ($)": "-73.35",
+      "Status": "FILLED",
+      "Order ID": "999abadb-7a3",
+      "Reason": "[OVERNIGHT] [MOMENTUM] Uptrend continuation: close=368.69 > prev=366.00, EMA9=367.13 > EMA21=367.13 > EMA100=366.75, RSI=60.0 in [50,68] | Approved 27 sh @ $368.69 | SL=$366.81, TP=$371.50 | Risk=$50.76 (0.05%), Alloc=$9,954.63 (9.83%)"
+    },
+    {
+      "Time (UTC)": "2026-12-16 03:03:06",
+      "Symbol": "AMD",
+      "Action": "BUY",
+      "Qty": "23",
+      "Entry Price": "423.67",
+      "Current Price": "428.29",
+      "Exit Price": "",
+      "Stop Loss": "418.30",
+      "Take Profit": "431.24",
+      "Profit/Loss ($)": "+27.83",
+      "Profit/Loss (%)": "+0.29%",
+      "Cumulative P&L ($)": "-73.35",
+      "Status": "FILLED",
+      "Order ID": "2c4382c8-9af",
+      "Reason": "[OVERNIGHT] [MOMENTUM] Uptrend continuation: close=423.48 > prev=415.79, EMA9=421.92 > EMA21=421.90 > EMA100=418.78, RSI=53.8 in [50,68] | Approved 23 sh @ $423.48 | SL=$418.30, TP=$431.24 | Risk=$119.03 (0.12%), Alloc=$9,739.93 (9.62%)"
+    },
+    {
+      "Time (UTC)": "2026-12-16 02:56:47",
+      "Symbol": "TSLQ",
+      "Action": "SELL",
+      "Qty": "679",
+      "Entry Price": "14.94",
+      "Current Price": "14.66",
+      "Exit Price": "14.84",
+      "Stop Loss": "",
+      "Take Profit": "",
+      "Profit/Loss ($)": "-67.90",
+      "Profit/Loss (%)": "-0.67%",
+      "Cumulative P&L ($)": "-73.35",
+      "Status": "CLOSED",
+      "Order ID": "b74beb7f-842",
+      "Reason": "Bracket Stop-Loss filled"
+    },
+    {
+      "Time (UTC)": "2026-12-16 02:45:57",
+      "Symbol": "TSLQ",
+      "Action": "BUY",
+      "Qty": "679",
+      "Entry Price": "14.94",
+      "Current Price": "14.66",
+      "Exit Price": "",
+      "Stop Loss": "14.84",
+      "Take Profit": "15.09",
+      "Profit/Loss ($)": "",
+      "Profit/Loss (%)": "",
+      "Cumulative P&L ($)": "-5.45",
+      "Status": "FILLED",
+      "Order ID": "8697c3d4-3a3",
+      "Reason": "Active position"
+    },
+    {
+      "Time (UTC)": "2026-12-16 02:43:52",
+      "Symbol": "SOXS",
+      "Action": "BUY",
+      "Qty": "185",
+      "Entry Price": "44.83",
+      "Current Price": "53.90",
+      "Exit Price": "",
+      "Stop Loss": "52.00",
+      "Take Profit": "55.25",
+      "Profit/Loss ($)": "+1677.95",
+      "Profit/Loss (%)": "+20.23%",
+      "Cumulative P&L ($)": "-5.45",
+      "Status": "OPEN",
+      "Order ID": "52b4ea8d-887",
+      "Reason": "Active position"
+    },
+    {
+      "Time (UTC)": "2026-12-16 02:44:08",
+      "Symbol": "NVDA",
+      "Action": "SELL",
+      "Qty": "1",
+      "Entry Price": "124.34",
+      "Current Price": "120.12",
+      "Exit Price": "118.89",
+      "Stop Loss": "",
+      "Take Profit": "",
+      "Profit/Loss ($)": "-5.45",
+      "Profit/Loss (%)": "-4.38%",
+      "Cumulative P&L ($)": "-5.45",
+      "Status": "CLOSED",
+      "Order ID": "",
+      "Reason": "Server-side bracket SL/TP fill"
+    }
+  ],
+  "equity_history": [
+    {
+      "t": "2026-12-16T03:41:02Z",
+      "equity": 101089.97
+    },
+    {
+      "t": "2026-12-16T03:41:18Z",
+      "equity": 101102.92
+    },
+    {
+      "t": "2026-12-16T03:41:34Z",
+      "equity": 101098.21
+    },
+    {
+      "t": "2026-12-16T03:41:51Z",
+      "equity": 101093.12
+    },
+    {
+      "t": "2026-12-16T03:42:08Z",
+      "equity": 101111.85
+    },
+    {
+      "t": "2026-12-16T03:42:24Z",
+      "equity": 101105.65
+    },
+    {
+      "t": "2026-12-16T03:42:40Z",
+      "equity": 101099.49
+    },
+    {
+      "t": "2026-12-16T03:42:56Z",
+      "equity": 101090.24
+    },
+    {
+      "t": "2026-12-16T03:43:14Z",
+      "equity": 101099.49
+    },
+    {
+      "t": "2026-12-16T03:43:30Z",
+      "equity": 101096.73
+    },
+    {
+      "t": "2026-12-16T03:43:46Z",
+      "equity": 101094.88
+    },
+    {
+      "t": "2026-12-16T03:44:02Z",
+      "equity": 101095.59
+    },
+    {
+      "t": "2026-12-16T03:44:20Z",
+      "equity": 101074.09
+    },
+    {
+      "t": "2026-12-16T03:44:36Z",
+      "equity": 101071.62
+    },
+    {
+      "t": "2026-12-16T03:44:52Z",
+      "equity": 101090.76
+    },
+    {
+      "t": "2026-12-16T03:45:08Z",
+      "equity": 101085.64
+    },
+    {
+      "t": "2026-12-16T03:45:25Z",
+      "equity": 101059.07
+    },
+    {
+      "t": "2026-12-16T03:45:42Z",
+      "equity": 101057.65
+    },
+    {
+      "t": "2026-12-16T03:45:58Z",
+      "equity": 101069.4
+    },
+    {
+      "t": "2026-12-16T03:46:14Z",
+      "equity": 101098.57
+    },
+    {
+      "t": "2026-12-16T03:46:31Z",
+      "equity": 101107.42
+    },
+    {
+      "t": "2026-12-16T03:46:47Z",
+      "equity": 101112.97
+    },
+    {
+      "t": "2026-12-16T03:47:04Z",
+      "equity": 101083.67
+    },
+    {
+      "t": "2026-12-16T03:47:20Z",
+      "equity": 101091.44
+    }
+  ]
+}

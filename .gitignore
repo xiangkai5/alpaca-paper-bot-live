@@ -1,0 +1,19 @@
+# Environment secrets
+.env
+
+# Runtime state & logs
+bot_state.db
+bot_state.db-wal
+bot_state.db-shm
+trade_audit.log*
+/trades.csv
+!docs/trades.csv
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/

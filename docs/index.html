@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alpaca Autonomous Paper-Trading Desk — Live Results</title>
+  <meta name="description" content="Public real-time paper-trading performance ledger showing account equity, active positions, current prices, and trade-by-trade profit and loss." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <div>
+        <h1 class="brand-title">Autonomous Paper-Trading Desk</h1>
+        <div class="brand-meta">
+          <span class="tag tag-paper">Paper Trading Only</span>
+          <span class="tag tag-session" id="session-badge">Loading…</span>
+          <span id="strategy-meta">Connecting to live feed…</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <span class="refresh-meta" id="updated-at">—</span>
+        <span class="refresh-meta" id="refresh-countdown">Auto-refresh 30s</span>
+        <button type="button" class="btn" id="refresh-btn">Refresh</button>
+        <a href="./trades.csv" download="trades.csv" class="btn btn-primary" id="download-csv-btn">Download Excel CSV</a>
+      </div>
+    </header>
+
+    <section class="kpi-grid" aria-label="Account Summary">
+      <article class="kpi-card">
+        <div class="kpi-label">Paper Equity</div>
+        <div class="kpi-value" id="kpi-equity">—</div>
+        <div class="kpi-sub" id="kpi-daily-sub">Daily: —</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-label">Open Unrealized P&amp;L</div>
+        <div class="kpi-value" id="kpi-unrealized">—</div>
+        <div class="kpi-sub" id="kpi-open-count">0 / 5 open slots</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-label">Realized P&amp;L (Closed)</div>
+        <div class="kpi-value" id="kpi-realized">—</div>
+        <div class="kpi-sub" id="kpi-winrate">0 closed trades</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-label">Buying Power &amp; Risk</div>
+        <div class="kpi-value" id="kpi-buying-power">—</div>
+        <div class="kpi-sub" id="kpi-guard-status">Checking guardrails…</div>
+      </article>
+    </section>
+
+    <section class="section-card" aria-label="Equity Curve">
+      <div class="section-head">
+        <h2 class="section-title">Paper Equity Curve</h2>
+        <span class="section-caption">Live snapshots · Updated automatically by bot</span>
+      </div>
+      <div class="chart-wrap" id="equity-chart-container">
+        <div class="empty-row">Loading equity history…</div>
+      </div>
+    </section>
+
+    <section class="section-card" aria-label="Active Open Positions">
+      <div class="section-head">
+        <h2 class="section-title">Active Open Positions</h2>
+        <span class="section-caption" id="positions-caption">0 active positions</span>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th class="num">Qty</th>
+              <th class="num">Entry</th>
+              <th class="num">Current Price</th>
+              <th class="num">Value</th>
+              <th class="num">Stop Loss</th>
+              <th class="num">Take Profit</th>
+              <th>SL ↔ TP Range</th>
+              <th class="num">Unrealized P&amp;L</th>
+            </tr>
+          </thead>
+          <tbody id="positions-body">
+            <tr><td colspan="9" class="empty-row">Loading positions…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card" aria-label="Trade Ledger">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Trade History &amp; Profit / Loss Ledger</h2>
+          <span class="section-caption" id="trades-caption">Loading ledger…</span>
+        </div>
+        <div class="ledger-controls">
+          <div class="filter-group" role="tablist" aria-label="Filter trades">
+            <button type="button" class="filter-btn active" data-filter="ALL">All</button>
+            <button type="button" class="filter-btn" data-filter="OPEN">Open</button>
+            <button type="button" class="filter-btn" data-filter="CLOSED">Closed</button>
+          </div>
+          <input type="search" id="trade-search" class="search-input" placeholder="Filter ticker or reason…" aria-label="Filter trades" />
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Time (UTC)</th>
+              <th>Symbol</th>
+              <th>Action</th>
+              <th class="num">Qty</th>
+              <th class="num">Entry</th>
+              <th class="num">Current Price</th>
+              <th class="num">Exit</th>
+              <th class="num">P&amp;L ($)</th>
+              <th class="num">P&amp;L (%)</th>
+              <th class="num">Cumul. P&amp;L ($)</th>
+              <th>Status</th>
+              <th>Reason</th>
+            </tr>
+          </thead>
+          <tbody id="trades-body">
+            <tr><td colspan="12" class="empty-row">Loading trade ledger…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <span>Simulated Paper Trading via Alpaca Paper API — Not financial advice.</span>
+      <span>Sanitized public feed · Zero credentials exposed</span>
+    </footer>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,808 @@
+"""Autonomous Alpaca live paper-trading bot orchestration loop and CLI entrypoint."""
+
+from __future__ import annotations
+
+import argparse
+import signal
+import sys
+import time
+from dataclasses import dataclass, field
+from datetime import datetime, timezone
+from typing import Any
+
+import schedule
+
+from broker import (
+    AlpacaPaperBroker,
+    BrokerOrder,
+    MarketSession,
+    determine_market_session,
+)
+from config import BotConfig
+from data_feed import MarketDataFeed
+from logger import TradeAuditLogger
+from publisher import GitHubPagesPublisher
+from risk_manager import RiskManager
+from state_store import (
+    OrderRecord,
+    StateStore,
+    TrackedPosition,
+    current_trading_date_et,
+    utc_now_iso,
+)
+from strategy import BaseStrategy, SignalAction, build_strategy
+
+
+@dataclass
+class CycleSummary:
+    cycle_number: int
+    session: str = "REGULAR"
+    skipped_market_closed: bool = False
+    circuit_breaker_active: bool = False
+    entries_submitted: list[str] = field(default_factory=list)
+    exits_submitted: list[str] = field(default_factory=list)
+    rejected_signals: dict[str, str] = field(default_factory=dict)
+
+
+class AutonomousTradingBot:
+    """Orchestrates market-hour checks, data polling, signal evaluation, risk guards, and execution."""
+
+    def __init__(
+        self,
+        config: BotConfig,
+        broker: AlpacaPaperBroker | None = None,
+        data_feed: MarketDataFeed | None = None,
+        strategy: BaseStrategy | None = None,
+        state_store: StateStore | None = None,
+        risk_manager: RiskManager | None = None,
+        audit_logger: TradeAuditLogger | None = None,
+        publisher: GitHubPagesPublisher | None = None,
+    ) -> None:
+        self.config = config
+        self.audit = audit_logger or TradeAuditLogger(config)
+        self.state = state_store or StateStore(config.state_db_path)
+        self.strategy = strategy or build_strategy(config)
+        self.risk_manager = risk_manager or RiskManager(config, self.state)
+        self.broker = broker or AlpacaPaperBroker(config, logger=self.audit.logger)
+        self.data_feed = data_feed or MarketDataFeed(config, logger=self.audit.logger)
+        self.publisher = publisher or (
+            GitHubPagesPublisher(
+                config=config,
+                docs_dir=config.github_pages_docs_dir,
+                auto_push=config.github_pages_auto_push,
+                push_interval_seconds=config.github_pages_push_interval_seconds,
+                logger=self.audit.logger,
+            )
+            if config.github_pages_enabled
+            else None
+        )
+
+        self.cycle_count = 0
+        self._stop_requested = False
+        self._cached_bars: dict[str, Any] = {}
+        self._last_bars_fetch_mono: float = 0.0
+        self._last_rejection_key: dict[str, tuple[str, str]] = {}
+
+    def request_stop(self, *_args: Any) -> None:
+        self._stop_requested = True
+        self.audit.log_info("Shutdown signal received; finishing current step cleanly.")
+
+    def _is_session_tradable(self, session: MarketSession) -> bool:
+        if session == MarketSession.REGULAR:
+            return True
+        if self.config.allow_extended_hours and session.is_extended:
+            return True
+        return False
+
+    def _get_bars_with_live_snapshots(
+        self, session: MarketSession, reference_time: datetime | None = None
+    ) -> tuple[dict[str, Any], dict[str, Any]]:
+        """Refresh historical bars periodically and overlay live snapshots every cycle."""
+        now_mono = time.monotonic()
+        if (
+            not self._cached_bars
+            or (now_mono - self._last_bars_fetch_mono) >= self.config.bar_refresh_seconds
+        ):
+            self._cached_bars = self.data_feed.fetch_hourly_bars(self.config.watchlist)
+            self._last_bars_fetch_mono = now_mono
+
+        use_overnight = session == MarketSession.OVERNIGHT
+        live_snaps = self.data_feed.fetch_live_snapshots(
+            self.config.watchlist,
+            use_overnight_feed=use_overnight,
+            reference_time=reference_time,
+        )
+
+        merged_bars: dict[str, Any] = {}
+        freq = self.data_feed.pandas_freq
+        for sym in self.config.watchlist:
+            base_df = self._cached_bars.get(sym)
+            snap = live_snaps.get(sym)
+            merged_bars[sym] = MarketDataFeed.merge_live_snapshot_into_bars(
+                base_df, snap, freq=freq
+            )
+
+        return merged_bars, live_snaps
+
+    # ------------------------------------------------------------------
+    # State Reconciliation (Startup & Every Cycle)
+    # ------------------------------------------------------------------
+
+    def reconcile_state(
+        self,
+        trading_date: str,
+        broker_positions: dict[str, Any],
+        open_orders: list[BrokerOrder],
+    ) -> None:
+        """Sync SQLite ledger with live Alpaca positions & closed fills."""
+        local_open = self.state.get_open_positions()
+        pending_buy_symbols = {o.symbol for o in open_orders if o.side == "buy"}
+        closed_orders_cache: list[BrokerOrder] | None = None
+
+        # 1. Detect locally tracked positions that closed server-side (e.g., bracket SL/TP or extended limit sell filled)
+        for sym, tracked in local_open.items():
+            if sym not in broker_positions and sym not in pending_buy_symbols:
+                if closed_orders_cache is None:
+                    closed_orders_cache = self.broker.get_recent_closed_orders(limit=50)
+
+                matching_sell = next(
+                    (
+                        o
+                        for o in closed_orders_cache
+                        if o.symbol == sym
+                        and o.side == "sell"
+                        and o.status == "filled"
+                        and o.filled_avg_price is not None
+                    ),
+                    None,
+                )
+                exit_price = (
+                    matching_sell.filled_avg_price
+                    if matching_sell and matching_sell.filled_avg_price is not None
+                    else tracked.entry_price
+                )
+                exit_order_id = matching_sell.order_id if matching_sell else ""
+                exit_reason = "Server-side bracket SL/TP fill"
+                if tracked.take_profit and exit_price >= tracked.take_profit * 0.999:
+                    exit_reason = "Bracket Take-Profit filled"
+                elif tracked.stop_loss and exit_price <= tracked.stop_loss * 1.001:
+                    exit_reason = "Bracket Stop-Loss filled"
+
+                closed_pos = self.state.close_position(
+                    symbol=sym,
+                    exit_price=exit_price,
+                    exit_reason=exit_reason,
+                    trading_date=trading_date,
+                )
+                realized = closed_pos.realized_pnl if closed_pos else 0.0
+                if matching_sell:
+                    self.state.record_order(
+                        OrderRecord(
+                            order_id=matching_sell.order_id,
+                            symbol=sym,
+                            side="sell",
+                            qty=matching_sell.qty,
+                            order_class=matching_sell.order_class,
+                            entry_price=None,
+                            stop_loss=matching_sell.stop_price,
+                            take_profit=matching_sell.limit_price,
+                            status=matching_sell.status,
+                            filled_avg_price=exit_price,
+                            submitted_at=matching_sell.created_at,
+                        )
+                    )
+                self.audit.log_fill_confirmation(
+                    symbol=sym,
+                    side="sell",
+                    qty=tracked.qty,
+                    fill_price=exit_price,
+                    order_id=exit_order_id,
+                    realized_pnl=realized,
+                    reason=exit_reason,
+                    entry_price=tracked.entry_price,
+                )
+
+        # 2. Import or update any live Alpaca positions into SQLite
+        for sym, pos in broker_positions.items():
+            existing = local_open.get(sym)
+            # Extract attached stop/limit prices from open sell legs if available
+            sym_sell_orders = [o for o in open_orders if o.symbol == sym and o.side == "sell"]
+            inferred_sl = next(
+                (o.stop_price for o in sym_sell_orders if o.stop_price is not None),
+                existing.stop_loss if existing else None,
+            )
+            inferred_tp = next(
+                (o.limit_price for o in sym_sell_orders if o.limit_price is not None),
+                existing.take_profit if existing else None,
+            )
+
+            # Log entry fill confirmation when an entry order transitions into a live position
+            if existing is not None and existing.entry_order_id:
+                ord_rec = self.state.get_order(existing.entry_order_id)
+                if ord_rec is not None and ord_rec.status != "filled":
+                    self.state.record_order(
+                        OrderRecord(
+                            order_id=ord_rec.order_id,
+                            symbol=sym,
+                            side=ord_rec.side,
+                            qty=pos.qty,
+                            order_class=ord_rec.order_class,
+                            entry_price=pos.avg_entry_price,
+                            stop_loss=inferred_sl,
+                            take_profit=inferred_tp,
+                            status="filled",
+                            filled_avg_price=pos.avg_entry_price,
+                            submitted_at=ord_rec.submitted_at,
+                        )
+                    )
+                    self.audit.log_fill_confirmation(
+                        symbol=sym,
+                        side="buy",
+                        qty=pos.qty,
+                        fill_price=pos.avg_entry_price,
+                        order_id=ord_rec.order_id,
+                        reason="Entry order filled",
+                    )
+
+            self.state.upsert_open_position(
+                TrackedPosition(
+                    symbol=sym,
+                    qty=pos.qty,
+                    entry_price=pos.avg_entry_price,
+                    entry_time=existing.entry_time if existing else utc_now_iso(),
+                    stop_loss=inferred_sl,
+                    take_profit=inferred_tp,
+                    atr_at_entry=existing.atr_at_entry if existing else None,
+                    entry_order_id=existing.entry_order_id if existing else None,
+                    status="OPEN",
+                )
+            )
+
+    def _execute_exit(
+        self,
+        symbol: str,
+        pos: Any,
+        reference_price: float,
+        reason: str,
+        session: MarketSession,
+        trading_date: str,
+        snapshot: Any = None,
+        live_bid: float | None = None,
+    ) -> bool:
+        """Close an open position using market close (Regular) or extended-hours Limit Sell (24/5)."""
+        if session.is_extended:
+            # Prefer tight live bid when close to reference price for faster extended-hours fills
+            limit_override = (
+                live_bid
+                if live_bid is not None and 0.98 * reference_price <= live_bid <= 1.02 * reference_price
+                else None
+            )
+            exit_order = self.broker.submit_extended_hours_limit_sell(
+                symbol=symbol,
+                qty=pos.qty,
+                reference_price=reference_price,
+                limit_price=limit_override,
+            )
+        else:
+            exit_order = self.broker.close_position_safely(symbol)
+
+        exit_price = (
+            exit_order.filled_avg_price
+            if exit_order and exit_order.filled_avg_price is not None
+            else reference_price
+        )
+        if exit_order:
+            self.state.record_order(
+                OrderRecord(
+                    order_id=exit_order.order_id,
+                    symbol=symbol,
+                    side="sell",
+                    qty=pos.qty,
+                    order_class=exit_order.order_class,
+                    entry_price=exit_price,
+                    stop_loss=None,
+                    take_profit=None,
+                    status=exit_order.status,
+                    filled_avg_price=exit_order.filled_avg_price,
+                    submitted_at=exit_order.created_at,
+                )
+            )
+            self.audit.log_order_submitted(
+                order=exit_order,
+                snapshot=snapshot,
+                reason=f"[{session.value}] {reason}",
+            )
+
+        # In Regular hours (market close) or immediate fill, mark closed now.
+        # For resting extended-hours limit exits, reconcile_state will book exact fill once executed.
+        if not session.is_extended or (exit_order and exit_order.status == "filled"):
+            closed_pos = self.state.close_position(
+                symbol=symbol,
+                exit_price=exit_price,
+                exit_reason=reason,
+                trading_date=trading_date,
+            )
+            if exit_order and exit_order.status == "filled":
+                self.audit.log_fill_confirmation(
+                    symbol=symbol,
+                    side="sell",
+                    qty=pos.qty,
+                    fill_price=exit_price,
+                    order_id=exit_order.order_id,
+                    realized_pnl=closed_pos.realized_pnl if closed_pos else None,
+                    reason=reason,
+                    entry_price=closed_pos.entry_price if closed_pos else pos.avg_entry_price,
+                )
+        return True
+
+    def _log_rejection_deduped(
+        self,
+        symbol: str,
+        reason: str,
+        snapshot: Any,
+        stage: str,
+    ) -> None:
+        """Avoid spamming identical rejection lines on 15-second loops; log once per bar & stage."""
+        bar_ts = snapshot.timestamp if snapshot is not None else ""
+        key = (bar_ts, stage)
+        if self._last_rejection_key.get(symbol) != key:
+            self._last_rejection_key[symbol] = key
+            self.audit.log_rejected_signal(
+                symbol=symbol,
+                reason=reason,
+                snapshot=snapshot,
+                stage=stage,
+            )
+
+    # ------------------------------------------------------------------
+    # Single Scan & Execution Cycle
+    # ------------------------------------------------------------------
+
+    def run_cycle(self) -> CycleSummary:
+        """Execute one full autonomous market scan, risk check, order routing, and dashboard update."""
+        self.cycle_count += 1
+        summary = CycleSummary(cycle_number=self.cycle_count)
+
+        clock = self.broker.get_clock()
+        session = determine_market_session(clock)
+        summary.session = session.value
+        trading_date = current_trading_date_et(clock.timestamp)
+        self.audit.log_cycle_start(
+            self.cycle_count,
+            trading_date,
+            clock.is_open,
+            session_label=session.value,
+        )
+
+        if not self._is_session_tradable(session):
+            self.audit.log_info(
+                f"Session {session.value} is non-tradable "
+                f"(allow_extended_hours={self.config.allow_extended_hours}). "
+                f"Next regular open: {clock.next_open.isoformat()}. Sleeping cleanly."
+            )
+            summary.skipped_market_closed = True
+            return summary
+
+        account = self.broker.get_account()
+        broker_positions = self.broker.get_open_positions()
+        open_orders = self.broker.get_open_orders()
+
+        # Sync SQLite ledger with live Alpaca state & closed fills
+        self.reconcile_state(trading_date, broker_positions, open_orders)
+
+        # Evaluate 3% daily loss circuit breaker
+        prev_daily = self.state.get_daily_state(trading_date)
+        was_tripped = prev_daily.circuit_breaker_triggered if prev_daily else False
+        total_unrealized_pnl = sum(p.unrealized_pl for p in broker_positions.values())
+
+        breaker_active, daily_state = self.risk_manager.evaluate_daily_circuit_breaker(
+            trading_date=trading_date,
+            current_equity=account.equity,
+            unrealized_pnl=total_unrealized_pnl,
+        )
+        summary.circuit_breaker_active = breaker_active
+        if breaker_active and not was_tripped:
+            self.audit.log_circuit_breaker(
+                daily_state.halted_reason or "Daily 3% drawdown threshold breached"
+            )
+
+        # Fetch historical bars (cached) + fresh live snapshots (`OVERNIGHT` overnight, `IEX`/`SIP` daytime)
+        bars_by_symbol, live_snaps = self._get_bars_with_live_snapshots(
+            session, reference_time=clock.timestamp
+        )
+        overnight_feed_active = session == MarketSession.OVERNIGHT and bool(live_snaps)
+        relax_vol = session.is_extended and self.config.relax_volume_extended_hours
+
+        decisions = []
+        decision_map = {}
+        for sym in self.config.watchlist:
+            df = bars_by_symbol.get(sym)
+            has_pos = sym in broker_positions
+            decision = self.strategy.evaluate(
+                sym,
+                df,
+                has_open_position=has_pos,
+                relax_volume_filter=relax_vol,
+            )
+            decisions.append(decision)
+            decision_map[sym] = decision
+            self.audit.log_indicator_reading(decision)
+
+        # Pass 1A: Local Stop-Loss (2x ATR) & Take-Profit (3x ATR) enforcement
+        # Critical during Overnight/Extended hours where Alpaca cannot hold server-side bracket stops.
+        tracked_open = self.state.get_open_positions()
+        pending_extended_sell_symbols = {
+            o.symbol
+            for o in open_orders
+            if o.side == "sell" and o.order_class != "bracket" and o.order_type == "limit"
+        }
+
+        for sym in list(broker_positions.keys()):
+            if sym in pending_extended_sell_symbols:
+                continue
+            if overnight_feed_active and sym not in live_snaps:
+                # No fresh overnight quote for this symbol — wait for regular hours rather than selling into a stale book
+                continue
+            pos = broker_positions[sym]
+            tracked = tracked_open.get(sym)
+            dec = decision_map.get(sym)
+            live_snap = live_snaps.get(sym)
+            if live_snap and live_snap.price > 0:
+                live_price = live_snap.price
+            elif pos.current_price > 0:
+                live_price = pos.current_price
+            elif dec and dec.snapshot:
+                live_price = dec.snapshot.close
+            else:
+                live_price = pos.avg_entry_price
+
+            trigger_reason: str | None = None
+            if tracked and tracked.stop_loss is not None and live_price <= tracked.stop_loss:
+                trigger_reason = (
+                    f"Local 2x ATR Stop-Loss triggered: price ${live_price:.2f} <= SL ${tracked.stop_loss:.2f}"
+                )
+            elif tracked and tracked.take_profit is not None and live_price >= tracked.take_profit:
+                trigger_reason = (
+                    f"Local 3x ATR Take-Profit triggered: price ${live_price:.2f} >= TP ${tracked.take_profit:.2f}"
+                )
+
+            if trigger_reason:
+                try:
+                    self._execute_exit(
+                        symbol=sym,
+                        pos=pos,
+                        reference_price=live_price,
+                        reason=trigger_reason,
+                        session=session,
+                        trading_date=trading_date,
+                        snapshot=dec.snapshot if dec else None,
+                        live_bid=live_snap.bid if live_snap else None,
+                    )
+                    broker_positions.pop(sym, None)
+                    summary.exits_submitted.append(sym)
+                except Exception as exc:
+                    self.audit.log_error(
+                        f"Failed local SL/TP exit for {sym}: {exc}", exc_info=True
+                    )
+
+        # Pass 1B: Mean-reversion / active EXIT signals (always permitted even if breaker active)
+        for dec in decisions:
+            if (
+                dec.action == SignalAction.EXIT
+                and dec.symbol in broker_positions
+                and dec.symbol not in pending_extended_sell_symbols
+            ):
+                if overnight_feed_active and dec.symbol not in live_snaps:
+                    continue
+                try:
+                    pos = broker_positions[dec.symbol]
+                    live_snap = live_snaps.get(dec.symbol)
+                    ref_price = (
+                        live_snap.price
+                        if live_snap and live_snap.price > 0
+                        else (
+                            dec.snapshot.close
+                            if dec.snapshot
+                            else (pos.current_price or pos.avg_entry_price)
+                        )
+                    )
+                    self._execute_exit(
+                        symbol=dec.symbol,
+                        pos=pos,
+                        reference_price=ref_price,
+                        reason=dec.reason,
+                        session=session,
+                        trading_date=trading_date,
+                        snapshot=dec.snapshot,
+                        live_bid=live_snap.bid if live_snap else None,
+                    )
+                    broker_positions.pop(dec.symbol, None)
+                    summary.exits_submitted.append(dec.symbol)
+                except Exception as exc:
+                    self.audit.log_error(
+                        f"Failed to exit position {dec.symbol}: {exc}", exc_info=True
+                    )
+
+        # Pass 2: Process BUY signals & log rejected signals
+        active_open_symbols = set(broker_positions.keys())
+        pending_buy_symbols = {
+            o.symbol for o in open_orders if o.side == "buy"
+        }
+        remaining_buying_power = account.buying_power
+
+        for dec in decisions:
+            if dec.action == SignalAction.HOLD and dec.symbol not in active_open_symbols:
+                self._log_rejection_deduped(
+                    symbol=dec.symbol,
+                    reason=dec.reason,
+                    snapshot=dec.snapshot,
+                    stage="STRATEGY",
+                )
+                summary.rejected_signals[dec.symbol] = dec.reason
+                continue
+
+            if dec.action != SignalAction.BUY:
+                continue
+
+            if overnight_feed_active and dec.symbol not in live_snaps:
+                reason = f"Overnight guard: no fresh live OVERNIGHT quote for {dec.symbol} (waiting for Regular Hours)"
+                self._log_rejection_deduped(dec.symbol, reason, dec.snapshot, stage="RISK")
+                summary.rejected_signals[dec.symbol] = reason
+                continue
+
+            if dec.entry_price is None or dec.atr is None:
+                reason = "Missing entry price or ATR in strategy BUY signal"
+                self._log_rejection_deduped(dec.symbol, reason, dec.snapshot, stage="RISK")
+                summary.rejected_signals[dec.symbol] = reason
+                continue
+
+            assessment = self.risk_manager.validate_new_entry(
+                symbol=dec.symbol,
+                entry_price=dec.entry_price,
+                atr=dec.atr,
+                equity=account.equity,
+                buying_power=remaining_buying_power,
+                open_position_symbols=active_open_symbols,
+                pending_order_symbols=pending_buy_symbols,
+                daily_state=daily_state,
+            )
+
+            if not assessment.approved or assessment.trade_plan is None:
+                self._log_rejection_deduped(
+                    symbol=dec.symbol,
+                    reason=assessment.reason,
+                    snapshot=dec.snapshot,
+                    stage="RISK",
+                )
+                summary.rejected_signals[dec.symbol] = assessment.reason
+                continue
+
+            plan = assessment.trade_plan
+            live_snap = live_snaps.get(plan.symbol)
+            try:
+                if session.is_extended:
+                    limit_override = (
+                        live_snap.ask
+                        if live_snap
+                        and live_snap.ask is not None
+                        and 0.98 * plan.entry_price <= live_snap.ask <= 1.02 * plan.entry_price
+                        else None
+                    )
+                    order = self.broker.submit_extended_hours_limit_buy(
+                        plan, limit_price=limit_override
+                    )
+                    order_class_label = "extended_limit"
+                else:
+                    order = self.broker.submit_bracket_buy(plan)
+                    order_class_label = order.order_class or "bracket"
+
+                self._last_rejection_key.pop(plan.symbol, None)
+                self.state.record_order(
+                    OrderRecord(
+                        order_id=order.order_id,
+                        symbol=plan.symbol,
+                        side="buy",
+                        qty=plan.qty,
+                        order_class=order_class_label,
+                        entry_price=plan.entry_price,
+                        stop_loss=plan.stop_loss,
+                        take_profit=plan.take_profit,
+                        status=order.status,
+                        filled_avg_price=order.filled_avg_price,
+                        submitted_at=order.created_at,
+                    )
+                )
+                self.state.upsert_open_position(
+                    TrackedPosition(
+                        symbol=plan.symbol,
+                        qty=plan.qty,
+                        entry_price=order.filled_avg_price or plan.entry_price,
+                        entry_time=utc_now_iso(),
+                        stop_loss=plan.stop_loss,
+                        take_profit=plan.take_profit,
+                        atr_at_entry=plan.atr,
+                        entry_order_id=order.order_id,
+                        status="OPEN",
+                    )
+                )
+                self.audit.log_order_submitted(
+                    order=order,
+                    trade_plan=plan,
+                    snapshot=dec.snapshot,
+                    reason=f"[{session.value}] {dec.reason} | {assessment.reason}",
+                )
+                if order.status == "filled" and order.filled_avg_price is not None:
+                    self.audit.log_fill_confirmation(
+                        symbol=plan.symbol,
+                        side="buy",
+                        qty=plan.qty,
+                        fill_price=order.filled_avg_price,
+                        order_id=order.order_id,
+                        reason=f"[{session.value}] Immediate entry fill",
+                    )
+
+                pending_buy_symbols.add(plan.symbol)
+                remaining_buying_power = max(0.0, remaining_buying_power - plan.position_value)
+                summary.entries_submitted.append(plan.symbol)
+            except Exception as exc:
+                self.audit.log_error(
+                    f"Order submission failed for {plan.symbol}: {exc}", exc_info=True
+                )
+
+        # Refresh snapshot for console dashboard & live Excel P&L sheet
+        latest_account = self.broker.get_account()
+        latest_positions = self.broker.get_open_positions()
+        latest_orders = self.broker.get_open_orders()
+        tracked_positions = self.state.get_open_positions()
+
+        live_price_map: dict[str, float] = {}
+        for dec in decisions:
+            if dec.snapshot and dec.snapshot.close > 0:
+                live_price_map[dec.symbol] = dec.snapshot.close
+        for sym, snap in live_snaps.items():
+            if snap and snap.price > 0:
+                live_price_map[sym] = snap.price
+        for sym, pos in latest_positions.items():
+            if sym not in live_price_map and pos.current_price > 0:
+                live_price_map[sym] = pos.current_price
+
+        all_pending = pending_buy_symbols | {o.symbol for o in latest_orders if o.side == "buy"}
+        self.audit.refresh_csv_prices(
+            latest_positions, live_price_map, pending_symbols=all_pending
+        )
+
+        _, latest_daily = self.risk_manager.evaluate_daily_circuit_breaker(
+            trading_date=trading_date,
+            current_equity=latest_account.equity,
+            unrealized_pnl=sum(p.unrealized_pl for p in latest_positions.values()),
+        )
+
+        if self.publisher is not None:
+            try:
+                had_trade_activity = bool(summary.entries_submitted or summary.exits_submitted)
+                self.publisher.publish(
+                    account=latest_account,
+                    daily_state=latest_daily,
+                    session_label=session.value,
+                    strategy_name=self.strategy.name,
+                    positions=latest_positions,
+                    tracked_positions=tracked_positions,
+                    open_orders=latest_orders,
+                    live_prices=live_price_map,
+                    force_push=had_trade_activity,
+                )
+            except Exception as exc:
+                self.audit.log_error(f"Dashboard publish error: {exc}", exc_info=True)
+
+        self.audit.render_dashboard(
+            account=latest_account,
+            daily_state=latest_daily,
+            clock=clock,
+            positions=latest_positions,
+            tracked_positions=tracked_positions,
+            open_orders=latest_orders,
+            decisions=decisions,
+            cycle_number=self.cycle_count,
+            session_label=session.value,
+        )
+        return summary
+
+    def run_cycle_safe(self) -> None:
+        try:
+            self.run_cycle()
+        except Exception as exc:
+            self.audit.log_error(f"Unhandled error during scan cycle: {exc}", exc_info=True)
+
+    # ------------------------------------------------------------------
+    # Autonomous Scheduler Loop
+    # ------------------------------------------------------------------
+
+    def _sleep_interruptible(self, seconds: float) -> None:
+        deadline = time.monotonic() + max(0.0, seconds)
+        while not self._stop_requested and time.monotonic() < deadline:
+            time.sleep(min(1.0, deadline - time.monotonic()))
+
+    def run_forever(self) -> None:
+        """Run autonomously on a fast second-level schedule across Regular or 24/5 sessions."""
+        signal.signal(signal.SIGINT, self.request_stop)
+        signal.signal(signal.SIGTERM, self.request_stop)
+
+        mode_label = "24/5 (Overnight + Pre/After + Regular)" if self.config.allow_extended_hours else "Regular Hours Only"
+        self.audit.log_info(
+            f"Starting Alpaca Autonomous Paper-Trading Bot | mode={mode_label} | "
+            f"strategy={self.strategy.name} | watchlist={','.join(self.config.watchlist)} | "
+            f"scan_interval={self.config.poll_interval_seconds}s | "
+            f"bar_refresh={self.config.bar_refresh_seconds}s | endpoint={self.config.alpaca_base_url}"
+        )
+
+        # Execute an initial cycle immediately on startup
+        self.run_cycle_safe()
+
+        schedule.clear()
+        schedule.every(self.config.poll_interval_seconds).seconds.do(self.run_cycle_safe)
+
+        while not self._stop_requested:
+            try:
+                clock = self.broker.get_clock()
+                session = determine_market_session(clock)
+                if not self._is_session_tradable(session):
+                    now_utc = datetime.now(timezone.utc)
+                    seconds_to_open = max(
+                        60.0,
+                        (clock.next_open - now_utc).total_seconds(),
+                    )
+                    # Sleep in bounded chunks (max 15 minutes) so weekend/overnight transitions wake promptly
+                    sleep_chunk = min(seconds_to_open, 900.0)
+                    self.audit.log_info(
+                        f"Session {session.value} non-tradable. Sleeping {sleep_chunk / 60:.1f}m "
+                        f"(next regular open: {clock.next_open.isoformat()})."
+                    )
+                    self._sleep_interruptible(sleep_chunk)
+                    continue
+
+                schedule.run_pending()
+                self._sleep_interruptible(1.0)
+            except Exception as exc:
+                self.audit.log_error(f"Scheduler loop error: {exc}", exc_info=True)
+                self._sleep_interruptible(15.0)
+
+        self.audit.log_info("Bot stopped cleanly.")
+
+
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Autonomous Alpaca Paper-Trading Bot (1H Momentum & Volatility Reversion)"
+    )
+    parser.add_argument(
+        "--once",
+        action="store_true",
+        help="Run a single scan/execution cycle and exit immediately.",
+    )
+    parser.add_argument(
+        "--env-file",
+        type=str,
+        default=None,
+        help="Optional path to a custom .env file.",
+    )
+    return parser.parse_args(argv)
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = parse_args(argv)
+    try:
+        config = BotConfig.from_env(env_file=args.env_file)
+        config.validate_credentials()
+    except ValueError as exc:
+        print(f"[CONFIG ERROR] {exc}", file=sys.stderr)
+        return 1
+
+    bot = AutonomousTradingBot(config)
+    if args.once:
+        bot.run_cycle()
+    else:
+        bot.run_forever()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
