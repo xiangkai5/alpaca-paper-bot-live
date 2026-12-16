@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:20:33Z",
+  "updated_at": "2026-12-16T09:22:37Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "ActiveIntradayDual_5M",
@@ -7,13 +7,13 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 24,
   "account": {
-    "equity": 100874.46,
+    "equity": 100829.7,
     "starting_daily_equity": 100920.51,
     "cash": 81010.74,
-    "buying_power": 181885.2,
-    "daily_pnl": -46.05,
-    "daily_pnl_pct": -0.05,
-    "unrealized_pnl": 68.24,
+    "buying_power": 181840.44,
+    "daily_pnl": -90.81,
+    "daily_pnl_pct": -0.09,
+    "unrealized_pnl": 23.48,
     "realized_pnl": 928.97,
     "circuit_breaker_triggered": false,
     "max_concurrent_positions": 5
@@ -44,27 +44,27 @@
     "summary": {
       "today_date": "2026-12-16",
       "today_realized_pnl": 928.97,
-      "today_unrealized_pnl": 68.24,
-      "today_total_pnl": 997.21,
+      "today_unrealized_pnl": 23.48,
+      "today_total_pnl": 952.45,
       "today_trades": 10,
       "today_wins": 5,
       "today_losses": 5,
       "mtd_key": "2026-12",
       "mtd_label": "Dec 2026",
       "mtd_realized_pnl": 928.97,
-      "mtd_total_pnl": 997.21,
+      "mtd_total_pnl": 952.45,
       "mtd_trades": 10,
       "mtd_wins": 5,
       "mtd_losses": 5,
       "ytd_key": "2026",
       "ytd_realized_pnl": 928.97,
-      "ytd_total_pnl": 997.21,
+      "ytd_total_pnl": 952.45,
       "ytd_trades": 10,
       "ytd_wins": 5,
       "ytd_losses": 5,
       "all_time_realized_pnl": 928.97,
-      "all_time_total_pnl": 997.21,
-      "open_unrealized_pnl": 68.24,
+      "all_time_total_pnl": 952.45,
+      "open_unrealized_pnl": 23.48,
       "closed_trades": 10,
       "wins": 5,
       "losses": 5,
@@ -98,16 +98,16 @@
         "losses": 5,
         "win_rate_pct": 50.0,
         "realized_pnl": 928.97,
-        "unrealized_pnl": 68.24,
-        "total_pnl": 997.21,
+        "unrealized_pnl": 23.48,
+        "total_pnl": 952.45,
         "cumulative_realized_pnl": 928.97,
         "notional": 107134.45,
         "best_trade_pnl": 956.45,
         "worst_trade_pnl": -68.48,
         "is_current": true,
         "starting_equity": 100920.51,
-        "ending_equity": 100874.46,
-        "equity_change": -46.05
+        "ending_equity": 100829.7,
+        "equity_change": -90.81
       }
     ],
     "weekly": [
@@ -119,8 +119,8 @@
         "losses": 5,
         "win_rate_pct": 50.0,
         "realized_pnl": 928.97,
-        "unrealized_pnl": 68.24,
-        "total_pnl": 997.21,
+        "unrealized_pnl": 23.48,
+        "total_pnl": 952.45,
         "cumulative_realized_pnl": 928.97,
         "notional": 107134.45,
         "best_trade_pnl": 956.45,
@@ -137,8 +137,8 @@
         "losses": 5,
         "win_rate_pct": 50.0,
         "realized_pnl": 928.97,
-        "unrealized_pnl": 68.24,
-        "total_pnl": 997.21,
+        "unrealized_pnl": 23.48,
+        "total_pnl": 952.45,
         "cumulative_realized_pnl": 928.97,
         "notional": 107134.45,
         "best_trade_pnl": 956.45,
@@ -155,8 +155,8 @@
         "losses": 5,
         "win_rate_pct": 50.0,
         "realized_pnl": 928.97,
-        "unrealized_pnl": 68.24,
-        "total_pnl": 997.21,
+        "unrealized_pnl": 23.48,
+        "total_pnl": 952.45,
         "cumulative_realized_pnl": 928.97,
         "notional": 107134.45,
         "best_trade_pnl": 956.45,
@@ -184,24 +184,6 @@
         "worst_trade_pnl": 956.45
       },
       {
-        "symbol": "NVD",
-        "closed_trades": 0,
-        "wins": 0,
-        "losses": 0,
-        "win_rate_pct": 0.0,
-        "realized_pnl": 0.0,
-        "open_qty": 1492.0,
-        "open_entry_price": 6.77,
-        "open_current_price": 6.82,
-        "unrealized_pnl": 74.6,
-        "net_pnl": 74.6,
-        "avg_entry_price": 6.77,
-        "avg_exit_price": null,
-        "notional_traded": 0.0,
-        "best_trade_pnl": null,
-        "worst_trade_pnl": null
-      },
-      {
         "symbol": "TSLA",
         "closed_trades": 2,
         "wins": 2,
@@ -218,6 +200,24 @@
         "notional_traded": 19974.06,
         "best_trade_pnl": 60.75,
         "worst_trade_pnl": 1.35
+      },
+      {
+        "symbol": "NVD",
+        "closed_trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": 0.0,
+        "realized_pnl": 0.0,
+        "open_qty": 1492.0,
+        "open_entry_price": 6.77,
+        "open_current_price": 6.79,
+        "unrealized_pnl": 29.84,
+        "net_pnl": 29.84,
+        "avg_entry_price": 6.77,
+        "avg_exit_price": null,
+        "notional_traded": 0.0,
+        "best_trade_pnl": null,
+        "worst_trade_pnl": null
       },
       {
         "symbol": "AMD",
@@ -392,16 +392,16 @@
       "symbol": "NVD",
       "qty": 1492.0,
       "entry_price": 6.77,
-      "current_price": 6.82,
-      "price_move": 0.05,
+      "current_price": 6.79,
+      "price_move": 0.02,
       "cost_basis": 10100.84,
-      "market_value": 10175.44,
+      "market_value": 10130.68,
       "stop_loss": 6.7,
       "take_profit": 6.88,
-      "unrealized_pnl": 74.6,
-      "unrealized_pnl_pct": 0.74,
+      "unrealized_pnl": 29.84,
+      "unrealized_pnl_pct": 0.3,
       "entry_time": "2026-12-16T05:20:36.922175+00:00",
-      "hold_duration": "3h 59m"
+      "hold_duration": "4h 2m"
     },
     {
       "symbol": "TSLQ",
@@ -416,7 +416,7 @@
       "unrealized_pnl": -6.36,
       "unrealized_pnl_pct": -0.07,
       "entry_time": "2026-12-16T09:00:06.856204+00:00",
-      "hold_duration": "20m"
+      "hold_duration": "22m"
     }
   ],
   "open_orders": [],
@@ -483,7 +483,7 @@
       "Reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=14.89 > prev=14.80, EMA9=14.82 > EMA21=14.80 > EMA100=14.87, RSI=60.4 in [50,68] | Approved 677 sh @ $14.89 | SL=$14.79, TP=$15.04 | Risk=$67.70 (0.07%, AI=0.91x), Alloc=$10,080.53 (9.99%) | AI APPROVED (0.91x size) | ML=41.5%, News=+0.45 (gemini), Combined=52.4%",
       "Notional ($)": "9694.64",
       "Price Move ($)": "-0.01",
-      "Hold Duration": "20m",
+      "Hold Duration": "22m",
       "Session": "PRE_MARKET",
       "tx_number": 15
     },
@@ -2772,9 +2772,188 @@
     {
       "t": "2026-12-16T09:20:00Z",
       "equity": 100874.46
+    },
+    {
+      "t": "2026-12-16T09:21:11Z",
+      "equity": 100829.7
     }
   ],
   "audit_events": [
+    {
+      "timestamp": "2026-12-16T09:22:37Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:22:21Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:22:01Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$100829.70 \u00b7 day_pnl=+952.45 \u00b7 month_pnl=+952.45 \u00b7 year_pnl=+952.45 \u00b7 all_time_realized=+928.97",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$100829.70",
+        "day_pnl": "+952.45",
+        "month_pnl": "+952.45",
+        "year_pnl": "+952.45",
+        "all_time_realized": "+928.97",
+        "open_unrealized": "+23.48",
+        "closed_trades": "10",
+        "win_rate": "50.0%",
+        "open_positions": "NVD(1492@$6.77->$6.79 +29.84), TSLQ(677@$14.32->$14.31 -6.36)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:22:00Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:22:00Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=20 \u00b7 date=2026-12-16 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "20",
+        "date": "2026-12-16",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:21:44Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:21:27Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:21:11Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:20:51Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SOXS",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SOXS",
+        "verdict": "VETOED",
+        "size_mult": "0.00x",
+        "ml_prob": "40.4%",
+        "news_sent": "n/a",
+        "combined": "40.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-16T09:20:34Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
     {
       "timestamp": "2026-12-16T09:20:32Z",
       "level": "INFO",
@@ -4204,201 +4383,6 @@
       "symbol": "",
       "summary": "Published live dashboard update to GitHub Pages.",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T09:05:19Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:05:02Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:04:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:04:23Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:04:06Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:03:49Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:03:29Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_AI",
-      "symbol": "SOXS",
-      "summary": "AI VETOED",
-      "fields": {
-        "symbol": "SOXS",
-        "reason": "AI VETOED",
-        "Low ML confidence (ml": "40.4% < 48%, combined=40.4%)",
-        "ML": "40.4%, News=no_news"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:03:29Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:03:28Z",
-      "level": "INFO",
-      "category": "FILL",
-      "event_type": "FILL_CONFIRMED",
-      "symbol": "SOXS",
-      "summary": "Server-side bracket SL/TP fill",
-      "fields": {
-        "order_id": "4f8404cf-bd6d-4d56-bfdb-43327f54a7a1",
-        "symbol": "SOXS",
-        "side": "sell",
-        "qty": "185.00",
-        "entry_price": "44.83",
-        "exit_price": "50.00",
-        "price_move": "+5.17",
-        "notional": "$8,293.55",
-        "proceeds": "$9,250.00",
-        "realized_pnl": "+956.45",
-        "pnl_pct": "+11.53%",
-        "profit_after_tx": "+928.97",
-        "hold": "3h 42m",
-        "session": "REGULAR",
-        "day_pnl": "+928.97",
-        "month_pnl": "+928.97",
-        "year_pnl": "+928.97",
-        "reason": "Server-side bracket SL/TP fill"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:03:12Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=PRE_MARKET \u00b7 equity=$100788.09 \u00b7 day_pnl=+910.84 \u00b7 month_pnl=+910.84 \u00b7 year_pnl=+910.84 \u00b7 all_time_realized=-27.48",
-      "fields": {
-        "session": "PRE_MARKET",
-        "equity": "$100788.09",
-        "day_pnl": "+910.84",
-        "month_pnl": "+910.84",
-        "year_pnl": "+910.84",
-        "all_time_realized": "-27.48",
-        "open_unrealized": "+938.32",
-        "closed_trades": "9",
-        "win_rate": "44.4%",
-        "open_positions": "NVD(1492@$6.77->$6.77 -0.30), SOXS(185@$44.83->$50.05 +965.70), TSLQ(677@$14.32->$14.28 -27.08)"
-      }
     }
   ],
   "ai_engine": {
@@ -4430,10 +4414,115 @@
     },
     "stats": {
       "approvals": 0,
-      "vetoes": 15,
-      "total_evaluated": 15
+      "vetoes": 22,
+      "total_evaluated": 22
     },
     "recent_decisions": [
+      {
+        "timestamp": "2026-12-16T09:22:37.514316+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:22:21.016302+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:22:00.853091+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:21:44.338236+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:21:27.810078+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:21:11.295721+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-16T09:20:51.239923+00:00",
+        "symbol": "SOXS",
+        "approved": false,
+        "verdict": "VETOED",
+        "size_multiplier": 0.0,
+        "ml_probability": 0.4039,
+        "sentiment_score": null,
+        "combined_score": 0.4039,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
       {
         "timestamp": "2026-12-16T09:20:32.929185+00:00",
         "symbol": "SOXS",
@@ -4616,36 +4705,6 @@
       },
       {
         "timestamp": "2026-12-16T09:16:59.534815+00:00",
-        "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4039,
-        "sentiment_score": null,
-        "combined_score": 0.4039,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-16T09:16:42.699859+00:00",
-        "symbol": "SOXS",
-        "approved": false,
-        "verdict": "VETOED",
-        "size_multiplier": 0.0,
-        "ml_probability": 0.4039,
-        "sentiment_score": null,
-        "combined_score": 0.4039,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI VETOED | Low ML confidence (ml=40.4% < 48%, combined=40.4%) | ML=40.4%, News=no_news",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-16T09:16:24.278523+00:00",
         "symbol": "SOXS",
         "approved": false,
         "verdict": "VETOED",
