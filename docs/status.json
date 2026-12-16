@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:08:58Z",
+  "updated_at": "2026-12-16T23:11:09Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,15 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-16T23:08:59Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-16T23:06:47Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -6233,18 +6242,6 @@
       "fields": {
         "symbol": "SQQQ",
         "reason": "Entry rejected: below EMA(100) trend filter (47.54 <= 48.82)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:25:05Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SOXL",
-      "summary": "In uptrend (>EMA100 33.83) \u2014 waiting for dip (<=BB_low 33.56 & RSI<42) or momentum impulse (EMA9=35.51/EMA21=35.03, RSI=69.3, prev=35.72)",
-      "fields": {
-        "symbol": "SOXL",
-        "reason": "In uptrend (>EMA100 33.83) \u2014 waiting for dip (<=BB_low 33.56 & RSI<42) or momentum impulse (EMA9=35.51/EMA21=35.03, RSI=69.3, prev=35.72)"
       }
     }
   ],
