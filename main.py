@@ -751,8 +751,14 @@ class AutonomousTradingBot:
             if dec.action != SignalAction.BUY:
                 continue
 
-            if overnight_feed_active and dec.symbol not in live_snaps:
-                reason = f"Overnight guard: no fresh live OVERNIGHT quote for {dec.symbol} (waiting for Regular Hours)"
+            if dec.symbol in stale_cancelled_buy_syms:
+                reason = f"Cooldown: just cancelled stale unfilled BUY order for {dec.symbol}"
+                self._log_rejection_deduped(dec.symbol, reason, dec.snapshot, stage="RISK")
+                summary.rejected_signals[dec.symbol] = reason
+                continue
+
+            if session.is_extended and live_snaps and dec.symbol not in live_snaps:
+                reason = f"Extended-hours guard: no fresh live {session.value} quote for {dec.symbol} (waiting for Regular Hours)"
                 self._log_rejection_deduped(dec.symbol, reason, dec.snapshot, stage="RISK")
                 summary.rejected_signals[dec.symbol] = reason
                 continue
