@@ -704,7 +704,7 @@
 
     if (!filtered.length) {
       els.tradesBody.innerHTML =
-        '<tr><td colspan="14" class="empty-row">No matching transactions recorded yet.</td></tr>';
+        '<tr><td colspan="13" class="empty-row">No matching transactions recorded yet.</td></tr>';
       return;
     }
 
@@ -747,8 +747,10 @@
         t["Price Move ($)"] ? fmtMoney(t["Price Move ($)"], true) : "—"
       }</td>
           <td class="num">${fmtMoney(notional)}</td>
-          <td class="num ${pCls}"><strong>${fmtMoney(t["Profit/Loss ($)"], true)}</strong></td>
-          <td class="num ${pCls}">${fmtPct(t["Profit/Loss (%)"])}</td>
+          <td class="num ${pCls}"><strong>${fmtMoney(
+        t["Profit/Loss ($)"],
+        true
+      )}</strong><span class="sub-val">${fmtPct(t["Profit/Loss (%)"])}</span></td>
           <td class="num"><span class="cum-pill ${cCls}">${fmtMoney(
         t["Cumulative P&L ($)"],
         true
@@ -761,7 +763,7 @@
       if (isExpanded) {
         htmlParts.push(`
           <tr class="tx-detail-row">
-            <td colspan="14">
+            <td colspan="13">
               <div class="tx-detail-panel">
                 <div class="tx-detail-grid">
                   <div class="tx-detail-item"><span class="tx-detail-k">Entry Price</span><span class="tx-detail-v">${fmtMoney(
@@ -1010,9 +1012,9 @@
       const json = await resp.json();
       renderAll(json);
     } catch (err) {
-      if (window.__INITIAL_STATUS_DATA__) {
+      if (window.__INITIAL_STATUS_DATA__ && !currentData) {
         renderAll(window.__INITIAL_STATUS_DATA__);
-      } else {
+      } else if (!currentData) {
         els.updatedAt.textContent = `Load error: ${err.message}`;
       }
     } finally {
