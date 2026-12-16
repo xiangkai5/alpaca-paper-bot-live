@@ -659,6 +659,12 @@ class AutonomousTradingBot:
             o.symbol for o in open_orders if o.side == "buy"
         }
         remaining_buying_power = account.buying_power
+        if self.config.max_trading_capital > 0:
+            current_open_exposure = sum(abs(p.market_value) for p in broker_positions.values())
+            remaining_buying_power = min(
+                remaining_buying_power,
+                max(0.0, self.config.max_trading_capital - current_open_exposure),
+            )
 
         for dec in decisions:
             if dec.action == SignalAction.HOLD and dec.symbol not in active_open_symbols:

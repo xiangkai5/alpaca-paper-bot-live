@@ -75,6 +75,7 @@ class BotConfig:
     min_relative_volume: float = 1.0
 
     # Risk guardrails
+    max_trading_capital: float = 0.0  # 0 = use full account equity; >0 = hard virtual capital cap ($)
     risk_per_trade_pct: float = 0.01
     max_position_pct: float = 0.10
     atr_stop_multiplier: float = 2.0
@@ -224,6 +225,7 @@ class BotConfig:
             atr_window=int(os.getenv("ATR_WINDOW", "14")),
             rel_volume_window=int(os.getenv("REL_VOLUME_WINDOW", "20")),
             min_relative_volume=float(os.getenv("MIN_RELATIVE_VOLUME", "1.0")),
+            max_trading_capital=float(os.getenv("MAX_TRADING_CAPITAL", "0")),
             risk_per_trade_pct=float(os.getenv("RISK_PER_TRADE_PCT", "0.01")),
             max_position_pct=float(os.getenv("MAX_POSITION_PCT", "0.10")),
             atr_stop_multiplier=float(os.getenv("ATR_STOP_MULTIPLIER", "2.0")),

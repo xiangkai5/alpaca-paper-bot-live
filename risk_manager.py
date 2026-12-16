@@ -86,9 +86,14 @@ class RiskManager:
         equity_delta = current_equity - daily_state.starting_equity
         effective_pnl = min(tracked_pnl, equity_delta)
 
-        loss_limit_dollars = daily_state.starting_equity * self.config.daily_max_loss_pct
+        capital_base = (
+            min(daily_state.starting_equity, self.config.max_trading_capital)
+            if self.config.max_trading_capital > 0
+            else daily_state.starting_equity
+        )
+        loss_limit_dollars = capital_base * self.config.daily_max_loss_pct
         breached = (
-            daily_state.starting_equity > 0
+            capital_base > 0
             and effective_pnl <= -loss_limit_dollars
         )
 
@@ -96,11 +101,11 @@ class RiskManager:
         halted_reason = daily_state.halted_reason
 
         if breached and not daily_state.circuit_breaker_triggered:
-            loss_pct = abs(effective_pnl) / daily_state.starting_equity * 100.0
+            loss_pct = abs(effective_pnl) / capital_base * 100.0
             halted_reason = (
                 f"Daily loss circuit breaker triggered: loss ${abs(effective_pnl):,.2f} "
                 f"({loss_pct:.2f}%) >= {self.config.daily_max_loss_pct * 100:.2f}% "
-                f"of starting equity ${daily_state.starting_equity:,.2f}"
+                f"of capital base ${capital_base:,.2f}"
             )
 
         updated_state = self.state_store.update_daily_metrics(
@@ -122,7 +127,7 @@ class RiskManager:
         buying_power: float,
         size_multiplier: float = 1.0,
     ) -> RiskAssessment:
-        """Compute share quantity respecting 1% risk (2x ATR stop), 10% cap, and buying power."""
+        """Compute share quantity respecting 1% risk (2x ATR stop), position cap, and capital cap."""
         sym = symbol.upper()
         if equity <= 0:
             return RiskAssessment(False, f"Non-positive account equity ({equity:.2f})")
@@ -158,9 +163,14 @@ class RiskManager:
         if effective_stop_distance <= 0:
             return RiskAssessment(False, f"Invalid stop distance for {sym}")
 
+        effective_equity = (
+            min(equity, self.config.max_trading_capital)
+            if self.config.max_trading_capital > 0
+            else equity
+        )
         eff_mult = max(0.25, min(2.0, float(size_multiplier)))
-        max_risk_dollars = equity * self.config.risk_per_trade_pct * eff_mult
-        max_position_dollars = equity * self.config.max_position_pct
+        max_risk_dollars = effective_equity * self.config.risk_per_trade_pct * eff_mult
+        max_position_dollars = effective_equity * self.config.max_position_pct
 
         qty_by_risk = math.floor(max_risk_dollars / effective_stop_distance)
         qty_by_allocation = math.floor(max_position_dollars / entry_price)
