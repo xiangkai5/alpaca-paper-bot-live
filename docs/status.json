@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:45:04Z",
+  "updated_at": "2026-12-16T22:47:10Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,28 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-16T22:47:10Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=40 \u00b7 date=2026-12-16 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "40",
+        "date": "2026-12-16",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T22:45:06Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-16T22:42:54Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -6213,30 +6235,6 @@
     },
     {
       "timestamp": "2026-12-16T19:24:30Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "IONQ",
-      "summary": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76",
-      "fields": {
-        "symbol": "IONQ",
-        "reason": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:23:58Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "IONQ",
-      "summary": "In uptrend (>EMA100 29.51) \u2014 waiting for dip (<=BB_low 28.97 & RSI<42) or momentum impulse (EMA9=29.63/EMA21=29.50, RSI=55.8, prev=29.67)",
-      "fields": {
-        "symbol": "IONQ",
-        "reason": "In uptrend (>EMA100 29.51) \u2014 waiting for dip (<=BB_low 28.97 & RSI<42) or momentum impulse (EMA9=29.63/EMA21=29.50, RSI=55.8, prev=29.67)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:23:42Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "REJECTED_RISK",
