@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:43:55Z",
+  "updated_at": "2026-12-16T06:46:10Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "OVERNIGHT",
   "strategy": "ActiveIntradayDual_5M",
@@ -7,13 +7,13 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 24,
   "account": {
-    "equity": 100919.73,
+    "equity": 100947.6,
     "starting_daily_equity": 100920.51,
     "cash": 71614.84,
-    "buying_power": 163216.12,
-    "daily_pnl": -0.78,
-    "daily_pnl_pct": -0.0,
-    "unrealized_pnl": 1743.05,
+    "buying_power": 163231.04,
+    "daily_pnl": 27.09,
+    "daily_pnl_pct": 0.03,
+    "unrealized_pnl": 1670.26,
     "realized_pnl": -5.4,
     "circuit_breaker_triggered": false,
     "max_concurrent_positions": 5
@@ -44,27 +44,27 @@
     "summary": {
       "today_date": "2026-12-16",
       "today_realized_pnl": -5.4,
-      "today_unrealized_pnl": 1743.05,
-      "today_total_pnl": 1737.65,
+      "today_unrealized_pnl": 1670.26,
+      "today_total_pnl": 1664.86,
       "today_trades": 6,
       "today_wins": 3,
       "today_losses": 3,
       "mtd_key": "2026-12",
       "mtd_label": "Dec 2026",
       "mtd_realized_pnl": -5.4,
-      "mtd_total_pnl": 1737.65,
+      "mtd_total_pnl": 1664.86,
       "mtd_trades": 6,
       "mtd_wins": 3,
       "mtd_losses": 3,
       "ytd_key": "2026",
       "ytd_realized_pnl": -5.4,
-      "ytd_total_pnl": 1737.65,
+      "ytd_total_pnl": 1664.86,
       "ytd_trades": 6,
       "ytd_wins": 3,
       "ytd_losses": 3,
       "all_time_realized_pnl": -5.4,
-      "all_time_total_pnl": 1737.65,
-      "open_unrealized_pnl": 1743.05,
+      "all_time_total_pnl": 1664.86,
+      "open_unrealized_pnl": 1670.26,
       "closed_trades": 6,
       "wins": 3,
       "losses": 3,
@@ -98,16 +98,16 @@
         "losses": 3,
         "win_rate_pct": 50.0,
         "realized_pnl": -5.4,
-        "unrealized_pnl": 1743.05,
-        "total_pnl": 1737.65,
+        "unrealized_pnl": 1670.26,
+        "total_pnl": 1664.86,
         "cumulative_realized_pnl": -5.4,
         "notional": 69250.25,
         "best_trade_pnl": 82.34,
         "worst_trade_pnl": -68.48,
         "is_current": true,
         "starting_equity": 100920.51,
-        "ending_equity": 100919.73,
-        "equity_change": -0.78
+        "ending_equity": 100947.6,
+        "equity_change": 27.09
       }
     ],
     "weekly": [
@@ -119,8 +119,8 @@
         "losses": 3,
         "win_rate_pct": 50.0,
         "realized_pnl": -5.4,
-        "unrealized_pnl": 1743.05,
-        "total_pnl": 1737.65,
+        "unrealized_pnl": 1670.26,
+        "total_pnl": 1664.86,
         "cumulative_realized_pnl": -5.4,
         "notional": 69250.25,
         "best_trade_pnl": 82.34,
@@ -137,8 +137,8 @@
         "losses": 3,
         "win_rate_pct": 50.0,
         "realized_pnl": -5.4,
-        "unrealized_pnl": 1743.05,
-        "total_pnl": 1737.65,
+        "unrealized_pnl": 1670.26,
+        "total_pnl": 1664.86,
         "cumulative_realized_pnl": -5.4,
         "notional": 69250.25,
         "best_trade_pnl": 82.34,
@@ -155,8 +155,8 @@
         "losses": 3,
         "win_rate_pct": 50.0,
         "realized_pnl": -5.4,
-        "unrealized_pnl": 1743.05,
-        "total_pnl": 1737.65,
+        "unrealized_pnl": 1670.26,
+        "total_pnl": 1664.86,
         "cumulative_realized_pnl": -5.4,
         "notional": 69250.25,
         "best_trade_pnl": 82.34,
@@ -202,24 +202,6 @@
         "worst_trade_pnl": 1.35
       },
       {
-        "symbol": "NVD",
-        "closed_trades": 0,
-        "wins": 0,
-        "losses": 0,
-        "win_rate_pct": 0.0,
-        "realized_pnl": 0.0,
-        "open_qty": 1492.0,
-        "open_entry_price": 6.77,
-        "open_current_price": 6.8,
-        "unrealized_pnl": 52.22,
-        "net_pnl": 52.22,
-        "avg_entry_price": 6.77,
-        "avg_exit_price": null,
-        "notional_traded": 0.0,
-        "best_trade_pnl": null,
-        "worst_trade_pnl": null
-      },
-      {
         "symbol": "AMD",
         "closed_trades": 2,
         "wins": 1,
@@ -228,14 +210,32 @@
         "realized_pnl": 13.86,
         "open_qty": 23.0,
         "open_entry_price": 428.81,
-        "open_current_price": 429.37,
-        "unrealized_pnl": 12.88,
-        "net_pnl": 26.74,
+        "open_current_price": 428.8,
+        "unrealized_pnl": -0.23,
+        "net_pnl": 13.63,
         "avg_entry_price": 427.83,
         "avg_exit_price": 428.88,
         "notional_traded": 29566.73,
         "best_trade_pnl": 82.34,
         "worst_trade_pnl": -68.48
+      },
+      {
+        "symbol": "NVD",
+        "closed_trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": 0.0,
+        "realized_pnl": 0.0,
+        "open_qty": 1492.0,
+        "open_entry_price": 6.77,
+        "open_current_price": 6.76,
+        "unrealized_pnl": -7.46,
+        "net_pnl": -7.46,
+        "avg_entry_price": 6.77,
+        "avg_exit_price": null,
+        "notional_traded": 0.0,
+        "best_trade_pnl": null,
+        "worst_trade_pnl": null
       },
       {
         "symbol": "TSLQ",
@@ -344,31 +344,31 @@
       "symbol": "AMD",
       "qty": 23.0,
       "entry_price": 428.81,
-      "current_price": 429.37,
-      "price_move": 0.56,
+      "current_price": 428.8,
+      "price_move": -0.01,
       "cost_basis": 9862.63,
-      "market_value": 9875.51,
+      "market_value": 9862.4,
       "stop_loss": 422.5,
       "take_profit": 437.19,
-      "unrealized_pnl": 12.88,
-      "unrealized_pnl_pct": 0.13,
+      "unrealized_pnl": -0.23,
+      "unrealized_pnl_pct": -0.0,
       "entry_time": "2026-12-16T06:39:26.007325+00:00",
-      "hold_duration": "4m"
+      "hold_duration": "6m"
     },
     {
       "symbol": "NVD",
       "qty": 1492.0,
       "entry_price": 6.77,
-      "current_price": 6.8,
-      "price_move": 0.04,
+      "current_price": 6.76,
+      "price_move": -0.0,
       "cost_basis": 10100.84,
-      "market_value": 10153.06,
+      "market_value": 10093.38,
       "stop_loss": null,
       "take_profit": null,
-      "unrealized_pnl": 52.22,
-      "unrealized_pnl_pct": 0.52,
+      "unrealized_pnl": -7.46,
+      "unrealized_pnl_pct": -0.07,
       "entry_time": "2026-12-16T05:20:36.922175+00:00",
-      "hold_duration": "1h 23m"
+      "hold_duration": "1h 25m"
     },
     {
       "symbol": "SOXS",
@@ -383,7 +383,7 @@
       "unrealized_pnl": 1677.95,
       "unrealized_pnl_pct": 20.23,
       "entry_time": "2026-12-16T05:20:36.939871+00:00",
-      "hold_duration": "1h 23m"
+      "hold_duration": "1h 25m"
     }
   ],
   "open_orders": [
@@ -405,7 +405,7 @@
       "Action": "SELL",
       "Qty": "678",
       "Entry Price": "14.57",
-      "Current Price": "14.47",
+      "Current Price": "14.54",
       "Exit Price": "14.47",
       "Stop Loss": "",
       "Take Profit": "",
@@ -427,19 +427,19 @@
       "Action": "BUY",
       "Qty": "23",
       "Entry Price": "428.81",
-      "Current Price": "429.37",
+      "Current Price": "428.80",
       "Exit Price": "",
       "Stop Loss": "422.50",
       "Take Profit": "437.19",
-      "Profit/Loss ($)": "+12.88",
-      "Profit/Loss (%)": "+0.13%",
+      "Profit/Loss ($)": "-0.23",
+      "Profit/Loss (%)": "-0.00%",
       "Cumulative P&L ($)": "+62.40",
       "Status": "OPEN",
       "Order ID": "c8574367-def",
       "Reason": "[OVERNIGHT] [MOMENTUM] Uptrend continuation: close=428.38 > prev=415.79, EMA9=422.90 > EMA21=422.35 > EMA100=418.88, RSI=61.0 in [50,68] | Approved 23 sh @ $428.38 | SL=$422.50, TP=$437.19 | Risk=$135.12 (0.13%), Alloc=$9,852.62 (9.76%)",
       "Notional ($)": "9862.63",
-      "Price Move ($)": "+0.56",
-      "Hold Duration": "4m",
+      "Price Move ($)": "-0.01",
+      "Hold Duration": "6m",
       "Session": "OVERNIGHT",
       "tx_number": 9
     },
@@ -449,7 +449,7 @@
       "Action": "SELL",
       "Qty": "27",
       "Entry Price": "371.00",
-      "Current Price": "371.04",
+      "Current Price": "371.05",
       "Exit Price": "371.05",
       "Stop Loss": "",
       "Take Profit": "",
@@ -471,7 +471,7 @@
       "Action": "SELL",
       "Qty": "46",
       "Entry Price": "429.85",
-      "Current Price": "429.37",
+      "Current Price": "428.80",
       "Exit Price": "428.36",
       "Stop Loss": "",
       "Take Profit": "",
@@ -493,7 +493,7 @@
       "Action": "BUY",
       "Qty": "678",
       "Entry Price": "14.89",
-      "Current Price": "14.47",
+      "Current Price": "14.54",
       "Exit Price": "",
       "Stop Loss": "14.79",
       "Take Profit": "15.04",
@@ -515,7 +515,7 @@
       "Action": "BUY",
       "Qty": "27",
       "Entry Price": "371.00",
-      "Current Price": "371.04",
+      "Current Price": "371.05",
       "Exit Price": "",
       "Stop Loss": "368.51",
       "Take Profit": "373.91",
@@ -537,7 +537,7 @@
       "Action": "SELL",
       "Qty": "678",
       "Entry Price": "14.50",
-      "Current Price": "14.47",
+      "Current Price": "14.54",
       "Exit Price": "14.48",
       "Stop Loss": "",
       "Take Profit": "",
@@ -559,19 +559,19 @@
       "Action": "BUY",
       "Qty": "23",
       "Entry Price": "428.81",
-      "Current Price": "429.37",
+      "Current Price": "428.80",
       "Exit Price": "",
       "Stop Loss": "423.40",
       "Take Profit": "438.46",
-      "Profit/Loss ($)": "+12.88",
-      "Profit/Loss (%)": "+0.13%",
+      "Profit/Loss ($)": "-0.23",
+      "Profit/Loss (%)": "-0.00%",
       "Cumulative P&L ($)": "143.09",
       "Status": "OPEN",
       "Order ID": "f602f9cd-029",
       "Reason": "[OVERNIGHT] [MOMENTUM] Uptrend continuation: close=429.42 > prev=415.79, EMA9=423.11 > EMA21=422.44 > EMA100=418.90, RSI=62.3 in [50,68] | Approved 23 sh @ $429.42 | SL=$423.40, TP=$438.46 | Risk=$138.46 (0.14%), Alloc=$9,876.66 (9.78%)",
       "Notional ($)": "9862.63",
-      "Price Move ($)": "+0.56",
-      "Hold Duration": "4m",
+      "Price Move ($)": "-0.01",
+      "Hold Duration": "6m",
       "Session": "",
       "tx_number": 3
     },
@@ -581,7 +581,7 @@
       "Action": "SELL",
       "Qty": "27",
       "Entry Price": "368.78",
-      "Current Price": "371.04",
+      "Current Price": "371.05",
       "Exit Price": "371.03",
       "Stop Loss": "",
       "Take Profit": "",
@@ -603,7 +603,7 @@
       "Action": "SELL",
       "Qty": "23",
       "Entry Price": "425.81",
-      "Current Price": "429.37",
+      "Current Price": "428.80",
       "Exit Price": "429.39",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1600,9 +1600,310 @@
     {
       "t": "2026-12-16T06:43:55Z",
       "equity": 100919.73
+    },
+    {
+      "t": "2026-12-16T06:44:14Z",
+      "equity": 100923.43
+    },
+    {
+      "t": "2026-12-16T06:44:31Z",
+      "equity": 100936.5
+    },
+    {
+      "t": "2026-12-16T06:44:47Z",
+      "equity": 100929.1
+    },
+    {
+      "t": "2026-12-16T06:45:03Z",
+      "equity": 100938.35
+    },
+    {
+      "t": "2026-12-16T06:45:21Z",
+      "equity": 100951.3
+    },
+    {
+      "t": "2026-12-16T06:45:37Z",
+      "equity": 100955.0
+    },
+    {
+      "t": "2026-12-16T06:45:53Z",
+      "equity": 100952.65
+    },
+    {
+      "t": "2026-12-16T06:46:10Z",
+      "equity": 100947.6
     }
   ],
   "audit_events": [
+    {
+      "timestamp": "2026-12-16T06:45:21Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "GOOGL",
+      "summary": "Entry rejected: below EMA(100) trend filter (263.63 <= 265.53)",
+      "fields": {
+        "symbol": "GOOGL",
+        "reason": "Entry rejected: below EMA(100) trend filter (263.63 <= 265.53)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:21Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "AMZN",
+      "summary": "Entry rejected: below EMA(100) trend filter (252.18 <= 253.86)",
+      "fields": {
+        "symbol": "AMZN",
+        "reason": "Entry rejected: below EMA(100) trend filter (252.18 <= 253.86)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:21Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "AAPL",
+      "summary": "Entry rejected: below EMA(100) trend filter (328.92 <= 330.56)",
+      "fields": {
+        "symbol": "AAPL",
+        "reason": "Entry rejected: below EMA(100) trend filter (328.92 <= 330.56)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:21Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "AVGO",
+      "summary": "In uptrend (>EMA100 353.92) \u2014 waiting for dip (<=BB_low 351.28 & RSI<38) or momentum impulse (EMA9=353.76/EMA21=354.50, RSI=54.1, prev=351.11)",
+      "fields": {
+        "symbol": "AVGO",
+        "reason": "In uptrend (>EMA100 353.92) \u2014 waiting for dip (<=BB_low 351.28 & RSI<38) or momentum impulse (EMA9=353.76/EMA21=354.50, RSI=54.1, prev=351.11)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "TSLQ",
+      "summary": "Entry rejected: below EMA(100) trend filter (14.47 <= 14.87)",
+      "fields": {
+        "symbol": "TSLQ",
+        "reason": "Entry rejected: below EMA(100) trend filter (14.47 <= 14.87)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SDOW",
+      "summary": "In uptrend (>EMA100 30.20) \u2014 waiting for dip (<=BB_low 30.38 & RSI<38) or momentum impulse (EMA9=30.76/EMA21=30.70, RSI=47.9, prev=31.01)",
+      "fields": {
+        "symbol": "SDOW",
+        "reason": "In uptrend (>EMA100 30.20) \u2014 waiting for dip (<=BB_low 30.38 & RSI<38) or momentum impulse (EMA9=30.76/EMA21=30.70, RSI=47.9, prev=31.01)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SPXS",
+      "summary": "In uptrend (>EMA100 31.69) \u2014 waiting for dip (<=BB_low 31.75 & RSI<38) or momentum impulse (EMA9=32.28/EMA21=32.19, RSI=45.7, prev=32.67)",
+      "fields": {
+        "symbol": "SPXS",
+        "reason": "In uptrend (>EMA100 31.69) \u2014 waiting for dip (<=BB_low 31.75 & RSI<38) or momentum impulse (EMA9=32.28/EMA21=32.19, RSI=45.7, prev=32.67)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SH",
+      "summary": "In uptrend (>EMA100 35.64) \u2014 waiting for dip (<=BB_low 35.74 & RSI<38) or momentum impulse (EMA9=35.89/EMA21=35.86, RSI=51.6, prev=36.02)",
+      "fields": {
+        "symbol": "SH",
+        "reason": "In uptrend (>EMA100 35.64) \u2014 waiting for dip (<=BB_low 35.74 & RSI<38) or momentum impulse (EMA9=35.89/EMA21=35.86, RSI=51.6, prev=36.02)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "PSQ",
+      "summary": "Entry rejected: below EMA(100) trend filter (28.67 <= 28.67)",
+      "fields": {
+        "symbol": "PSQ",
+        "reason": "Entry rejected: below EMA(100) trend filter (28.67 <= 28.67)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SQQQ",
+      "summary": "Entry rejected: below EMA(100) trend filter (49.02 <= 49.08)",
+      "fields": {
+        "symbol": "SQQQ",
+        "reason": "Entry rejected: below EMA(100) trend filter (49.02 <= 49.08)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "TQQQ",
+      "summary": "In uptrend (>EMA100 44.36) \u2014 waiting for dip (<=BB_low 43.10 & RSI<38) or momentum impulse (EMA9=43.62/EMA21=43.76, RSI=60.0, prev=43.22)",
+      "fields": {
+        "symbol": "TQQQ",
+        "reason": "In uptrend (>EMA100 44.36) \u2014 waiting for dip (<=BB_low 43.10 & RSI<38) or momentum impulse (EMA9=43.62/EMA21=43.76, RSI=60.0, prev=43.22)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "MU",
+      "summary": "In uptrend (>EMA100 761.53) \u2014 waiting for dip (<=BB_low 743.50 & RSI<38) or momentum impulse (EMA9=753.58/EMA21=754.51, RSI=65.3, prev=747.02)",
+      "fields": {
+        "symbol": "MU",
+        "reason": "In uptrend (>EMA100 761.53) \u2014 waiting for dip (<=BB_low 743.50 & RSI<38) or momentum impulse (EMA9=753.58/EMA21=754.51, RSI=65.3, prev=747.02)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "COIN",
+      "summary": "Entry rejected: below EMA(100) trend filter (89.74 <= 91.81)",
+      "fields": {
+        "symbol": "COIN",
+        "reason": "Entry rejected: below EMA(100) trend filter (89.74 <= 91.81)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "PLTR",
+      "summary": "In uptrend (>EMA100 179.24) \u2014 waiting for dip (<=BB_low 177.81 & RSI<38) or momentum impulse (EMA9=178.67/EMA21=178.90, RSI=58.0, prev=177.64)",
+      "fields": {
+        "symbol": "PLTR",
+        "reason": "In uptrend (>EMA100 179.24) \u2014 waiting for dip (<=BB_low 177.81 & RSI<38) or momentum impulse (EMA9=178.67/EMA21=178.90, RSI=58.0, prev=177.64)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SPY",
+      "summary": "Entry rejected: below EMA(100) trend filter (693.03 <= 695.41)",
+      "fields": {
+        "symbol": "SPY",
+        "reason": "Entry rejected: below EMA(100) trend filter (693.03 <= 695.41)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "QQQ",
+      "summary": "In uptrend (>EMA100 633.31) \u2014 waiting for dip (<=BB_low 627.14 & RSI<38) or momentum impulse (EMA9=629.74/EMA21=630.45, RSI=59.6, prev=627.07)",
+      "fields": {
+        "symbol": "QQQ",
+        "reason": "In uptrend (>EMA100 633.31) \u2014 waiting for dip (<=BB_low 627.14 & RSI<38) or momentum impulse (EMA9=629.74/EMA21=630.45, RSI=59.6, prev=627.07)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "TSLA",
+      "summary": "In uptrend (>EMA100 366.79) \u2014 waiting for dip (<=BB_low 365.49 & RSI<38) or momentum impulse (EMA9=367.60/EMA21=367.35, RSI=69.1, prev=366.00)",
+      "fields": {
+        "symbol": "TSLA",
+        "reason": "In uptrend (>EMA100 366.79) \u2014 waiting for dip (<=BB_low 365.49 & RSI<38) or momentum impulse (EMA9=367.60/EMA21=367.35, RSI=69.1, prev=366.00)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "META",
+      "summary": "Entry rejected: below EMA(100) trend filter (664.45 <= 667.46)",
+      "fields": {
+        "symbol": "META",
+        "reason": "Entry rejected: below EMA(100) trend filter (664.45 <= 667.46)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "MSFT",
+      "summary": "Entry rejected: below EMA(100) trend filter (424.64 <= 427.01)",
+      "fields": {
+        "symbol": "MSFT",
+        "reason": "Entry rejected: below EMA(100) trend filter (424.64 <= 427.01)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:45:03Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "NVDA",
+      "summary": "Entry rejected: below EMA(100) trend filter (121.02 <= 121.71)",
+      "fields": {
+        "symbol": "NVDA",
+        "reason": "Entry rejected: below EMA(100) trend filter (121.02 <= 121.71)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:43:57Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=OVERNIGHT \u00b7 equity=$100919.73 \u00b7 day_pnl=+1737.65 \u00b7 month_pnl=+1737.65 \u00b7 year_pnl=+1737.65 \u00b7 all_time_realized=-5.40",
+      "fields": {
+        "session": "OVERNIGHT",
+        "equity": "$100919.73",
+        "day_pnl": "+1737.65",
+        "month_pnl": "+1737.65",
+        "year_pnl": "+1737.65",
+        "all_time_realized": "-5.40",
+        "open_unrealized": "+1743.05",
+        "closed_trades": "6",
+        "win_rate": "50.0%",
+        "open_positions": "AMD(23@$428.81->$429.16 +8.05), NVD(1492@$6.77->$6.78 +14.92), SOXS(185@$44.83->$50.37 +1024.90)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T06:43:57Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
     {
       "timestamp": "2026-12-16T06:43:55Z",
       "level": "INFO",
@@ -2650,270 +2951,6 @@
         "session": "OVERNIGHT",
         "status": "pending_new",
         "reason": "[OVERNIGHT] Short-term trend breakdown exit: close 366.00 < EMA21 366.98 (EMA9=366.74)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:39:06Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Submitting EXTENDED-HOURS LIMIT SELL: TSLA qty=27 limit=$365.27",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T06:39:06Z",
-      "level": "INFO",
-      "category": "ORDER",
-      "event_type": "ORDER_SUBMITTED",
-      "symbol": "AMD",
-      "summary": "[OVERNIGHT] Short-term trend breakdown exit: close 415.79 < EMA21 421.75 (EMA9=421.53)",
-      "fields": {
-        "order_id": "846ac449-4b5d-4103-8cce-0a6c600b2eff",
-        "symbol": "AMD",
-        "side": "sell",
-        "qty": "46.00",
-        "entry_price": "415.79",
-        "notional": "$19,126.11",
-        "sl": "",
-        "tp": "414.95",
-        "risk": "\u2014",
-        "rr": "\u2014",
-        "cum_pnl_before": "+129.53",
-        "session": "OVERNIGHT",
-        "status": "pending_new",
-        "reason": "[OVERNIGHT] Short-term trend breakdown exit: close 415.79 < EMA21 421.75 (EMA9=421.53)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:39:06Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Submitting EXTENDED-HOURS LIMIT SELL: AMD qty=46 limit=$414.95",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T06:39:06Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Live snapshot fetch failed (feed=overnight): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T06:38:50Z",
-      "level": "ERROR",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Scheduler loop error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SDOW",
-      "summary": "In uptrend (>EMA100 30.20) \u2014 waiting for dip (<=BB_low 30.39 & RSI<38) or momentum impulse (EMA9=30.79/EMA21=30.71, RSI=54.1, prev=31.01)",
-      "fields": {
-        "symbol": "SDOW",
-        "reason": "In uptrend (>EMA100 30.20) \u2014 waiting for dip (<=BB_low 30.39 & RSI<38) or momentum impulse (EMA9=30.79/EMA21=30.71, RSI=54.1, prev=31.01)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SPXS",
-      "summary": "In uptrend (>EMA100 31.69) \u2014 waiting for dip (<=BB_low 31.76 & RSI<38) or momentum impulse (EMA9=32.31/EMA21=32.20, RSI=49.5, prev=32.67)",
-      "fields": {
-        "symbol": "SPXS",
-        "reason": "In uptrend (>EMA100 31.69) \u2014 waiting for dip (<=BB_low 31.76 & RSI<38) or momentum impulse (EMA9=32.31/EMA21=32.20, RSI=49.5, prev=32.67)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SH",
-      "summary": "In uptrend (>EMA100 35.64) \u2014 waiting for dip (<=BB_low 35.74 & RSI<38) or momentum impulse (EMA9=35.89/EMA21=35.86, RSI=52.1, prev=36.02)",
-      "fields": {
-        "symbol": "SH",
-        "reason": "In uptrend (>EMA100 35.64) \u2014 waiting for dip (<=BB_low 35.74 & RSI<38) or momentum impulse (EMA9=35.89/EMA21=35.86, RSI=52.1, prev=36.02)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SQQQ",
-      "summary": "In uptrend (>EMA100 49.08) \u2014 waiting for dip (<=BB_low 48.80 & RSI<38) or momentum impulse (EMA9=49.87/EMA21=49.69, RSI=42.1, prev=50.25)",
-      "fields": {
-        "symbol": "SQQQ",
-        "reason": "In uptrend (>EMA100 49.08) \u2014 waiting for dip (<=BB_low 48.80 & RSI<38) or momentum impulse (EMA9=49.87/EMA21=49.69, RSI=42.1, prev=50.25)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "TQQQ",
-      "summary": "Entry rejected: below EMA(100) trend filter (44.28 <= 44.36)",
-      "fields": {
-        "symbol": "TQQQ",
-        "reason": "Entry rejected: below EMA(100) trend filter (44.28 <= 44.36)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "MU",
-      "summary": "In uptrend (>EMA100 761.50) \u2014 waiting for dip (<=BB_low 743.80 & RSI<38) or momentum impulse (EMA9=753.26/EMA21=754.36, RSI=64.1, prev=747.02)",
-      "fields": {
-        "symbol": "MU",
-        "reason": "In uptrend (>EMA100 761.50) \u2014 waiting for dip (<=BB_low 743.80 & RSI<38) or momentum impulse (EMA9=753.26/EMA21=754.36, RSI=64.1, prev=747.02)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "COIN",
-      "summary": "Entry rejected: below EMA(100) trend filter (89.98 <= 91.82)",
-      "fields": {
-        "symbol": "COIN",
-        "reason": "Entry rejected: below EMA(100) trend filter (89.98 <= 91.82)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "PLTR",
-      "summary": "In uptrend (>EMA100 179.24) \u2014 waiting for dip (<=BB_low 177.81 & RSI<38) or momentum impulse (EMA9=178.66/EMA21=178.90, RSI=57.7, prev=177.64)",
-      "fields": {
-        "symbol": "PLTR",
-        "reason": "In uptrend (>EMA100 179.24) \u2014 waiting for dip (<=BB_low 177.81 & RSI<38) or momentum impulse (EMA9=178.66/EMA21=178.90, RSI=57.7, prev=177.64)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "GOOGL",
-      "summary": "Entry rejected: below EMA(100) trend filter (263.49 <= 265.52)",
-      "fields": {
-        "symbol": "GOOGL",
-        "reason": "Entry rejected: below EMA(100) trend filter (263.49 <= 265.52)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "AMZN",
-      "summary": "Entry rejected: below EMA(100) trend filter (252.19 <= 253.86)",
-      "fields": {
-        "symbol": "AMZN",
-        "reason": "Entry rejected: below EMA(100) trend filter (252.19 <= 253.86)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SPY",
-      "summary": "Entry rejected: below EMA(100) trend filter (692.86 <= 695.41)",
-      "fields": {
-        "symbol": "SPY",
-        "reason": "Entry rejected: below EMA(100) trend filter (692.86 <= 695.41)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "QQQ",
-      "summary": "Entry rejected: below EMA(100) trend filter (633.02 <= 633.29)",
-      "fields": {
-        "symbol": "QQQ",
-        "reason": "Entry rejected: below EMA(100) trend filter (633.02 <= 633.29)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "META",
-      "summary": "Entry rejected: below EMA(100) trend filter (664.67 <= 667.47)",
-      "fields": {
-        "symbol": "META",
-        "reason": "Entry rejected: below EMA(100) trend filter (664.67 <= 667.47)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "MSFT",
-      "summary": "Entry rejected: below EMA(100) trend filter (425.00 <= 427.01)",
-      "fields": {
-        "symbol": "MSFT",
-        "reason": "Entry rejected: below EMA(100) trend filter (425.00 <= 427.01)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "AAPL",
-      "summary": "Entry rejected: below EMA(100) trend filter (328.60 <= 330.55)",
-      "fields": {
-        "symbol": "AAPL",
-        "reason": "Entry rejected: below EMA(100) trend filter (328.60 <= 330.55)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "AVGO",
-      "summary": "In uptrend (>EMA100 353.92) \u2014 waiting for dip (<=BB_low 351.27 & RSI<38) or momentum impulse (EMA9=353.74/EMA21=354.48, RSI=53.7, prev=351.11)",
-      "fields": {
-        "symbol": "AVGO",
-        "reason": "In uptrend (>EMA100 353.92) \u2014 waiting for dip (<=BB_low 351.27 & RSI<38) or momentum impulse (EMA9=353.74/EMA21=354.48, RSI=53.7, prev=351.11)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T06:20:04Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "NVDA",
-      "summary": "Entry rejected: below EMA(100) trend filter (121.22 <= 121.72)",
-      "fields": {
-        "symbol": "NVDA",
-        "reason": "Entry rejected: below EMA(100) trend filter (121.22 <= 121.72)"
       }
     }
   ]
