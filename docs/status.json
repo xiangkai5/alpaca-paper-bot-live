@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:41:11Z",
+  "updated_at": "2026-12-16T23:43:22Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,48 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-16T23:42:43Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$911.48 \u00b7 day_pnl=-26.96 \u00b7 month_pnl=-26.96 \u00b7 year_pnl=-26.96 \u00b7 all_time_realized=-26.96",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$911.48",
+        "day_pnl": "-26.96",
+        "month_pnl": "-26.96",
+        "year_pnl": "-26.96",
+        "all_time_realized": "-26.96",
+        "open_unrealized": "+0.00",
+        "closed_trades": "27",
+        "win_rate": "7.4%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T23:42:42Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=220 \u00b7 date=2026-12-16 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "220",
+        "date": "2026-12-16",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T23:41:12Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-16T23:39:01Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -6206,42 +6248,6 @@
       "fields": {
         "symbol": "HOOD",
         "reason": "Entry rejected: below EMA(100) trend filter (64.06 <= 64.19)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:28:31Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "HOOD",
-      "summary": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76",
-      "fields": {
-        "symbol": "HOOD",
-        "reason": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:28:15Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "CSAI",
-      "summary": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76",
-      "fields": {
-        "symbol": "CSAI",
-        "reason": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:28:15Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "SPY",
-      "summary": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76",
-      "fields": {
-        "symbol": "SPY",
-        "reason": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76"
       }
     }
   ],
