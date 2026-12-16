@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:36:53Z",
+  "updated_at": "2026-12-16T23:38:59Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,15 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-16T23:36:54Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-16T23:36:30Z",
       "level": "INFO",
       "category": "PNL",
@@ -6234,26 +6243,6 @@
       "symbol": "",
       "summary": "Published live dashboard update to GitHub Pages.",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T19:26:15Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=REGULAR \u00b7 equity=$911.48 \u00b7 day_pnl=-26.96 \u00b7 month_pnl=-26.96 \u00b7 year_pnl=-26.96 \u00b7 all_time_realized=-26.96",
-      "fields": {
-        "session": "REGULAR",
-        "equity": "$911.48",
-        "day_pnl": "-26.96",
-        "month_pnl": "-26.96",
-        "year_pnl": "-26.96",
-        "all_time_realized": "-26.96",
-        "open_unrealized": "+0.00",
-        "closed_trades": "27",
-        "win_rate": "7.4%",
-        "open_positions": "none"
-      }
     }
   ],
   "ai_engine": {
