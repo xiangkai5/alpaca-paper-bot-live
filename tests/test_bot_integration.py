@@ -848,6 +848,153 @@ class TestPnlBreakdownAndAuditExport:
         assert summary["all_time"] == pytest.approx(350.0)
 
 
+class TestOvernightPricingAndRepricingRegressions:
+    def test_overnight_broker_position_price_overrides_stale_bar_close(
+        self, tmp_path: Path
+    ) -> None:
+        import json
+        from datetime import datetime, timezone
+        from broker import AccountSnapshot, BrokerPosition, MarketClock
+        from publisher import GitHubPagesPublisher
+
+        cfg = make_test_config(
+            tmp_path,
+            watchlist=("SOXS",),
+            allow_extended_hours=True,
+            github_pages_enabled=True,
+            github_pages_auto_push=False,
+        )
+        # Historical bar has stale regular close $53.90, while live broker position mark is $50.29
+        bars = build_uptrend_pullback_bars()
+        bars.loc[bars.index[-1], "close"] = 53.90
+
+        mock_broker = MagicMock()
+        mock_broker.get_clock.return_value = MarketClock(
+            is_open=False,
+            timestamp=datetime(2026, 12, 16, 8, 45, tzinfo=timezone.utc),  # 03:45 AM ET (OVERNIGHT)
+            next_open=datetime(2026, 12, 16, 14, 30, tzinfo=timezone.utc),
+            next_close=datetime(2026, 12, 16, 21, 0, tzinfo=timezone.utc),
+        )
+        mock_broker.get_account.return_value = AccountSnapshot(
+            equity=100_900.0, cash=90_000.0, buying_power=90_000.0, last_equity=100_000.0, status="ACTIVE"
+        )
+        mock_broker.get_open_positions.return_value = {
+            "SOXS": BrokerPosition(
+                symbol="SOXS",
+                qty=185.0,
+                avg_entry_price=44.83,
+                current_price=50.29,
+                market_value=9303.65,
+                unrealized_pl=1010.10,
+                unrealized_plpc=0.1218,
+            )
+        }
+        mock_broker.get_open_orders.return_value = []
+
+        mock_feed = MagicMock()
+        mock_feed.pandas_freq = "5min"
+        mock_feed.fetch_hourly_bars.return_value = {"SOXS": bars}
+        mock_feed.fetch_live_snapshots.return_value = {}  # No overnight quote available
+
+        docs_dir = tmp_path / "docs"
+        publisher = GitHubPagesPublisher(cfg, docs_dir=docs_dir, auto_push=False)
+        audit = TradeAuditLogger(cfg, console=Console(file=io.StringIO()))
+        bot = AutonomousTradingBot(
+            config=cfg,
+            broker=mock_broker,
+            data_feed=mock_feed,
+            audit_logger=audit,
+            publisher=publisher,
+        )
+
+        bot.run_cycle()
+
+        status_payload = json.loads((docs_dir / "status.json").read_text(encoding="utf-8"))
+        soxs_pos = status_payload["open_positions"][0]
+        assert soxs_pos["symbol"] == "SOXS"
+        assert soxs_pos["current_price"] == pytest.approx(50.29)
+        assert soxs_pos["unrealized_pnl"] == pytest.approx(1010.10)
+
+    def test_stale_extended_hours_sell_limit_is_repriced_after_5_minutes(
+        self, tmp_path: Path
+    ) -> None:
+        from datetime import datetime, timezone
+        from broker import AccountSnapshot, BrokerOrder, BrokerPosition, MarketClock
+
+        cfg = make_test_config(
+            tmp_path,
+            watchlist=("SOXS",),
+            allow_extended_hours=True,
+            github_pages_enabled=False,
+        )
+        bars = build_uptrend_pullback_bars()
+
+        stale_sell = BrokerOrder(
+            order_id="stale-soxs-1",
+            symbol="SOXS",
+            side="sell",
+            qty=185.0,
+            order_type="limit",
+            order_class="simple",
+            status="new",
+            limit_price=51.53,
+            stop_price=None,
+            filled_avg_price=None,
+            created_at="2026-12-16T03:31:46+00:00",  # >5 hours old
+        )
+        repriced_sell = BrokerOrder(
+            order_id="repriced-soxs-2",
+            symbol="SOXS",
+            side="sell",
+            qty=185.0,
+            order_type="limit",
+            order_class="simple",
+            status="new",
+            limit_price=50.45,
+            stop_price=None,
+            filled_avg_price=None,
+            created_at="2026-12-16T08:40:20+00:00",
+        )
+
+        mock_broker = MagicMock()
+        mock_broker.get_clock.return_value = MarketClock(
+            is_open=False,
+            timestamp=datetime(2026, 12, 16, 8, 40, tzinfo=timezone.utc),
+            next_open=datetime(2026, 12, 16, 14, 30, tzinfo=timezone.utc),
+            next_close=datetime(2026, 12, 16, 21, 0, tzinfo=timezone.utc),
+        )
+        mock_broker.get_account.return_value = AccountSnapshot(
+            equity=100_900.0, cash=90_000.0, buying_power=90_000.0, last_equity=100_000.0, status="ACTIVE"
+        )
+        mock_broker.get_open_positions.return_value = {
+            "SOXS": BrokerPosition("SOXS", 185.0, 44.83, 50.55, 9351.75, 1058.20, 0.1276)
+        }
+        mock_broker.get_open_orders.return_value = [stale_sell]
+        mock_broker.submit_extended_hours_limit_sell.return_value = repriced_sell
+
+        mock_feed = MagicMock()
+        mock_feed.pandas_freq = "5min"
+        mock_feed.fetch_hourly_bars.return_value = {"SOXS": bars}
+        mock_feed.fetch_live_snapshots.return_value = {}
+
+        audit = TradeAuditLogger(cfg, console=Console(file=io.StringIO()))
+        bot = AutonomousTradingBot(
+            config=cfg,
+            broker=mock_broker,
+            data_feed=mock_feed,
+            audit_logger=audit,
+            publisher=None,
+        )
+
+        summary = bot.run_cycle()
+        assert "SOXS" in summary.exits_submitted
+        mock_broker.submit_extended_hours_limit_sell.assert_called_once()
+        call_kwargs = mock_broker.submit_extended_hours_limit_sell.call_args.kwargs
+        assert call_kwargs["symbol"] == "SOXS"
+        assert call_kwargs["reference_price"] == pytest.approx(50.55)
+
+
+
 
 
 
