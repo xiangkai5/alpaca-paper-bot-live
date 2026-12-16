@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:30:21Z",
+  "updated_at": "2026-12-16T23:32:29Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,35 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-16T23:30:22Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$911.48 \u00b7 day_pnl=-26.96 \u00b7 month_pnl=-26.96 \u00b7 year_pnl=-26.96 \u00b7 all_time_realized=-26.96",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$911.48",
+        "day_pnl": "-26.96",
+        "month_pnl": "-26.96",
+        "year_pnl": "-26.96",
+        "all_time_realized": "-26.96",
+        "open_unrealized": "+0.00",
+        "closed_trades": "27",
+        "win_rate": "7.4%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T23:30:22Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-16T23:30:20Z",
       "level": "INFO",
       "category": "CYCLE",
@@ -6222,30 +6251,6 @@
       "fields": {
         "symbol": "BZAI",
         "reason": "In uptrend (>EMA100 0.27) \u2014 waiting for dip (<=BB_low 0.29 & RSI<42) or momentum impulse (EMA9=0.33/EMA21=0.32, RSI=63.0, prev=0.33)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:25:40Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "COIN",
-      "summary": "Entry rejected: below EMA(100) trend filter (86.65 <= 87.76)",
-      "fields": {
-        "symbol": "COIN",
-        "reason": "Entry rejected: below EMA(100) trend filter (86.65 <= 87.76)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T19:25:24Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "CSAI",
-      "summary": "In uptrend (>EMA100 0.74) \u2014 waiting for dip (<=BB_low 0.73 & RSI<42) or momentum impulse (EMA9=0.76/EMA21=0.76, RSI=51.3, prev=0.72)",
-      "fields": {
-        "symbol": "CSAI",
-        "reason": "In uptrend (>EMA100 0.74) \u2014 waiting for dip (<=BB_low 0.73 & RSI<42) or momentum impulse (EMA9=0.76/EMA21=0.76, RSI=51.3, prev=0.72)"
       }
     }
   ],
