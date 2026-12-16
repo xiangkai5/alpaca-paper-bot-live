@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:03:27Z",
+  "updated_at": "2026-12-16T10:05:33Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "ActiveIntradayDual_5M",
@@ -7,13 +7,13 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 29,
   "account": {
-    "equity": 999.98,
+    "equity": 1001.75,
     "starting_daily_equity": 1000.0,
     "cash": 385.09,
     "buying_power": 35.05,
-    "daily_pnl": -0.02,
-    "daily_pnl_pct": -0.0,
-    "unrealized_pnl": -0.02,
+    "daily_pnl": 1.75,
+    "daily_pnl_pct": 0.18,
+    "unrealized_pnl": 1.75,
     "realized_pnl": 0,
     "circuit_breaker_triggered": false,
     "max_concurrent_positions": 6
@@ -34,27 +34,27 @@
     "summary": {
       "today_date": "2026-12-16",
       "today_realized_pnl": 0.0,
-      "today_unrealized_pnl": -0.02,
-      "today_total_pnl": -0.02,
+      "today_unrealized_pnl": 1.75,
+      "today_total_pnl": 1.75,
       "today_trades": 0,
       "today_wins": 0,
       "today_losses": 0,
       "mtd_key": "2026-12",
       "mtd_label": "Dec 2026",
       "mtd_realized_pnl": 0.0,
-      "mtd_total_pnl": -0.02,
+      "mtd_total_pnl": 1.75,
       "mtd_trades": 0,
       "mtd_wins": 0,
       "mtd_losses": 0,
       "ytd_key": "2026",
       "ytd_realized_pnl": 0.0,
-      "ytd_total_pnl": -0.02,
+      "ytd_total_pnl": 1.75,
       "ytd_trades": 0,
       "ytd_wins": 0,
       "ytd_losses": 0,
       "all_time_realized_pnl": 0,
-      "all_time_total_pnl": -0.02,
-      "open_unrealized_pnl": -0.02,
+      "all_time_total_pnl": 1.75,
+      "open_unrealized_pnl": 1.75,
       "closed_trades": 0,
       "wins": 0,
       "losses": 0,
@@ -78,16 +78,16 @@
         "losses": 0,
         "win_rate_pct": 0.0,
         "realized_pnl": 0.0,
-        "unrealized_pnl": -0.02,
-        "total_pnl": -0.02,
+        "unrealized_pnl": 1.75,
+        "total_pnl": 1.75,
         "cumulative_realized_pnl": 0.0,
         "notional": 0.0,
         "best_trade_pnl": null,
         "worst_trade_pnl": null,
         "is_current": true,
         "starting_equity": 1000.0,
-        "ending_equity": 999.98,
-        "equity_change": -0.02
+        "ending_equity": 1001.75,
+        "equity_change": 1.75
       }
     ],
     "weekly": [
@@ -99,8 +99,8 @@
         "losses": 0,
         "win_rate_pct": 0.0,
         "realized_pnl": 0.0,
-        "unrealized_pnl": -0.02,
-        "total_pnl": -0.02,
+        "unrealized_pnl": 1.75,
+        "total_pnl": 1.75,
         "cumulative_realized_pnl": 0.0,
         "notional": 0.0,
         "best_trade_pnl": null,
@@ -117,8 +117,8 @@
         "losses": 0,
         "win_rate_pct": 0.0,
         "realized_pnl": 0.0,
-        "unrealized_pnl": -0.02,
-        "total_pnl": -0.02,
+        "unrealized_pnl": 1.75,
+        "total_pnl": 1.75,
         "cumulative_realized_pnl": 0.0,
         "notional": 0.0,
         "best_trade_pnl": null,
@@ -135,8 +135,8 @@
         "losses": 0,
         "win_rate_pct": 0.0,
         "realized_pnl": 0.0,
-        "unrealized_pnl": -0.02,
-        "total_pnl": -0.02,
+        "unrealized_pnl": 1.75,
+        "total_pnl": 1.75,
         "cumulative_realized_pnl": 0.0,
         "notional": 0.0,
         "best_trade_pnl": null,
@@ -154,9 +154,9 @@
         "realized_pnl": 0.0,
         "open_qty": 6.0,
         "open_entry_price": 50.35,
-        "open_current_price": 50.42,
-        "unrealized_pnl": 0.42,
-        "net_pnl": 0.42,
+        "open_current_price": 50.54,
+        "unrealized_pnl": 1.14,
+        "net_pnl": 1.14,
         "avg_entry_price": 50.35,
         "avg_exit_price": null,
         "notional_traded": 0.0,
@@ -172,9 +172,9 @@
         "realized_pnl": 0.0,
         "open_qty": 21.0,
         "open_entry_price": 14.42,
-        "open_current_price": 14.41,
-        "unrealized_pnl": -0.21,
-        "net_pnl": -0.21,
+        "open_current_price": 14.46,
+        "unrealized_pnl": 0.84,
+        "net_pnl": 0.84,
         "avg_entry_price": 14.42,
         "avg_exit_price": null,
         "notional_traded": 0.0,
@@ -216,37 +216,37 @@
       "unrealized_pnl": -0.23,
       "unrealized_pnl_pct": -2.3,
       "entry_time": "2026-12-16T09:52:41.318342+00:00",
-      "hold_duration": "10m"
+      "hold_duration": "12m"
     },
     {
       "symbol": "SOXS",
       "qty": 6.0,
       "entry_price": 50.35,
-      "current_price": 50.42,
-      "price_move": 0.07,
+      "current_price": 50.54,
+      "price_move": 0.19,
       "cost_basis": 302.1,
-      "market_value": 302.52,
+      "market_value": 303.24,
       "stop_loss": 49.45,
       "take_profit": 55.7,
-      "unrealized_pnl": 0.42,
-      "unrealized_pnl_pct": 0.14,
+      "unrealized_pnl": 1.14,
+      "unrealized_pnl_pct": 0.38,
       "entry_time": "2026-12-16T09:52:39.496844+00:00",
-      "hold_duration": "10m"
+      "hold_duration": "12m"
     },
     {
       "symbol": "TSLQ",
       "qty": 21.0,
       "entry_price": 14.42,
-      "current_price": 14.41,
-      "price_move": -0.01,
+      "current_price": 14.46,
+      "price_move": 0.04,
       "cost_basis": 302.82,
-      "market_value": 302.61,
+      "market_value": 303.66,
       "stop_loss": 14.32,
       "take_profit": 15.09,
-      "unrealized_pnl": -0.21,
-      "unrealized_pnl_pct": -0.07,
+      "unrealized_pnl": 0.84,
+      "unrealized_pnl_pct": 0.28,
       "entry_time": "2026-12-16T09:52:40.489631+00:00",
-      "hold_duration": "10m"
+      "hold_duration": "12m"
     }
   ],
   "open_orders": [
@@ -280,7 +280,7 @@
       "Reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=0.12 > prev=0.12, EMA9=0.13 > EMA21=0.12 > EMA100=0.09, RSI=56.0 in [50,68] | Approved 119 sh @ $0.12 | SL=$0.10, TP=$0.17 | Risk=$2.50 (0.25%, AI=0.50x), Alloc=$14.40 (1.44%) | AI SIZED (0.50x size) | ML=44.9%, News=-0.65 (gemini), Combined=35.3%",
       "Notional ($)": "9.98",
       "Price Move ($)": "-0.00",
-      "Hold Duration": "10m",
+      "Hold Duration": "12m",
       "Session": "PRE_MARKET",
       "tx_number": 4
     },
@@ -290,19 +290,19 @@
       "Action": "BUY",
       "Qty": "21",
       "Entry Price": "14.42",
-      "Current Price": "14.41",
+      "Current Price": "14.46",
       "Exit Price": "",
       "Stop Loss": "14.79",
       "Take Profit": "15.09",
-      "Profit/Loss ($)": "-0.21",
-      "Profit/Loss (%)": "-0.07%",
+      "Profit/Loss ($)": "+0.84",
+      "Profit/Loss (%)": "+0.28%",
       "Cumulative P&L ($)": "+0.00",
       "Status": "OPEN",
       "Order ID": "92ea90aa-ac5",
       "Reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=14.89 > prev=14.80, EMA9=14.82 > EMA21=14.80 > EMA100=14.87, RSI=60.4 in [50,68] | Approved 21 sh @ $14.89 | SL=$14.79, TP=$15.09 | Risk=$2.10 (0.21%, AI=0.91x), Alloc=$312.69 (31.27%) | AI SIZED (0.91x size) | ML=41.5%, News=+0.45 (gemini), Combined=52.4%",
       "Notional ($)": "302.82",
-      "Price Move ($)": "-0.01",
-      "Hold Duration": "10m",
+      "Price Move ($)": "+0.04",
+      "Hold Duration": "12m",
       "Session": "PRE_MARKET",
       "tx_number": 3
     },
@@ -312,19 +312,19 @@
       "Action": "BUY",
       "Qty": "6",
       "Entry Price": "50.35",
-      "Current Price": "50.42",
+      "Current Price": "50.54",
       "Exit Price": "",
       "Stop Loss": "53.00",
       "Take Profit": "55.70",
-      "Profit/Loss ($)": "+0.42",
-      "Profit/Loss (%)": "+0.14%",
+      "Profit/Loss ($)": "+1.14",
+      "Profit/Loss (%)": "+0.38%",
       "Cumulative P&L ($)": "+0.00",
       "Status": "OPEN",
       "Order ID": "b71ded0d-1b0",
       "Reason": "[PRE_MARKET] [MOMENTUM] Uptrend continuation: close=53.90 > prev=53.75, EMA9=53.62 > EMA21=53.05 > EMA100=51.97, RSI=62.1 in [50,68] | Approved 6 sh @ $53.90 | SL=$53.00, TP=$55.70 | Risk=$5.40 (0.54%, AI=0.51x), Alloc=$323.40 (32.34%) | AI SIZED (0.51x size) | ML=40.4%, News=no_news, Combined=40.4%",
       "Notional ($)": "302.10",
-      "Price Move ($)": "+0.07",
-      "Hold Duration": "10m",
+      "Price Move ($)": "+0.19",
+      "Hold Duration": "12m",
       "Session": "PRE_MARKET",
       "tx_number": 2
     },
@@ -475,9 +475,79 @@
     {
       "t": "2026-12-16T10:03:27Z",
       "equity": 999.98
+    },
+    {
+      "t": "2026-12-16T10:03:46Z",
+      "equity": 1000.28
+    },
+    {
+      "t": "2026-12-16T10:04:02Z",
+      "equity": 1000.04
+    },
+    {
+      "t": "2026-12-16T10:04:19Z",
+      "equity": 1000.01
+    },
+    {
+      "t": "2026-12-16T10:04:42Z",
+      "equity": 1000.1
+    },
+    {
+      "t": "2026-12-16T10:04:59Z",
+      "equity": 1000.22
+    },
+    {
+      "t": "2026-12-16T10:05:16Z",
+      "equity": 999.86
+    },
+    {
+      "t": "2026-12-16T10:05:33Z",
+      "equity": 1001.75
     }
   ],
   "audit_events": [
+    {
+      "timestamp": "2026-12-16T10:04:59Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$1000.22 \u00b7 day_pnl=+0.22 \u00b7 month_pnl=+0.22 \u00b7 year_pnl=+0.22 \u00b7 all_time_realized=+0.00",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$1000.22",
+        "day_pnl": "+0.22",
+        "month_pnl": "+0.22",
+        "year_pnl": "+0.22",
+        "all_time_realized": "+0.00",
+        "open_unrealized": "+0.22",
+        "closed_trades": "0",
+        "win_rate": "0.0%",
+        "open_positions": "HAIN(119@$0.08->$0.08 -0.23), SOXS(6@$50.35->$50.46 +0.66), TSLQ(21@$14.42->$14.41 -0.21)"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T10:04:58Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=40 \u00b7 date=2026-12-16 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "40",
+        "date": "2026-12-16",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T10:03:29Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
     {
       "timestamp": "2026-12-16T10:01:18Z",
       "level": "INFO",
@@ -1898,63 +1968,6 @@
         "provider": "gemini",
         "headlines": "5",
         "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:48:31Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:48:10Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TSLQ",
-      "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ.",
-      "fields": {
-        "symbol": "TSLQ",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "41.5%",
-        "news_sent": "-0.65",
-        "combined": "33.1%",
-        "provider": "gemini",
-        "headlines": "5",
-        "summary": "Major TSLA bullish news like EU regulatory approval and maintenance ranking creates severe headwinds for short ETF TSLQ."
-      }
-    },
-    {
-      "timestamp": "2026-12-16T09:48:10Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SOXS",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SOXS",
-        "verdict": "VETOED",
-        "size_mult": "0.00x",
-        "ml_prob": "40.4%",
-        "news_sent": "n/a",
-        "combined": "40.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       }
     }
   ],
