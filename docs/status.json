@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:47:39Z",
+  "updated_at": "2026-12-16T23:49:50Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,48 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-16T23:48:53Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$911.48 \u00b7 day_pnl=-26.96 \u00b7 month_pnl=-26.96 \u00b7 year_pnl=-26.96 \u00b7 all_time_realized=-26.96",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$911.48",
+        "day_pnl": "-26.96",
+        "month_pnl": "-26.96",
+        "year_pnl": "-26.96",
+        "all_time_realized": "-26.96",
+        "open_unrealized": "+0.00",
+        "closed_trades": "27",
+        "win_rate": "7.4%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T23:48:52Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=240 \u00b7 date=2026-12-16 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "240",
+        "date": "2026-12-16",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T23:47:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-16T23:45:35Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -6211,41 +6253,6 @@
         "date": "2026-12-16",
         "session": "AFTER_HOURS"
       }
-    },
-    {
-      "timestamp": "2026-12-16T22:35:04Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Starting Alpaca Autonomous Paper-Trading Bot | mode=24/5 (Overnight + Pre/After + Regular) | strategy=ActiveIntradayDual_5M | watchlist=NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY | scan_interval=15s | bar_refresh=60s | max_runtime=305m | endpoint=https://paper-api.alpaca.markets",
-      "fields": {
-        "mode": "24/5 (Overnight + Pre/After + Regular)",
-        "strategy": "ActiveIntradayDual_5M",
-        "watchlist": "NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY",
-        "scan_interval": "15s",
-        "bar_refresh": "60s",
-        "max_runtime": "305m",
-        "endpoint": "https://paper-api.alpaca.markets"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T22:35:04Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Loaded cached Local ML ensemble (60604 samples, val_acc=61.5%, val_auc=0.544).",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T19:29:16Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Bot stopped cleanly.",
-      "fields": {}
     }
   ],
   "ai_engine": {
