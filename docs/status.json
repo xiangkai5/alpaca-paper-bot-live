@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:20:38Z",
+  "updated_at": "2026-12-16T05:21:15Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "OVERNIGHT",
   "strategy": "ActiveIntradayDual_5M",
@@ -7,13 +7,13 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 24,
   "account": {
-    "equity": 100920.51,
+    "equity": 100899.29,
     "starting_daily_equity": 100920.51,
     "cash": 61732.18,
-    "buying_power": 153403.61,
-    "daily_pnl": 0.0,
-    "daily_pnl_pct": 0.0,
-    "unrealized_pnl": 1740.2,
+    "buying_power": 153398.12,
+    "daily_pnl": -21.22,
+    "daily_pnl_pct": -0.02,
+    "unrealized_pnl": 1718.57,
     "realized_pnl": 0.0,
     "circuit_breaker_triggered": false,
     "max_concurrent_positions": 5
@@ -29,23 +29,23 @@
       "symbol": "AMD",
       "qty": 23.0,
       "entry_price": 425.81,
-      "current_price": 431.21,
-      "market_value": 9917.83,
+      "current_price": 431.25,
+      "market_value": 9918.75,
       "stop_loss": null,
       "take_profit": null,
-      "unrealized_pnl": 124.2,
-      "unrealized_pnl_pct": 1.27
+      "unrealized_pnl": 125.12,
+      "unrealized_pnl_pct": 1.28
     },
     {
       "symbol": "NVD",
       "qty": 1492.0,
       "entry_price": 6.77,
-      "current_price": 6.7,
-      "market_value": 9988.94,
+      "current_price": 6.67,
+      "market_value": 9959.1,
       "stop_loss": null,
       "take_profit": null,
-      "unrealized_pnl": -111.9,
-      "unrealized_pnl_pct": -1.11
+      "unrealized_pnl": -141.74,
+      "unrealized_pnl_pct": -1.4
     },
     {
       "symbol": "SOXS",
@@ -62,12 +62,12 @@
       "symbol": "TSLA",
       "qty": 27.0,
       "entry_price": 368.78,
-      "current_price": 370.63,
-      "market_value": 10007.01,
+      "current_price": 370.9,
+      "market_value": 10014.3,
       "stop_loss": null,
       "take_profit": null,
-      "unrealized_pnl": 49.95,
-      "unrealized_pnl_pct": 0.5
+      "unrealized_pnl": 57.24,
+      "unrealized_pnl_pct": 0.57
     }
   ],
   "open_orders": [
@@ -183,6 +183,10 @@
     {
       "t": "2026-12-16T05:20:38Z",
       "equity": 100920.51
+    },
+    {
+      "t": "2026-12-16T05:21:15Z",
+      "equity": 100899.29
     }
   ]
 }
