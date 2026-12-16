@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:45:33Z",
+  "updated_at": "2026-12-16T23:47:39Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,15 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-16T23:45:35Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-16T23:43:24Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -6236,15 +6245,6 @@
       "event_type": "SYSTEM",
       "symbol": "",
       "summary": "Bot stopped cleanly.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-16T19:29:16Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Reached max runtime (305m); exiting cleanly for next scheduled handoff.",
       "fields": {}
     }
   ],
