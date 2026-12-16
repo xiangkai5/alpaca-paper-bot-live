@@ -219,8 +219,14 @@ class AutonomousTradingBot:
                 existing.stop_loss if existing else None,
             )
             inferred_tp = next(
-                (o.limit_price for o in sym_sell_orders if o.limit_price is not None),
-                existing.take_profit if existing else None,
+                (
+                    o.limit_price
+                    for o in sym_sell_orders
+                    if o.limit_price is not None and o.limit_price > pos.avg_entry_price
+                ),
+                existing.take_profit
+                if (existing and existing.take_profit is not None and existing.take_profit > pos.avg_entry_price)
+                else None,
             )
 
             # Log entry fill confirmation when an entry order transitions into a live position
@@ -449,6 +455,54 @@ class AutonomousTradingBot:
         # Pass 1A: Local Stop-Loss (2x ATR) & Take-Profit (3x ATR) enforcement
         # Critical during Overnight/Extended hours where Alpaca cannot hold server-side bracket stops.
         tracked_open = self.state.get_open_positions()
+
+        # Ensure every live open position (including positions imported from prior sessions)
+        # always has an active Stop-Loss (2x ATR) and Take-Profit (3x ATR) guardrail.
+        for sym, pos in broker_positions.items():
+            tr = tracked_open.get(sym)
+            if tr is None:
+                continue
+            needs_sl = tr.stop_loss is None or tr.stop_loss <= 0 or tr.stop_loss >= pos.avg_entry_price
+            needs_tp = tr.take_profit is None or tr.take_profit <= pos.avg_entry_price
+            if needs_sl or needs_tp:
+                dec = decision_map.get(sym)
+                atr_val = (
+                    tr.atr_at_entry
+                    if (tr.atr_at_entry is not None and tr.atr_at_entry > 0)
+                    else (
+                        dec.snapshot.atr
+                        if (dec and dec.snapshot and dec.snapshot.atr > 0)
+                        else round(pos.avg_entry_price * 0.01, 4)
+                    )
+                )
+                new_sl = (
+                    max(0.01, round(pos.avg_entry_price - self.config.atr_stop_multiplier * atr_val, 2))
+                    if needs_sl
+                    else tr.stop_loss
+                )
+                new_tp = (
+                    round(pos.avg_entry_price + self.config.atr_tp_multiplier * atr_val, 2)
+                    if needs_tp
+                    else tr.take_profit
+                )
+                updated_tr = TrackedPosition(
+                    symbol=tr.symbol,
+                    qty=tr.qty,
+                    entry_price=tr.entry_price,
+                    entry_time=tr.entry_time,
+                    stop_loss=new_sl,
+                    take_profit=new_tp,
+                    atr_at_entry=round(atr_val, 4),
+                    entry_order_id=tr.entry_order_id,
+                    status=tr.status,
+                )
+                self.state.upsert_open_position(updated_tr)
+                tracked_open[sym] = updated_tr
+                self.audit.log_info(
+                    f"Backfilled ATR guardrails for {sym}: entry=${pos.avg_entry_price:.2f}, "
+                    f"SL=${new_sl:.2f}, TP=${new_tp:.2f} (ATR=${atr_val:.4f})"
+                )
+
         pending_extended_sell_orders: dict[str, BrokerOrder] = {
             o.symbol: o
             for o in open_orders
