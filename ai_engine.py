@@ -50,8 +50,8 @@ from config import BotConfig
 from strategy import IndicatorSnapshot
 
 ALPACA_NEWS_URL = "https://data.alpaca.markets/v1beta1/news"
-GEMINI_API_TEMPLATE = (
-    "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+GEMINI_OPENAI_COMPAT_URL = (
+    "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 )
 OPENAI_CHAT_URL = "https://api.openai.com/v1/chat/completions"
 
@@ -623,21 +623,20 @@ class LLMNewsAnalyzer:
         )
 
     def _call_gemini(self, prompt: str) -> dict[str, Any] | None:
-        model = self.config.ai_gemini_model
-        url = GEMINI_API_TEMPLATE.format(model=model)
         resp = self.http.post(
-            url,
+            GEMINI_OPENAI_COMPAT_URL,
             headers={
                 "Content-Type": "application/json",
-                "x-goog-api-key": self.config.gemini_api_key,
+                "Authorization": f"Bearer {self.config.gemini_api_key}",
             },
             json={
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {
-                    "temperature": 0.1,
-                    "maxOutputTokens": 180,
-                    "responseMimeType": "application/json",
-                },
+                "model": self.config.ai_gemini_model,
+                "temperature": 0.1,
+                "response_format": {"type": "json_object"},
+                "messages": [
+                    {"role": "system", "content": "Respond with valid JSON only."},
+                    {"role": "user", "content": prompt},
+                ],
             },
             timeout=self.config.ai_llm_timeout_seconds,
         )
@@ -645,11 +644,10 @@ class LLMNewsAnalyzer:
             self.logger.warning("Gemini API returned HTTP %s", resp.status_code)
             return None
         data = resp.json()
-        candidates = data.get("candidates") or []
-        if not candidates:
+        choices = data.get("choices") or []
+        if not choices:
             return None
-        parts = candidates[0].get("content", {}).get("parts") or []
-        text = "".join(str(p.get("text") or "") for p in parts)
+        text = str(choices[0].get("message", {}).get("content") or "")
         return self._parse_json_object(text)
 
     def _call_openai(self, prompt: str) -> dict[str, Any] | None:

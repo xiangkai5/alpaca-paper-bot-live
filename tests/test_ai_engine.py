@@ -104,14 +104,10 @@ def test_llm_news_analyzer_gemini_and_caching(tmp_path: Path) -> None:
     gemini_resp = MagicMock()
     gemini_resp.status_code = 200
     gemini_resp.json.return_value = {
-        "candidates": [
+        "choices": [
             {
-                "content": {
-                    "parts": [
-                        {
-                            "text": '{"sentiment_score": -0.82, "confidence": 0.91, "veto": true, "summary": "Major SEC probe and guidance cut."}'
-                        }
-                    ]
+                "message": {
+                    "content": '{"sentiment_score": -0.82, "confidence": 0.91, "veto": true, "summary": "Major SEC probe and guidance cut."}'
                 }
             }
         ]
