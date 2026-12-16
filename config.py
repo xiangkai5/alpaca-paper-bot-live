@@ -202,12 +202,14 @@ class BotConfig:
 
         return cls(
             alpaca_api_key=(
-                os.getenv("ALPACA_10K_API_KEY")
+                os.getenv("ALPACA_ACTIVE_API_KEY")
+                or os.getenv("ALPACA_10K_API_KEY")
                 or os.getenv("ALPACA_PAPER_API_KEY")
                 or os.getenv("ALPACA_API_KEY", "")
             ).strip(),
             alpaca_secret_key=(
-                os.getenv("ALPACA_10K_SECRET_KEY")
+                os.getenv("ALPACA_ACTIVE_SECRET_KEY")
+                or os.getenv("ALPACA_10K_SECRET_KEY")
                 or os.getenv("ALPACA_PAPER_SECRET_KEY")
                 or os.getenv("ALPACA_SECRET_KEY", "")
             ).strip(),
