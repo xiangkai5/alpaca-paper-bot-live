@@ -1,0 +1,158 @@
+name: Autonomous Alpaca 24/5 Hybrid AI Bot
+
+on:
+  schedule:
+    # Run every 5 minutes Mon-Fri (24/5) + Sunday overnight open (23:00-23:55 UTC)
+    - cron: "*/5 * * * 1-5"
+    - cron: "*/5 23 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: alpaca-paper-bot-live-run
+  cancel-in-progress: false
+
+jobs:
+  trade-cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install dependencies
+        run: pip install -q -r requirements.txt
+
+      - name: Restore bot state & ML model cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            bot_state.db
+            trade_audit.log
+            trades.csv
+            ai_model.joblib
+          key: alpaca-bot-state-${{ github.run_id }}
+          restore-keys: |
+            alpaca-bot-state-
+
+      - name: Seed trades.csv from docs/trades.csv if missing
+        run: |
+          if [ ! -f trades.csv ] && [ -f docs/trades.csv ]; then
+            cp docs/trades.csv trades.csv
+          fi
+
+      - name: Check required Alpaca secrets
+        env:
+          ALPACA_PAPER_API_KEY: ${{ secrets.ALPACA_PAPER_API_KEY }}
+          ALPACA_PAPER_SECRET_KEY: ${{ secrets.ALPACA_PAPER_SECRET_KEY }}
+        run: |
+          if [ -z "$ALPACA_PAPER_API_KEY" ] || [ -z "$ALPACA_PAPER_SECRET_KEY" ]; then
+            echo "::warning::Skipping run — add ALPACA_PAPER_API_KEY and ALPACA_PAPER_SECRET_KEY in Repo Settings -> Secrets -> Actions."
+            exit 0
+          fi
+          echo "SECRETS_READY=true" >> "$GITHUB_ENV"
+
+      - name: Run one autonomous Hybrid AI trading cycle
+        if: env.SECRETS_READY == 'true'
+        env:
+          # Credentials from GitHub Repository Secrets
+          ALPACA_PAPER_API_KEY: ${{ secrets.ALPACA_PAPER_API_KEY }}
+          ALPACA_PAPER_SECRET_KEY: ${{ secrets.ALPACA_PAPER_SECRET_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+          # Strict Paper Trading Only
+          ALPACA_BASE_URL: "https://paper-api.alpaca.markets"
+          ALPACA_DATA_FEED: "iex"
+
+          # Core swing universe + Dynamic US Market Screener
+          WATCHLIST: "NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY"
+          DYNAMIC_SCREENER_ENABLED: "true"
+          DYNAMIC_SCREENER_TOP: "12"
+          DYNAMIC_SCREENER_REFRESH_SECONDS: "1800"
+
+          # 5-Minute 24/5 Strategy
+          BAR_TIMEFRAME: "5Min"
+          STRATEGY_MODE: "active_dual"
+          LOOKBACK_DAYS: "35"
+          POLL_INTERVAL_SECONDS: "15"
+          BAR_REFRESH_SECONDS: "60"
+          ALLOW_EXTENDED_HOURS: "true"
+          EXTENDED_HOURS_LIMIT_SLIPPAGE_PCT: "0.002"
+          RELAX_VOLUME_EXTENDED_HOURS: "true"
+
+          # Aggressive Swing Parameters
+          BB_WINDOW: "20"
+          BB_STD_DEV: "1.7"
+          RSI_WINDOW: "14"
+          RSI_OVERSOLD_THRESHOLD: "42.0"
+          EMA_TREND_WINDOW: "100"
+          ATR_WINDOW: "14"
+          REL_VOLUME_WINDOW: "20"
+          MIN_RELATIVE_VOLUME: "0.6"
+
+          # Risk & Capital Guardrails ($10k virtual cap, 2:1 R:R, 6 slots)
+          MAX_TRADING_CAPITAL: "10000"
+          RISK_PER_TRADE_PCT: "0.025"
+          MAX_POSITION_PCT: "0.35"
+          ATR_STOP_MULTIPLIER: "2.0"
+          ATR_TP_MULTIPLIER: "4.0"
+          MAX_CONCURRENT_POSITIONS: "6"
+          DAILY_MAX_LOSS_PCT: "0.08"
+
+          # Hybrid AI Supportive Sizer Mode (ML + Gemini News scale size; no hard vetoes)
+          AI_ENABLED: "true"
+          AI_ALLOW_VETO: "false"
+          AI_ML_ENABLED: "true"
+          AI_ML_MIN_CONFIDENCE: "0.38"
+          AI_MIN_COMBINED_SCORE: "0.40"
+          AI_ML_RETRAIN_HOURS: "6"
+          AI_LLM_ENABLED: "true"
+          AI_LLM_PROVIDER: "auto"
+          AI_GEMINI_MODEL: "gemini-2.5-flash"
+          AI_LLM_VETO_THRESHOLD: "-0.45"
+          AI_NEWS_CACHE_SECONDS: "900"
+          AI_MIN_SIZE_MULTIPLIER: "0.50"
+          AI_MAX_SIZE_MULTIPLIER: "1.50"
+
+          # Workflow handles git commit/push cleanly below
+          GITHUB_PAGES_ENABLED: "true"
+          GITHUB_PAGES_AUTO_PUSH: "false"
+        run: python3 -u main.py --once
+
+      - name: Save bot state & ML model cache
+        if: always() && env.SECRETS_READY == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            bot_state.db
+            trade_audit.log
+            trades.csv
+            ai_model.joblib
+          key: alpaca-bot-state-${{ github.run_id }}
+
+      - name: Publish live dashboard updates to GitHub Pages
+        if: env.SECRETS_READY == 'true'
+        run: |
+          git config user.name "alpaca-paper-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/status.json docs/trades.csv
+          if ! git diff --cached --quiet; then
+            TS=$(date -u +"%Y-%m-%d %H:%M:%S UTC")
+            git commit -m "chore(dashboard): update live paper results ($TS)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          else
+            echo "No dashboard changes to publish."
+          fi
