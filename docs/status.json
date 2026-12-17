@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:00:20Z",
+  "updated_at": "2026-12-17T21:02:26Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7,12 +7,12 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 29,
   "account": {
-    "equity": 920.54,
+    "equity": 916.71,
     "starting_daily_equity": 911.48,
     "cash": 92.51,
     "buying_power": 92.51,
-    "daily_pnl": 9.06,
-    "daily_pnl_pct": 0.99,
+    "daily_pnl": 5.23,
+    "daily_pnl_pct": 0.57,
     "unrealized_pnl": 1.78,
     "realized_pnl": -36.36,
     "circuit_breaker_triggered": false,
@@ -125,8 +125,8 @@
         "worst_trade_pnl": -7.48,
         "is_current": true,
         "starting_equity": 911.48,
-        "ending_equity": 920.54,
-        "equity_change": 9.06
+        "ending_equity": 916.71,
+        "equity_change": 5.23
       }
     ],
     "weekly": [
@@ -1302,7 +1302,7 @@
       "unrealized_pnl": 0.01,
       "unrealized_pnl_pct": 0.08,
       "entry_time": "2026-12-17T19:39:48.169796+00:00",
-      "hold_duration": "1h 20m"
+      "hold_duration": "1h 22m"
     },
     {
       "symbol": "INTC",
@@ -1317,7 +1317,7 @@
       "unrealized_pnl": 0.37,
       "unrealized_pnl_pct": 0.16,
       "entry_time": "2026-12-17T20:56:35.160942+00:00",
-      "hold_duration": "3m"
+      "hold_duration": "5m"
     },
     {
       "symbol": "IONQ",
@@ -1332,7 +1332,7 @@
       "unrealized_pnl": 0.9,
       "unrealized_pnl_pct": 0.3,
       "entry_time": "2026-12-17T20:56:34.919561+00:00",
-      "hold_duration": "3m"
+      "hold_duration": "5m"
     },
     {
       "symbol": "RKLB",
@@ -1347,7 +1347,7 @@
       "unrealized_pnl": 0.5,
       "unrealized_pnl_pct": 0.18,
       "entry_time": "2026-12-17T20:56:35.008150+00:00",
-      "hold_duration": "3m"
+      "hold_duration": "5m"
     }
   ],
   "open_orders": [
@@ -1477,7 +1477,7 @@
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=58.53 > prev=57.96, EMA9=58.20 > EMA21=58.11, RSI=65.5 | Approved 4 sh @ $58.53 | SL=$58.22, TP=$59.38 | Risk=$1.26 (0.14%, AI=0.60x), Alloc=$234.14 (25.45%) | AI SIZED (0.60x size) | ML=43.0%, News=-0.13 (lexicon_fallback), Combined=43.1%",
       "Notional ($)": "234.03",
       "Price Move ($)": "+0.09",
-      "Hold Duration": "3m",
+      "Hold Duration": "5m",
       "Session": "REGULAR",
       "tx_number": 175
     },
@@ -1499,7 +1499,7 @@
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=56.73 > prev=56.36, EMA9=56.38 > EMA21=56.12, RSI=70.8 | Approved 5 sh @ $56.73 | SL=$56.40, TP=$57.60 | Risk=$1.63 (0.18%, AI=0.50x), Alloc=$283.62 (30.83%) | AI SIZED (0.50x size) | ML=43.9%, News=-0.43 (lexicon_fallback), Combined=38.4%",
       "Notional ($)": "283.25",
       "Price Move ($)": "+0.10",
-      "Hold Duration": "3m",
+      "Hold Duration": "5m",
       "Session": "REGULAR",
       "tx_number": 174
     },
@@ -1521,7 +1521,7 @@
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=32.99 > prev=32.84, EMA9=32.88 > EMA21=32.67, RSI=67.1 | Approved 9 sh @ $32.99 | SL=$32.76, TP=$33.63 | Risk=$2.11 (0.23%, AI=0.74x), Alloc=$296.95 (32.28%) | AI SIZED (0.74x size) | ML=43.6%, News=+0.08 (lexicon_fallback), Combined=47.3%",
       "Notional ($)": "297.00",
       "Price Move ($)": "+0.10",
-      "Hold Duration": "3m",
+      "Hold Duration": "5m",
       "Session": "REGULAR",
       "tx_number": 173
     },
@@ -1619,7 +1619,7 @@
       "Action": "SELL",
       "Qty": "6",
       "Entry Price": "44.54",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "44.54",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1663,7 +1663,7 @@
       "Action": "BUY",
       "Qty": "6",
       "Entry Price": "44.54",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "44.17",
       "Take Profit": "45.46",
@@ -1839,7 +1839,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "44.47",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "44.47",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1883,7 +1883,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "44.47",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "44.15",
       "Take Profit": "45.37",
@@ -2005,7 +2005,7 @@
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=13.01 > prev=12.99, EMA9=13.00 > EMA21=12.98, RSI=55.6 | Approved 1 sh @ $13.01 | SL=$12.94, TP=$13.19 | Risk=$0.07 (0.01%, AI=0.50x), Alloc=$13.01 (1.41%) | AI SIZED (0.50x size) | ML=41.6%, News=-0.42 (lexicon_fallback), Combined=37.2%",
       "Notional ($)": "13.00",
       "Price Move ($)": "+0.01",
-      "Hold Duration": "1h 20m",
+      "Hold Duration": "1h 22m",
       "Session": "REGULAR",
       "tx_number": 151
     },
@@ -2213,7 +2213,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "29.93",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -2301,7 +2301,7 @@
       "Action": "SELL",
       "Qty": "4",
       "Entry Price": "30.11",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "29.94",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2631,7 +2631,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "30.11",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -2719,7 +2719,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "30.20",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "30.06",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2785,7 +2785,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.20",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -3291,7 +3291,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.79",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.26",
@@ -3335,7 +3335,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.79",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.52",
       "Take Profit": "31.24",
@@ -3423,7 +3423,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.26",
@@ -3467,7 +3467,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.53",
       "Take Profit": "31.23",
@@ -3489,7 +3489,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.52",
       "Take Profit": "31.22",
@@ -3533,7 +3533,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.50",
       "Take Profit": "31.18",
@@ -3709,7 +3709,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.20",
@@ -3731,7 +3731,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.63",
       "Take Profit": "31.27",
@@ -3753,7 +3753,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.64",
       "Take Profit": "31.26",
@@ -3775,7 +3775,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.59",
       "Take Profit": "31.27",
@@ -3797,7 +3797,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.56",
       "Take Profit": "31.24",
@@ -3907,7 +3907,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.38",
       "Take Profit": "35.16",
@@ -3929,7 +3929,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.42",
       "Take Profit": "35.20",
@@ -3951,7 +3951,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.39",
       "Take Profit": "35.17",
@@ -3973,7 +3973,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.41",
       "Take Profit": "35.19",
@@ -3995,7 +3995,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.35",
       "Take Profit": "35.08",
@@ -4017,7 +4017,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.28",
       "Take Profit": "35.03",
@@ -4039,7 +4039,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.40",
       "Take Profit": "35.03",
@@ -4061,7 +4061,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.38",
       "Take Profit": "35.21",
@@ -4083,7 +4083,7 @@
       "Action": "BUY",
       "Qty": "3",
       "Entry Price": "28.91",
-      "Current Price": "27.19",
+      "Current Price": "27.25",
       "Exit Price": "",
       "Stop Loss": "28.78",
       "Take Profit": "29.15",
@@ -4105,7 +4105,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.34",
       "Take Profit": "35.17",
@@ -4127,7 +4127,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.23",
       "Take Profit": "35.03",
@@ -4149,7 +4149,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.11",
       "Take Profit": "34.92",
@@ -4171,7 +4171,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.15",
       "Take Profit": "34.94",
@@ -4193,7 +4193,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.18",
       "Take Profit": "34.96",
@@ -4215,7 +4215,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.37",
       "Take Profit": "35.13",
@@ -4259,7 +4259,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.48",
       "Take Profit": "35.35",
@@ -4281,7 +4281,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.45",
       "Take Profit": "35.33",
@@ -4303,7 +4303,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.42",
-      "Current Price": "45.52",
+      "Current Price": "44.63",
       "Exit Price": "",
       "Stop Loss": "32.55",
       "Take Profit": "35.24",
@@ -4369,7 +4369,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "49.36",
-      "Current Price": "41.32",
+      "Current Price": "41.58",
       "Exit Price": "",
       "Stop Loss": "48.60",
       "Take Profit": "50.86",
@@ -4809,7 +4809,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "31.08",
-      "Current Price": "28.60",
+      "Current Price": "28.55",
       "Exit Price": "",
       "Stop Loss": "30.89",
       "Take Profit": "31.51",
@@ -5161,7 +5161,7 @@
       "Action": "SELL",
       "Qty": "6",
       "Entry Price": "50.35",
-      "Current Price": "32.31",
+      "Current Price": "32.81",
       "Exit Price": "47.28",
       "Stop Loss": "",
       "Take Profit": "",
@@ -5271,7 +5271,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "50.35",
-      "Current Price": "32.31",
+      "Current Price": "32.81",
       "Exit Price": "",
       "Stop Loss": "53.00",
       "Take Profit": "55.70",
@@ -5311,34 +5311,6 @@
     }
   ],
   "equity_history": [
-    {
-      "t": "2026-12-17T18:12:50Z",
-      "equity": 924.84
-    },
-    {
-      "t": "2026-12-17T18:13:07Z",
-      "equity": 924.64
-    },
-    {
-      "t": "2026-12-17T18:13:28Z",
-      "equity": 924.62
-    },
-    {
-      "t": "2026-12-17T18:13:45Z",
-      "equity": 924.67
-    },
-    {
-      "t": "2026-12-17T18:14:02Z",
-      "equity": 924.47
-    },
-    {
-      "t": "2026-12-17T18:14:19Z",
-      "equity": 924.34
-    },
-    {
-      "t": "2026-12-17T18:14:43Z",
-      "equity": 924.61
-    },
     {
       "t": "2026-12-17T18:15:00Z",
       "equity": 924.98
@@ -7310,9 +7282,567 @@
     {
       "t": "2026-12-17T21:00:20Z",
       "equity": 920.54
+    },
+    {
+      "t": "2026-12-17T21:00:39Z",
+      "equity": 920.35
+    },
+    {
+      "t": "2026-12-17T21:00:56Z",
+      "equity": 920.8
+    },
+    {
+      "t": "2026-12-17T21:01:13Z",
+      "equity": 919.64
+    },
+    {
+      "t": "2026-12-17T21:01:35Z",
+      "equity": 918.81
+    },
+    {
+      "t": "2026-12-17T21:01:52Z",
+      "equity": 918.16
+    },
+    {
+      "t": "2026-12-17T21:02:09Z",
+      "equity": 917.01
+    },
+    {
+      "t": "2026-12-17T21:02:26Z",
+      "equity": 916.71
     }
   ],
   "audit_events": [
+    {
+      "timestamp": "2026-12-17T21:02:26Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SXTC",
+      "summary": "Local news lexicon (5 headlines, bearish -0.35): China SXT Pharmaceuticals Announces $5 Million Registered Direct Offer",
+      "fields": {
+        "symbol": "SXTC",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "46.5%",
+        "news_sent": "-0.35",
+        "combined": "41.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.35): China SXT Pharmaceuticals Announces $5 Million Registered Direct Offer"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:02:26Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "LVWR",
+      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
+      "fields": {
+        "symbol": "LVWR",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "42.0%",
+        "news_sent": "-0.55",
+        "combined": "35.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:02:26Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.73x",
+        "ml_prob": "45.4%",
+        "news_sent": "+0.00",
+        "combined": "47.0%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:02:26Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "41.4%",
+        "news_sent": "n/a",
+        "combined": "41.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:02:09Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "SXTC",
+      "summary": "Penny-stock filter: SXTC price $0.03 < min $5.00",
+      "fields": {
+        "symbol": "SXTC",
+        "reason": "Penny-stock filter: SXTC price $0.03 < min $5.00"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:02:09Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SXTC",
+      "summary": "Local news lexicon (5 headlines, bearish -0.35): China SXT Pharmaceuticals Announces $5 Million Registered Direct Offer",
+      "fields": {
+        "symbol": "SXTC",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "46.5%",
+        "news_sent": "-0.35",
+        "combined": "41.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.35): China SXT Pharmaceuticals Announces $5 Million Registered Direct Offer"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:02:09Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "LVWR",
+      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
+      "fields": {
+        "symbol": "LVWR",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "42.0%",
+        "news_sent": "-0.55",
+        "combined": "35.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:02:09Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.73x",
+        "ml_prob": "45.4%",
+        "news_sent": "+0.00",
+        "combined": "47.0%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:02:09Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "41.4%",
+        "news_sent": "n/a",
+        "combined": "41.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:52Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "LVWR",
+      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
+      "fields": {
+        "symbol": "LVWR",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "42.0%",
+        "news_sent": "-0.55",
+        "combined": "35.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:52Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.73x",
+        "ml_prob": "45.4%",
+        "news_sent": "+0.00",
+        "combined": "47.0%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:52Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "41.4%",
+        "news_sent": "n/a",
+        "combined": "41.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:35Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "LVWR",
+      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
+      "fields": {
+        "symbol": "LVWR",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "42.0%",
+        "news_sent": "-0.55",
+        "combined": "35.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SOXL",
+      "summary": "Waiting for EMA9/21 momentum (close=45.37, EMA9=44.79, EMA21=44.54, RSI=68.3, prev=45.52)",
+      "fields": {
+        "symbol": "SOXL",
+        "reason": "Waiting for EMA9/21 momentum (close=45.37, EMA9=44.79, EMA21=44.54, RSI=68.3, prev=45.52)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:35Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.73x",
+        "ml_prob": "45.4%",
+        "news_sent": "+0.00",
+        "combined": "47.0%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:35Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "41.4%",
+        "news_sent": "n/a",
+        "combined": "41.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:35Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "MU",
+      "summary": "Waiting for EMA9/21 momentum (close=852.02, EMA9=847.46, EMA21=844.19, RSI=59.8, prev=862.03)",
+      "fields": {
+        "symbol": "MU",
+        "reason": "Waiting for EMA9/21 momentum (close=852.02, EMA9=847.46, EMA21=844.19, RSI=59.8, prev=862.03)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:13Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "LVWR",
+      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
+      "fields": {
+        "symbol": "LVWR",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "42.0%",
+        "news_sent": "-0.55",
+        "combined": "35.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:13Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "PSQ",
+      "summary": "Waiting for EMA9/21 momentum (close=27.21, EMA9=27.25, EMA21=27.27, RSI=37.7, prev=27.19)",
+      "fields": {
+        "symbol": "PSQ",
+        "reason": "Waiting for EMA9/21 momentum (close=27.21, EMA9=27.25, EMA21=27.27, RSI=37.7, prev=27.19)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:13Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SQQQ",
+      "summary": "Waiting for EMA9/21 momentum (close=41.44, EMA9=41.63, EMA21=41.74, RSI=36.2, prev=41.32)",
+      "fields": {
+        "symbol": "SQQQ",
+        "reason": "Waiting for EMA9/21 momentum (close=41.44, EMA9=41.63, EMA21=41.74, RSI=36.2, prev=41.32)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:13Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.73x",
+        "ml_prob": "45.3%",
+        "news_sent": "+0.00",
+        "combined": "47.0%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:01:13Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "41.4%",
+        "news_sent": "n/a",
+        "combined": "41.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:00:56Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "LVWR",
+      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
+      "fields": {
+        "symbol": "LVWR",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "42.0%",
+        "news_sent": "-0.55",
+        "combined": "35.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:00:56Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "QQQ",
+      "summary": "Position sizing yielded 0 shares for QQQ (by_risk=14, by_alloc_10pct=0, by_bp=0, entry=$667.55, stop_dist=$1.20)",
+      "fields": {
+        "symbol": "QQQ",
+        "reason": "Position sizing yielded 0 shares for QQQ (by_risk=14, by_alloc_10pct=0, by_bp=0, entry=$667.55, stop_dist=$1.20)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:00:56Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.73x",
+        "ml_prob": "45.3%",
+        "news_sent": "+0.00",
+        "combined": "47.0%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:00:56Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "41.4%",
+        "news_sent": "n/a",
+        "combined": "41.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:00:39Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "LVWR",
+      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
+      "fields": {
+        "symbol": "LVWR",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "42.0%",
+        "news_sent": "-0.55",
+        "combined": "35.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:00:39Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SDOW",
+      "summary": "Waiting for EMA9/21 momentum (close=28.53, EMA9=28.66, EMA21=28.71, RSI=30.8, prev=28.60)",
+      "fields": {
+        "symbol": "SDOW",
+        "reason": "Waiting for EMA9/21 momentum (close=28.53, EMA9=28.66, EMA21=28.71, RSI=30.8, prev=28.60)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:00:39Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.62x",
+        "ml_prob": "40.2%",
+        "news_sent": "+0.00",
+        "combined": "43.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:00:39Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "41.4%",
+        "news_sent": "n/a",
+        "combined": "41.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:00:22Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
     {
       "timestamp": "2026-12-17T21:00:20Z",
       "level": "INFO",
@@ -8475,516 +9005,6 @@
         "headlines": "5",
         "summary": "Local news lexicon (5 headlines, bearish -0.35): China SXT Pharmaceuticals Announces $5 Million Registered Direct Offer"
       }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:28Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SOXL",
-      "summary": "Waiting for EMA9/21 momentum (close=45.52, EMA9=44.65, EMA21=44.46, RSI=72.2, prev=44.46)",
-      "fields": {
-        "symbol": "SOXL",
-        "reason": "Waiting for EMA9/21 momentum (close=45.52, EMA9=44.65, EMA21=44.46, RSI=72.2, prev=44.46)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:28Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TQQQ",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "TQQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.60x",
-        "ml_prob": "43.1%",
-        "news_sent": "n/a",
-        "combined": "43.0%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:28Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.69x",
-        "ml_prob": "43.2%",
-        "news_sent": "+0.00",
-        "combined": "45.6%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:28Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.62x",
-        "ml_prob": "43.7%",
-        "news_sent": "n/a",
-        "combined": "43.7%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:28Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "MU",
-      "summary": "Waiting for EMA9/21 momentum (close=857.50, EMA9=845.41, EMA21=842.99, RSI=72.2, prev=841.95)",
-      "fields": {
-        "symbol": "MU",
-        "reason": "Waiting for EMA9/21 momentum (close=857.50, EMA9=845.41, EMA21=842.99, RSI=72.2, prev=841.95)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:28Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "NVDA",
-      "summary": "Position sizing yielded 0 shares for NVDA (by_risk=19, by_alloc_10pct=2, by_bp=0, entry=$137.94, stop_dist=$0.60)",
-      "fields": {
-        "symbol": "NVDA",
-        "reason": "Position sizing yielded 0 shares for NVDA (by_risk=19, by_alloc_10pct=2, by_bp=0, entry=$137.94, stop_dist=$0.60)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:28Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "NVDA",
-      "summary": "Local news lexicon (5 headlines, bearish -0.43): Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigati",
-      "fields": {
-        "symbol": "NVDA",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "43.4%",
-        "news_sent": "-0.43",
-        "combined": "38.2%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.43): Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigati"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:11Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SXTC",
-      "summary": "Local news lexicon (5 headlines, bearish -0.35): China SXT Pharmaceuticals Announces $5 Million Registered Direct Offer",
-      "fields": {
-        "symbol": "SXTC",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "40.1%",
-        "news_sent": "-0.35",
-        "combined": "37.4%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.35): China SXT Pharmaceuticals Announces $5 Million Registered Direct Offer"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:11Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TQQQ",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "TQQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.62x",
-        "ml_prob": "43.6%",
-        "news_sent": "n/a",
-        "combined": "43.6%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:11Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.70x",
-        "ml_prob": "43.7%",
-        "news_sent": "+0.00",
-        "combined": "45.9%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:11Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.63x",
-        "ml_prob": "44.0%",
-        "news_sent": "n/a",
-        "combined": "44.0%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:11Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SMCI",
-      "summary": "Waiting for EMA9/21 momentum (close=25.41, EMA9=25.22, EMA21=25.13, RSI=73.4, prev=25.20)",
-      "fields": {
-        "symbol": "SMCI",
-        "reason": "Waiting for EMA9/21 momentum (close=25.41, EMA9=25.22, EMA21=25.13, RSI=73.4, prev=25.20)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:57:11Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MU",
-      "summary": "Local news lexicon (5 headlines, bearish -0.35): Micron Announces $25 Billion Investment in New York Advanced Packaging",
-      "fields": {
-        "symbol": "MU",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "39.8%",
-        "news_sent": "-0.35",
-        "combined": "37.2%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.35): Micron Announces $25 Billion Investment in New York Advanced Packaging"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:54Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "SXTC",
-      "summary": "Penny-stock filter: SXTC price $0.03 < min $5.00",
-      "fields": {
-        "symbol": "SXTC",
-        "reason": "Penny-stock filter: SXTC price $0.03 < min $5.00"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:54Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SXTC",
-      "summary": "Local news lexicon (5 headlines, bearish -0.35): China SXT Pharmaceuticals Announces $5 Million Registered Direct Offer",
-      "fields": {
-        "symbol": "SXTC",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "40.2%",
-        "news_sent": "-0.35",
-        "combined": "37.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.35): China SXT Pharmaceuticals Announces $5 Million Registered Direct Offer"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:54Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TQQQ",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "TQQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.63x",
-        "ml_prob": "43.8%",
-        "news_sent": "n/a",
-        "combined": "43.8%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:54Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.70x",
-        "ml_prob": "44.0%",
-        "news_sent": "+0.00",
-        "combined": "46.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:54Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.64x",
-        "ml_prob": "44.1%",
-        "news_sent": "n/a",
-        "combined": "44.1%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:54Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MU",
-      "summary": "Local news lexicon (5 headlines, bearish -0.35): Micron Announces $25 Billion Investment in New York Advanced Packaging",
-      "fields": {
-        "symbol": "MU",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "40.0%",
-        "news_sent": "-0.35",
-        "combined": "37.4%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.35): Micron Announces $25 Billion Investment in New York Advanced Packaging"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:54Z",
-      "level": "INFO",
-      "category": "FILL",
-      "event_type": "FILL_CONFIRMED",
-      "symbol": "RKLB",
-      "summary": "Entry order filled",
-      "fields": {
-        "order_id": "577c3bf2-f379-400f-b1a9-92757eae93c0",
-        "symbol": "RKLB",
-        "side": "buy",
-        "qty": "5.00",
-        "fill_price": "56.65",
-        "notional": "$283.25",
-        "profit_after_tx": "-36.36",
-        "session": "REGULAR",
-        "reason": "Entry order filled"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:53Z",
-      "level": "INFO",
-      "category": "FILL",
-      "event_type": "FILL_CONFIRMED",
-      "symbol": "IONQ",
-      "summary": "Entry order filled",
-      "fields": {
-        "order_id": "5c57705f-ab96-494c-a7b0-c0f2c91f8c02",
-        "symbol": "IONQ",
-        "side": "buy",
-        "qty": "9.00",
-        "fill_price": "33.00",
-        "notional": "$297.00",
-        "profit_after_tx": "-36.36",
-        "session": "REGULAR",
-        "reason": "Entry order filled"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:53Z",
-      "level": "INFO",
-      "category": "FILL",
-      "event_type": "FILL_CONFIRMED",
-      "symbol": "INTC",
-      "summary": "Entry order filled",
-      "fields": {
-        "order_id": "705bf6be-46e0-495d-a679-3d40f348ee09",
-        "symbol": "INTC",
-        "side": "buy",
-        "qty": "4.00",
-        "fill_price": "58.51",
-        "notional": "$234.03",
-        "profit_after_tx": "-36.36",
-        "session": "REGULAR",
-        "reason": "Entry order filled"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:37Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=REGULAR \u00b7 equity=$919.90 \u00b7 day_pnl=-8.70 \u00b7 month_pnl=-35.66 \u00b7 year_pnl=-35.66 \u00b7 all_time_realized=-36.36",
-      "fields": {
-        "session": "REGULAR",
-        "equity": "$919.90",
-        "day_pnl": "-8.70",
-        "month_pnl": "-35.66",
-        "year_pnl": "-35.66",
-        "all_time_realized": "-36.36",
-        "open_unrealized": "+0.70",
-        "closed_trades": "53",
-        "win_rate": "9.4%",
-        "open_positions": "HIMS(1@$13.00->$13.00 +0.00), HOOD(1@$71.52->$72.22 +0.70)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:37Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-17T20:56:35Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "LVWR",
-      "summary": "Waiting for EMA9/21 momentum (close=0.26, EMA9=0.27, EMA21=0.26, RSI=50.4, prev=0.27)",
-      "fields": {
-        "symbol": "LVWR",
-        "reason": "Waiting for EMA9/21 momentum (close=0.26, EMA9=0.27, EMA21=0.26, RSI=50.4, prev=0.27)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "SOXL",
-      "summary": "Anti-churn cooldown: SOXL closed recently (8m remaining)",
-      "fields": {
-        "symbol": "SOXL",
-        "reason": "Anti-churn cooldown: SOXL closed recently (8m remaining)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "TQQQ",
-      "summary": "Position sizing yielded 0 shares for TQQQ (by_risk=66, by_alloc_10pct=6, by_bp=0, entry=$51.30, stop_dist=$0.21)",
-      "fields": {
-        "symbol": "TQQQ",
-        "reason": "Position sizing yielded 0 shares for TQQQ (by_risk=66, by_alloc_10pct=6, by_bp=0, entry=$51.30, stop_dist=$0.21)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TQQQ",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "TQQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.62x",
-        "ml_prob": "43.5%",
-        "news_sent": "n/a",
-        "combined": "43.5%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "QQQ",
-      "summary": "Position sizing yielded 0 shares for QQQ (by_risk=13, by_alloc_10pct=0, by_bp=0, entry=$666.45, stop_dist=$1.16)",
-      "fields": {
-        "symbol": "QQQ",
-        "reason": "Position sizing yielded 0 shares for QQQ (by_risk=13, by_alloc_10pct=0, by_bp=0, entry=$666.45, stop_dist=$1.16)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.70x",
-        "ml_prob": "43.6%",
-        "news_sent": "+0.00",
-        "combined": "45.9%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T20:56:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "SPY",
-      "summary": "Position sizing yielded 0 shares for SPY (by_risk=16, by_alloc_10pct=0, by_bp=0, entry=$718.05, stop_dist=$0.90)",
-      "fields": {
-        "symbol": "SPY",
-        "reason": "Position sizing yielded 0 shares for SPY (by_risk=16, by_alloc_10pct=0, by_bp=0, entry=$718.05, stop_dist=$0.90)"
-      }
     }
   ],
   "ai_engine": {
@@ -9015,13 +9035,28 @@
       "max_multiplier": 1.5
     },
     "stats": {
-      "approvals": 834,
+      "approvals": 857,
       "vetoes": 0,
-      "total_evaluated": 834
+      "total_evaluated": 857
     },
     "recent_decisions": [
       {
-        "timestamp": "2026-12-17T21:00:20.498204+00:00",
+        "timestamp": "2026-12-17T21:02:26.223175+00:00",
+        "symbol": "SXTC",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.4647,
+        "sentiment_score": -0.35,
+        "combined_score": 0.4158,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.55x size) | ML=46.5%, News=-0.35 (lexicon_fallback), Combined=41.6%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.35): China SXT Pharmaceuticals Announces $5 Million Registered Direct Offer"
+      },
+      {
+        "timestamp": "2026-12-17T21:02:26.204109+00:00",
         "symbol": "LVWR",
         "approved": true,
         "verdict": "APPROVED",
@@ -9036,22 +9071,22 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
       },
       {
-        "timestamp": "2026-12-17T21:00:20.476630+00:00",
+        "timestamp": "2026-12-17T21:02:26.182176+00:00",
         "symbol": "QQQ",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.62,
-        "ml_probability": 0.4023,
+        "size_multiplier": 0.73,
+        "ml_probability": 0.4542,
         "sentiment_score": 0.0,
-        "combined_score": 0.4365,
+        "combined_score": 0.4702,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.62x size) | ML=40.2%, News=+0.00 (lexicon_fallback), Combined=43.6%",
+        "reason": "AI SIZED (0.73x size) | ML=45.4%, News=+0.00 (lexicon_fallback), Combined=47.0%",
         "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
       },
       {
-        "timestamp": "2026-12-17T21:00:20.456175+00:00",
+        "timestamp": "2026-12-17T21:02:26.161432+00:00",
         "symbol": "SPY",
         "approved": true,
         "verdict": "APPROVED",
@@ -9066,259 +9101,244 @@
         "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       },
       {
-        "timestamp": "2026-12-17T20:59:57.561646+00:00",
-        "symbol": "LVWR",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.5,
-        "ml_probability": 0.4168,
-        "sentiment_score": -0.55,
-        "combined_score": 0.3496,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=41.7%, News=-0.55 (lexicon_fallback), Combined=35.0%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      },
-      {
-        "timestamp": "2026-12-17T20:59:57.539751+00:00",
-        "symbol": "QQQ",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.69,
-        "ml_probability": 0.4339,
-        "sentiment_score": 0.0,
-        "combined_score": 0.457,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.69x size) | ML=43.4%, News=+0.00 (lexicon_fallback), Combined=45.7%",
-        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      },
-      {
-        "timestamp": "2026-12-17T20:59:57.518589+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.62,
-        "ml_probability": 0.435,
-        "sentiment_score": null,
-        "combined_score": 0.435,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.62x size) | ML=43.5%, News=no_news, Combined=43.5%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-17T20:59:57.439647+00:00",
-        "symbol": "GOOGL",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.61,
-        "ml_probability": 0.434,
-        "sentiment_score": null,
-        "combined_score": 0.434,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.61x size) | ML=43.4%, News=no_news, Combined=43.4%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-17T20:59:40.571400+00:00",
-        "symbol": "LVWR",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.5,
-        "ml_probability": 0.4149,
-        "sentiment_score": -0.55,
-        "combined_score": 0.3485,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=41.5%, News=-0.55 (lexicon_fallback), Combined=34.8%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      },
-      {
-        "timestamp": "2026-12-17T20:59:40.548929+00:00",
-        "symbol": "QQQ",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.71,
-        "ml_probability": 0.4414,
-        "sentiment_score": 0.0,
-        "combined_score": 0.4619,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.71x size) | ML=44.1%, News=+0.00 (lexicon_fallback), Combined=46.2%",
-        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      },
-      {
-        "timestamp": "2026-12-17T20:59:40.463918+00:00",
-        "symbol": "MU",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.5,
-        "ml_probability": 0.3816,
-        "sentiment_score": -0.35,
-        "combined_score": 0.3618,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=38.2%, News=-0.35 (lexicon_fallback), Combined=36.2%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.35): Micron Announces $25 Billion Investment in New York Advanced Packaging"
-      },
-      {
-        "timestamp": "2026-12-17T20:59:23.650828+00:00",
-        "symbol": "LVWR",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.5,
-        "ml_probability": 0.4172,
-        "sentiment_score": -0.55,
-        "combined_score": 0.3499,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=41.7%, News=-0.55 (lexicon_fallback), Combined=35.0%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      },
-      {
-        "timestamp": "2026-12-17T20:59:23.630922+00:00",
-        "symbol": "QQQ",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.7,
-        "ml_probability": 0.4392,
-        "sentiment_score": 0.0,
-        "combined_score": 0.4605,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.70x size) | ML=43.9%, News=+0.00 (lexicon_fallback), Combined=46.1%",
-        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      },
-      {
-        "timestamp": "2026-12-17T20:59:23.610853+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.65,
-        "ml_probability": 0.4436,
-        "sentiment_score": null,
-        "combined_score": 0.4436,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.65x size) | ML=44.4%, News=no_news, Combined=44.4%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-17T20:59:23.589515+00:00",
-        "symbol": "MU",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.5,
-        "ml_probability": 0.3813,
-        "sentiment_score": -0.35,
-        "combined_score": 0.3616,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=38.1%, News=-0.35 (lexicon_fallback), Combined=36.2%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.35): Micron Announces $25 Billion Investment in New York Advanced Packaging"
-      },
-      {
-        "timestamp": "2026-12-17T20:59:06.588508+00:00",
+        "timestamp": "2026-12-17T21:02:09.395456+00:00",
         "symbol": "SXTC",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.5,
-        "ml_probability": 0.4004,
+        "size_multiplier": 0.55,
+        "ml_probability": 0.4647,
         "sentiment_score": -0.35,
-        "combined_score": 0.374,
+        "combined_score": 0.4158,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=40.0%, News=-0.35 (lexicon_fallback), Combined=37.4%",
+        "reason": "AI SIZED (0.55x size) | ML=46.5%, News=-0.35 (lexicon_fallback), Combined=41.6%",
         "news_summary": "Local news lexicon (5 headlines, bearish -0.35): China SXT Pharmaceuticals Announces $5 Million Registered Direct Offer"
       },
       {
-        "timestamp": "2026-12-17T20:59:06.350733+00:00",
+        "timestamp": "2026-12-17T21:02:09.377071+00:00",
         "symbol": "LVWR",
         "approved": true,
         "verdict": "APPROVED",
         "size_multiplier": 0.5,
-        "ml_probability": 0.417,
+        "ml_probability": 0.4197,
         "sentiment_score": -0.55,
-        "combined_score": 0.3498,
+        "combined_score": 0.3515,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=41.7%, News=-0.55 (lexicon_fallback), Combined=35.0%",
+        "reason": "AI SIZED (0.50x size) | ML=42.0%, News=-0.55 (lexicon_fallback), Combined=35.1%",
         "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
       },
       {
-        "timestamp": "2026-12-17T20:59:06.329548+00:00",
+        "timestamp": "2026-12-17T21:02:09.355744+00:00",
         "symbol": "QQQ",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.67,
-        "ml_probability": 0.426,
+        "size_multiplier": 0.73,
+        "ml_probability": 0.4542,
         "sentiment_score": 0.0,
-        "combined_score": 0.4519,
+        "combined_score": 0.4702,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.67x size) | ML=42.6%, News=+0.00 (lexicon_fallback), Combined=45.2%",
+        "reason": "AI SIZED (0.73x size) | ML=45.4%, News=+0.00 (lexicon_fallback), Combined=47.0%",
         "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
       },
       {
-        "timestamp": "2026-12-17T20:59:06.308433+00:00",
+        "timestamp": "2026-12-17T21:02:09.335072+00:00",
         "symbol": "SPY",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.61,
-        "ml_probability": 0.4324,
+        "size_multiplier": 0.55,
+        "ml_probability": 0.414,
         "sentiment_score": null,
-        "combined_score": 0.4324,
+        "combined_score": 0.414,
         "llm_provider": "no_news",
         "llm_model": "none",
         "headlines_count": 0,
-        "reason": "AI SIZED (0.61x size) | ML=43.2%, News=no_news, Combined=43.2%",
+        "reason": "AI SIZED (0.55x size) | ML=41.4%, News=no_news, Combined=41.4%",
         "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       },
       {
-        "timestamp": "2026-12-17T20:59:06.286211+00:00",
-        "symbol": "MU",
+        "timestamp": "2026-12-17T21:01:52.359738+00:00",
+        "symbol": "LVWR",
         "approved": true,
         "verdict": "APPROVED",
         "size_multiplier": 0.5,
-        "ml_probability": 0.3793,
-        "sentiment_score": -0.35,
-        "combined_score": 0.3603,
+        "ml_probability": 0.4197,
+        "sentiment_score": -0.55,
+        "combined_score": 0.3515,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=37.9%, News=-0.35 (lexicon_fallback), Combined=36.0%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.35): Micron Announces $25 Billion Investment in New York Advanced Packaging"
+        "reason": "AI SIZED (0.50x size) | ML=42.0%, News=-0.55 (lexicon_fallback), Combined=35.1%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
       },
       {
-        "timestamp": "2026-12-17T20:59:06.264184+00:00",
-        "symbol": "NVDA",
+        "timestamp": "2026-12-17T21:01:52.339695+00:00",
+        "symbol": "QQQ",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.5,
-        "ml_probability": 0.4328,
-        "sentiment_score": -0.433,
-        "combined_score": 0.3805,
+        "size_multiplier": 0.73,
+        "ml_probability": 0.4542,
+        "sentiment_score": 0.0,
+        "combined_score": 0.4702,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=43.3%, News=-0.43 (lexicon_fallback), Combined=38.0%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.43): Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigati"
+        "reason": "AI SIZED (0.73x size) | ML=45.4%, News=+0.00 (lexicon_fallback), Combined=47.0%",
+        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      },
+      {
+        "timestamp": "2026-12-17T21:01:52.319440+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.414,
+        "sentiment_score": null,
+        "combined_score": 0.414,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.55x size) | ML=41.4%, News=no_news, Combined=41.4%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-17T21:01:35.563374+00:00",
+        "symbol": "LVWR",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.5,
+        "ml_probability": 0.4197,
+        "sentiment_score": -0.55,
+        "combined_score": 0.3515,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.50x size) | ML=42.0%, News=-0.55 (lexicon_fallback), Combined=35.1%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
+      },
+      {
+        "timestamp": "2026-12-17T21:01:35.542834+00:00",
+        "symbol": "QQQ",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.73,
+        "ml_probability": 0.4542,
+        "sentiment_score": 0.0,
+        "combined_score": 0.4702,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.73x size) | ML=45.4%, News=+0.00 (lexicon_fallback), Combined=47.0%",
+        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      },
+      {
+        "timestamp": "2026-12-17T21:01:35.460444+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.414,
+        "sentiment_score": null,
+        "combined_score": 0.414,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.55x size) | ML=41.4%, News=no_news, Combined=41.4%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-17T21:01:13.260553+00:00",
+        "symbol": "LVWR",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.5,
+        "ml_probability": 0.4197,
+        "sentiment_score": -0.55,
+        "combined_score": 0.3515,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.50x size) | ML=42.0%, News=-0.55 (lexicon_fallback), Combined=35.1%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
+      },
+      {
+        "timestamp": "2026-12-17T21:01:13.239247+00:00",
+        "symbol": "QQQ",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.73,
+        "ml_probability": 0.4534,
+        "sentiment_score": 0.0,
+        "combined_score": 0.4697,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.73x size) | ML=45.3%, News=+0.00 (lexicon_fallback), Combined=47.0%",
+        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      },
+      {
+        "timestamp": "2026-12-17T21:01:13.218819+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.414,
+        "sentiment_score": null,
+        "combined_score": 0.414,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.55x size) | ML=41.4%, News=no_news, Combined=41.4%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-17T21:00:56.408594+00:00",
+        "symbol": "LVWR",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.5,
+        "ml_probability": 0.4197,
+        "sentiment_score": -0.55,
+        "combined_score": 0.3515,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.50x size) | ML=42.0%, News=-0.55 (lexicon_fallback), Combined=35.1%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
+      },
+      {
+        "timestamp": "2026-12-17T21:00:56.387061+00:00",
+        "symbol": "QQQ",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.73,
+        "ml_probability": 0.4534,
+        "sentiment_score": 0.0,
+        "combined_score": 0.4697,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.73x size) | ML=45.3%, News=+0.00 (lexicon_fallback), Combined=47.0%",
+        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      },
+      {
+        "timestamp": "2026-12-17T21:00:56.366682+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.414,
+        "sentiment_score": null,
+        "combined_score": 0.414,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.55x size) | ML=41.4%, News=no_news, Combined=41.4%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       }
     ]
   }
