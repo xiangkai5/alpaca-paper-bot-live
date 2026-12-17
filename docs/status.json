@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:09:21Z",
+  "updated_at": "2026-12-17T00:11:32Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,15 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-17T00:09:22Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-17T00:07:27Z",
       "level": "INFO",
       "category": "PNL",
@@ -6239,18 +6248,6 @@
       "fields": {
         "symbol": "SMCI",
         "reason": "In uptrend (>EMA100 22.39) \u2014 waiting for dip (<=BB_low 22.89 & RSI<42) or momentum impulse (EMA9=23.07/EMA21=22.99, RSI=57.3, prev=23.11)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T22:35:11Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "INTC",
-      "summary": "In uptrend (>EMA100 52.98) \u2014 waiting for dip (<=BB_low 53.48 & RSI<42) or momentum impulse (EMA9=53.89/EMA21=53.79, RSI=45.8, prev=53.53)",
-      "fields": {
-        "symbol": "INTC",
-        "reason": "In uptrend (>EMA100 52.98) \u2014 waiting for dip (<=BB_low 53.48 & RSI<42) or momentum impulse (EMA9=53.89/EMA21=53.79, RSI=45.8, prev=53.53)"
       }
     }
   ],
