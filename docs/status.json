@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:38:21Z",
+  "updated_at": "2026-12-17T18:40:35Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "REGULAR",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7,13 +7,13 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 29,
   "account": {
-    "equity": 925.7,
+    "equity": 925.25,
     "starting_daily_equity": 911.48,
     "cash": 9.62,
     "buying_power": 9.62,
-    "daily_pnl": 14.22,
-    "daily_pnl_pct": 1.56,
-    "unrealized_pnl": 3.07,
+    "daily_pnl": 13.77,
+    "daily_pnl_pct": 1.51,
+    "unrealized_pnl": 2.41,
     "realized_pnl": -28.79,
     "circuit_breaker_triggered": false,
     "max_concurrent_positions": 6
@@ -44,27 +44,27 @@
     "summary": {
       "today_date": "2026-12-17",
       "today_realized_pnl": -1.83,
-      "today_unrealized_pnl": 3.07,
-      "today_total_pnl": 1.24,
+      "today_unrealized_pnl": 2.41,
+      "today_total_pnl": 0.58,
       "today_trades": 17,
       "today_wins": 2,
       "today_losses": 5,
       "mtd_key": "2026-12",
       "mtd_label": "Dec 2026",
       "mtd_realized_pnl": -28.79,
-      "mtd_total_pnl": -25.72,
+      "mtd_total_pnl": -26.38,
       "mtd_trades": 44,
       "mtd_wins": 4,
       "mtd_losses": 12,
       "ytd_key": "2026",
       "ytd_realized_pnl": -28.79,
-      "ytd_total_pnl": -25.72,
+      "ytd_total_pnl": -26.38,
       "ytd_trades": 44,
       "ytd_wins": 4,
       "ytd_losses": 12,
       "all_time_realized_pnl": -28.79,
-      "all_time_total_pnl": -25.72,
-      "open_unrealized_pnl": 3.07,
+      "all_time_total_pnl": -26.38,
+      "open_unrealized_pnl": 2.41,
       "closed_trades": 44,
       "wins": 4,
       "losses": 12,
@@ -117,16 +117,16 @@
         "losses": 5,
         "win_rate_pct": 11.8,
         "realized_pnl": -1.83,
-        "unrealized_pnl": 3.07,
-        "total_pnl": 1.24,
+        "unrealized_pnl": 2.41,
+        "total_pnl": 0.58,
         "cumulative_realized_pnl": -28.79,
         "notional": 3043.73,
         "best_trade_pnl": 2.5,
         "worst_trade_pnl": -3.04,
         "is_current": true,
         "starting_equity": 911.48,
-        "ending_equity": 925.7,
-        "equity_change": 14.22
+        "ending_equity": 925.25,
+        "equity_change": 13.77
       }
     ],
     "weekly": [
@@ -138,8 +138,8 @@
         "losses": 12,
         "win_rate_pct": 9.1,
         "realized_pnl": -28.79,
-        "unrealized_pnl": 3.07,
-        "total_pnl": -25.72,
+        "unrealized_pnl": 2.41,
+        "total_pnl": -26.38,
         "cumulative_realized_pnl": -28.79,
         "notional": 7726.45,
         "best_trade_pnl": 2.5,
@@ -156,8 +156,8 @@
         "losses": 12,
         "win_rate_pct": 9.1,
         "realized_pnl": -28.79,
-        "unrealized_pnl": 3.07,
-        "total_pnl": -25.72,
+        "unrealized_pnl": 2.41,
+        "total_pnl": -26.38,
         "cumulative_realized_pnl": -28.79,
         "notional": 7726.45,
         "best_trade_pnl": 2.5,
@@ -174,8 +174,8 @@
         "losses": 12,
         "win_rate_pct": 9.1,
         "realized_pnl": -28.79,
-        "unrealized_pnl": 3.07,
-        "total_pnl": -25.72,
+        "unrealized_pnl": 2.41,
+        "total_pnl": -26.38,
         "cumulative_realized_pnl": -28.79,
         "notional": 7726.45,
         "best_trade_pnl": 2.5,
@@ -247,9 +247,9 @@
         "realized_pnl": 0.0,
         "open_qty": 3.0,
         "open_entry_price": 91.87,
-        "open_current_price": 92.29,
-        "unrealized_pnl": 1.26,
-        "net_pnl": 1.26,
+        "open_current_price": 92.16,
+        "unrealized_pnl": 0.85,
+        "net_pnl": 0.85,
         "avg_entry_price": 91.87,
         "avg_exit_price": null,
         "notional_traded": 0.0,
@@ -273,24 +273,6 @@
         "notional_traded": 326.22,
         "best_trade_pnl": 0.72,
         "worst_trade_pnl": 0.0
-      },
-      {
-        "symbol": "INTC",
-        "closed_trades": 0,
-        "wins": 0,
-        "losses": 0,
-        "win_rate_pct": 0.0,
-        "realized_pnl": 0.0,
-        "open_qty": 5.0,
-        "open_entry_price": 57.95,
-        "open_current_price": 57.98,
-        "unrealized_pnl": 0.17,
-        "net_pnl": 0.17,
-        "avg_entry_price": 57.95,
-        "avg_exit_price": null,
-        "notional_traded": 0.0,
-        "best_trade_pnl": null,
-        "worst_trade_pnl": null
       },
       {
         "symbol": "HIMS",
@@ -471,6 +453,24 @@
         "notional_traded": 799.35,
         "best_trade_pnl": 0.0,
         "worst_trade_pnl": 0.0
+      },
+      {
+        "symbol": "INTC",
+        "closed_trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": 0.0,
+        "realized_pnl": 0.0,
+        "open_qty": 5.0,
+        "open_entry_price": 57.95,
+        "open_current_price": 57.94,
+        "unrealized_pnl": -0.08,
+        "net_pnl": -0.08,
+        "avg_entry_price": 57.95,
+        "avg_exit_price": null,
+        "notional_traded": 0.0,
+        "best_trade_pnl": null,
+        "worst_trade_pnl": null
       },
       {
         "symbol": "SDOW",
@@ -1089,31 +1089,31 @@
       "symbol": "COIN",
       "qty": 3.0,
       "entry_price": 91.87,
-      "current_price": 92.29,
-      "price_move": 0.42,
+      "current_price": 92.16,
+      "price_move": 0.28,
       "cost_basis": 275.61,
-      "market_value": 276.87,
+      "market_value": 276.47,
       "stop_loss": 91.24,
       "take_profit": 93.69,
-      "unrealized_pnl": 1.26,
-      "unrealized_pnl_pct": 0.46,
+      "unrealized_pnl": 0.85,
+      "unrealized_pnl_pct": 0.31,
       "entry_time": "2026-12-17T16:28:02.850229+00:00",
-      "hold_duration": "2h 10m"
+      "hold_duration": "2h 12m"
     },
     {
       "symbol": "INTC",
       "qty": 5.0,
       "entry_price": 57.95,
-      "current_price": 57.98,
-      "price_move": 0.03,
+      "current_price": 57.94,
+      "price_move": -0.02,
       "cost_basis": 289.75,
-      "market_value": 289.93,
+      "market_value": 289.68,
       "stop_loss": 57.48,
       "take_profit": 59.23,
-      "unrealized_pnl": 0.17,
-      "unrealized_pnl_pct": 0.06,
+      "unrealized_pnl": -0.08,
+      "unrealized_pnl_pct": -0.03,
       "entry_time": "2026-12-17T16:27:21.928049+00:00",
-      "hold_duration": "2h 10m"
+      "hold_duration": "2h 13m"
     },
     {
       "symbol": "IONQ",
@@ -1128,7 +1128,7 @@
       "unrealized_pnl": 0.27,
       "unrealized_pnl_pct": 0.85,
       "entry_time": "2026-12-17T16:29:17.515036+00:00",
-      "hold_duration": "2h 9m"
+      "hold_duration": "2h 11m"
     },
     {
       "symbol": "SOFI",
@@ -1143,7 +1143,7 @@
       "unrealized_pnl": 1.37,
       "unrealized_pnl_pct": 0.43,
       "entry_time": "2026-12-17T16:29:17.354741+00:00",
-      "hold_duration": "2h 9m"
+      "hold_duration": "2h 11m"
     }
   ],
   "open_orders": [
@@ -1200,14 +1200,14 @@
       "Stop Loss": "31.47",
       "Take Profit": "32.62",
       "Profit/Loss ($)": "+0.27",
-      "Profit/Loss (%)": "+0.87%",
+      "Profit/Loss (%)": "+0.85%",
       "Cumulative P&L ($)": "-28.79",
       "Status": "OPEN",
       "Order ID": "d5827178-77b",
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=31.78 > prev=31.73, EMA9=31.69 > EMA21=31.58, RSI=59.4 | Approved 1 sh @ $31.78 | SL=$31.47, TP=$32.62 | Risk=$0.31 (0.03%, AI=0.72x), Alloc=$31.78 (3.44%) | AI SIZED (0.72x size) | ML=42.4%, News=+0.08 (lexicon_fallback), Combined=46.5%",
       "Notional ($)": "31.79",
       "Price Move ($)": "+0.27",
-      "Hold Duration": "2h 9m",
+      "Hold Duration": "2h 11m",
       "Session": "REGULAR",
       "tx_number": 146
     },
@@ -1229,7 +1229,7 @@
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=12.63 > prev=12.62, EMA9=12.61 > EMA21=12.51, RSI=71.3 | Approved 25 sh @ $12.63 | SL=$12.55, TP=$12.86 | Risk=$2.12 (0.23%, AI=0.91x), Alloc=$315.88 (34.22%) | AI SIZED (0.91x size) | ML=41.7%, News=+0.43 (lexicon_fallback), Combined=52.2%",
       "Notional ($)": "316.00",
       "Price Move ($)": "+0.05",
-      "Hold Duration": "2h 9m",
+      "Hold Duration": "2h 11m",
       "Session": "REGULAR",
       "tx_number": 145
     },
@@ -1239,19 +1239,19 @@
       "Action": "BUY",
       "Qty": "3",
       "Entry Price": "91.87",
-      "Current Price": "92.29",
+      "Current Price": "92.16",
       "Exit Price": "",
       "Stop Loss": "91.24",
       "Take Profit": "93.69",
-      "Profit/Loss ($)": "+1.26",
-      "Profit/Loss (%)": "+0.46%",
+      "Profit/Loss ($)": "+0.85",
+      "Profit/Loss (%)": "+0.31%",
       "Cumulative P&L ($)": "-28.79",
       "Status": "OPEN",
       "Order ID": "924d4b56-278",
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=91.91 > prev=91.70, EMA9=91.79 > EMA21=91.14, RSI=65.1 | Approved 3 sh @ $91.91 | SL=$91.24, TP=$93.69 | Risk=$2.01 (0.22%, AI=0.50x), Alloc=$275.73 (29.88%) | AI SIZED (0.50x size) | ML=41.1%, News=-0.25 (lexicon_fallback), Combined=39.8%",
       "Notional ($)": "275.61",
-      "Price Move ($)": "+0.42",
-      "Hold Duration": "2h 10m",
+      "Price Move ($)": "+0.28",
+      "Hold Duration": "2h 12m",
       "Session": "REGULAR",
       "tx_number": 144
     },
@@ -1261,19 +1261,19 @@
       "Action": "BUY",
       "Qty": "5",
       "Entry Price": "57.95",
-      "Current Price": "57.98",
+      "Current Price": "57.94",
       "Exit Price": "",
       "Stop Loss": "57.48",
       "Take Profit": "59.23",
-      "Profit/Loss ($)": "+0.17",
-      "Profit/Loss (%)": "+0.06%",
+      "Profit/Loss ($)": "-0.08",
+      "Profit/Loss (%)": "-0.03%",
       "Cumulative P&L ($)": "-28.79",
       "Status": "OPEN",
       "Order ID": "a940235b-642",
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=57.95 > prev=57.80, EMA9=57.57 > EMA21=57.11, RSI=70.4 | Approved 5 sh @ $57.95 | SL=$57.48, TP=$59.23 | Risk=$2.38 (0.26%, AI=0.58x), Alloc=$289.77 (31.40%) | AI SIZED (0.58x size) | ML=41.9%, News=-0.13 (lexicon_fallback), Combined=42.4%",
       "Notional ($)": "289.75",
-      "Price Move ($)": "+0.03",
-      "Hold Duration": "2h 10m",
+      "Price Move ($)": "-0.02",
+      "Hold Duration": "2h 13m",
       "Session": "REGULAR",
       "tx_number": 143
     },
@@ -1283,7 +1283,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "279.46",
+      "Current Price": "279.58",
       "Exit Price": "266.45",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1305,7 +1305,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "29.93",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -1327,7 +1327,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1371,7 +1371,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "279.46",
+      "Current Price": "279.58",
       "Exit Price": "",
       "Stop Loss": "265.69",
       "Take Profit": "268.48",
@@ -1393,7 +1393,7 @@
       "Action": "SELL",
       "Qty": "4",
       "Entry Price": "30.11",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "29.94",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1415,7 +1415,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -1459,7 +1459,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "279.46",
+      "Current Price": "279.58",
       "Exit Price": "266.45",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1503,7 +1503,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1525,7 +1525,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "279.46",
+      "Current Price": "279.58",
       "Exit Price": "",
       "Stop Loss": "265.69",
       "Take Profit": "268.48",
@@ -1569,7 +1569,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -1591,7 +1591,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1613,7 +1613,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -1635,7 +1635,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1657,7 +1657,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "279.46",
+      "Current Price": "279.58",
       "Exit Price": "266.45",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1701,7 +1701,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -1723,7 +1723,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "30.11",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -1745,7 +1745,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "279.46",
+      "Current Price": "279.58",
       "Exit Price": "",
       "Stop Loss": "265.69",
       "Take Profit": "268.48",
@@ -1789,7 +1789,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "123.27",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1811,7 +1811,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "30.20",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "30.06",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1855,7 +1855,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "251.98",
-      "Current Price": "258.73",
+      "Current Price": "259.58",
       "Exit Price": "254.00",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1877,7 +1877,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.20",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -1899,7 +1899,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "123.27",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -2075,7 +2075,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "185.16",
-      "Current Price": "193.31",
+      "Current Price": "193.41",
       "Exit Price": "",
       "Stop Loss": "183.98",
       "Take Profit": "187.60",
@@ -2097,7 +2097,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "251.98",
-      "Current Price": "258.73",
+      "Current Price": "259.58",
       "Exit Price": "",
       "Stop Loss": "250.89",
       "Take Profit": "254.16",
@@ -2119,7 +2119,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "44.28",
-      "Current Price": "51.06",
+      "Current Price": "51.02",
       "Exit Price": "44.28",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2207,7 +2207,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "181.80",
-      "Current Price": "193.31",
+      "Current Price": "193.41",
       "Exit Price": "181.80",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2295,7 +2295,7 @@
       "Action": "BUY",
       "Qty": "7",
       "Entry Price": "44.28",
-      "Current Price": "51.06",
+      "Current Price": "51.02",
       "Exit Price": "",
       "Stop Loss": "43.65",
       "Take Profit": "45.53",
@@ -2339,7 +2339,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "181.80",
-      "Current Price": "193.31",
+      "Current Price": "193.41",
       "Exit Price": "",
       "Stop Loss": "179.98",
       "Take Profit": "185.08",
@@ -2361,7 +2361,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.18",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "31.88",
       "Take Profit": "32.77",
@@ -2383,7 +2383,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.79",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.26",
@@ -2405,7 +2405,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.18",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "31.84",
       "Take Profit": "32.73",
@@ -2427,7 +2427,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.79",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.52",
       "Take Profit": "31.24",
@@ -2471,7 +2471,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.18",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "31.87",
       "Take Profit": "32.76",
@@ -2515,7 +2515,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.26",
@@ -2537,7 +2537,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.17",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "31.87",
       "Take Profit": "32.76",
@@ -2559,7 +2559,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.53",
       "Take Profit": "31.23",
@@ -2581,7 +2581,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.52",
       "Take Profit": "31.22",
@@ -2603,7 +2603,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "32.17",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "31.88",
       "Take Profit": "32.74",
@@ -2625,7 +2625,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.50",
       "Take Profit": "31.18",
@@ -2647,7 +2647,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "31.81",
       "Take Profit": "32.66",
@@ -2669,7 +2669,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "31.80",
       "Take Profit": "32.71",
@@ -2691,7 +2691,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "31.79",
       "Take Profit": "32.70",
@@ -2713,7 +2713,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "31.84",
       "Take Profit": "32.75",
@@ -2735,7 +2735,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "31.83",
       "Take Profit": "32.72",
@@ -2757,7 +2757,7 @@
       "Action": "BUY",
       "Qty": "8",
       "Entry Price": "35.85",
-      "Current Price": "34.59",
+      "Current Price": "34.60",
       "Exit Price": "",
       "Stop Loss": "35.74",
       "Take Profit": "36.05",
@@ -2779,7 +2779,7 @@
       "Action": "SELL",
       "Qty": "44",
       "Entry Price": "7.07",
-      "Current Price": "5.00",
+      "Current Price": "5.03",
       "Exit Price": "7.07",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2801,7 +2801,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.20",
@@ -2823,7 +2823,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.63",
       "Take Profit": "31.27",
@@ -2845,7 +2845,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.64",
       "Take Profit": "31.26",
@@ -2867,7 +2867,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.59",
       "Take Profit": "31.27",
@@ -2889,7 +2889,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.56",
       "Take Profit": "31.24",
@@ -2911,7 +2911,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "32.55",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "32.55",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2933,7 +2933,7 @@
       "Action": "BUY",
       "Qty": "44",
       "Entry Price": "7.07",
-      "Current Price": "5.00",
+      "Current Price": "5.03",
       "Exit Price": "",
       "Stop Loss": "6.96",
       "Take Profit": "7.27",
@@ -2955,7 +2955,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "32.55",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "32.26",
       "Take Profit": "33.09",
@@ -2999,7 +2999,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.38",
       "Take Profit": "35.16",
@@ -3021,7 +3021,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.42",
       "Take Profit": "35.20",
@@ -3043,7 +3043,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.39",
       "Take Profit": "35.17",
@@ -3065,7 +3065,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.41",
       "Take Profit": "35.19",
@@ -3087,7 +3087,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.35",
       "Take Profit": "35.08",
@@ -3109,7 +3109,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.28",
       "Take Profit": "35.03",
@@ -3131,7 +3131,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.40",
       "Take Profit": "35.03",
@@ -3153,7 +3153,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.38",
       "Take Profit": "35.21",
@@ -3175,7 +3175,7 @@
       "Action": "BUY",
       "Qty": "3",
       "Entry Price": "28.91",
-      "Current Price": "27.29",
+      "Current Price": "27.30",
       "Exit Price": "",
       "Stop Loss": "28.78",
       "Take Profit": "29.15",
@@ -3197,7 +3197,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.34",
       "Take Profit": "35.17",
@@ -3219,7 +3219,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.23",
       "Take Profit": "35.03",
@@ -3241,7 +3241,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.11",
       "Take Profit": "34.92",
@@ -3263,7 +3263,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.15",
       "Take Profit": "34.94",
@@ -3285,7 +3285,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.18",
       "Take Profit": "34.96",
@@ -3307,7 +3307,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.37",
       "Take Profit": "35.13",
@@ -3351,7 +3351,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.48",
       "Take Profit": "35.35",
@@ -3373,7 +3373,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.45",
       "Take Profit": "35.33",
@@ -3395,7 +3395,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.42",
-      "Current Price": "44.30",
+      "Current Price": "44.20",
       "Exit Price": "",
       "Stop Loss": "32.55",
       "Take Profit": "35.24",
@@ -3417,7 +3417,7 @@
       "Action": "SELL",
       "Qty": "23",
       "Entry Price": "6.83",
-      "Current Price": "5.00",
+      "Current Price": "5.03",
       "Exit Price": "6.83",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3461,7 +3461,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "49.36",
-      "Current Price": "41.80",
+      "Current Price": "41.87",
       "Exit Price": "",
       "Stop Loss": "48.60",
       "Take Profit": "50.86",
@@ -3483,7 +3483,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "36.02",
-      "Current Price": "34.59",
+      "Current Price": "34.60",
       "Exit Price": "36.02",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3527,7 +3527,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "36.02",
-      "Current Price": "34.59",
+      "Current Price": "34.60",
       "Exit Price": "",
       "Stop Loss": "35.93",
       "Take Profit": "36.19",
@@ -3549,7 +3549,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "44.63",
-      "Current Price": "51.06",
+      "Current Price": "51.02",
       "Exit Price": "44.63",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3593,7 +3593,7 @@
       "Action": "BUY",
       "Qty": "49",
       "Entry Price": "6.83",
-      "Current Price": "5.00",
+      "Current Price": "5.03",
       "Exit Price": "",
       "Stop Loss": "6.71",
       "Take Profit": "7.05",
@@ -3615,7 +3615,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "182.63",
-      "Current Price": "193.31",
+      "Current Price": "193.41",
       "Exit Price": "182.63",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3637,7 +3637,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "182.63",
-      "Current Price": "193.31",
+      "Current Price": "193.41",
       "Exit Price": "",
       "Stop Loss": "180.64",
       "Take Profit": "186.62",
@@ -3659,7 +3659,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "133.67",
-      "Current Price": "136.84",
+      "Current Price": "136.98",
       "Exit Price": "133.67",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3681,7 +3681,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "44.63",
-      "Current Price": "51.06",
+      "Current Price": "51.02",
       "Exit Price": "",
       "Stop Loss": "43.95",
       "Take Profit": "46.03",
@@ -3703,7 +3703,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "121.83",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "",
       "Stop Loss": "120.54",
       "Take Profit": "124.39",
@@ -3725,7 +3725,7 @@
       "Action": "SELL",
       "Qty": "9",
       "Entry Price": "32.63",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "32.71",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3747,7 +3747,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.63",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "32.34",
       "Take Profit": "33.20",
@@ -3769,7 +3769,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "4.41",
-      "Current Price": "4.67",
+      "Current Price": "4.66",
       "Exit Price": "4.31",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3791,7 +3791,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "133.67",
-      "Current Price": "136.84",
+      "Current Price": "136.98",
       "Exit Price": "",
       "Stop Loss": "131.63",
       "Take Profit": "138.31",
@@ -3813,7 +3813,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "122.97",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "122.97",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3835,7 +3835,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "4.41",
-      "Current Price": "4.67",
+      "Current Price": "4.66",
       "Exit Price": "",
       "Stop Loss": "4.34",
       "Take Profit": "4.53",
@@ -3901,7 +3901,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "31.08",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "30.89",
       "Take Profit": "31.51",
@@ -3923,7 +3923,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "180.80",
-      "Current Price": "193.31",
+      "Current Price": "193.41",
       "Exit Price": "180.80",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3945,7 +3945,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "180.80",
-      "Current Price": "193.31",
+      "Current Price": "193.41",
       "Exit Price": "",
       "Stop Loss": "179.63",
       "Take Profit": "183.88",
@@ -3989,7 +3989,7 @@
       "Action": "SELL",
       "Qty": "18",
       "Entry Price": "4.36",
-      "Current Price": "4.67",
+      "Current Price": "4.66",
       "Exit Price": "4.31",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4099,7 +4099,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "122.97",
-      "Current Price": "137.69",
+      "Current Price": "137.47",
       "Exit Price": "",
       "Stop Loss": "121.51",
       "Take Profit": "124.53",
@@ -4121,7 +4121,7 @@
       "Action": "BUY",
       "Qty": "18",
       "Entry Price": "4.36",
-      "Current Price": "4.67",
+      "Current Price": "4.66",
       "Exit Price": "",
       "Stop Loss": "4.31",
       "Take Profit": "4.40",
@@ -4165,7 +4165,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "32.20",
-      "Current Price": "28.75",
+      "Current Price": "28.79",
       "Exit Price": "",
       "Stop Loss": "31.94",
       "Take Profit": "32.70",
@@ -4187,7 +4187,7 @@
       "Action": "SELL",
       "Qty": "79",
       "Entry Price": "4.35",
-      "Current Price": "4.67",
+      "Current Price": "4.66",
       "Exit Price": "4.32",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4253,7 +4253,7 @@
       "Action": "SELL",
       "Qty": "6",
       "Entry Price": "50.35",
-      "Current Price": "33.79",
+      "Current Price": "33.91",
       "Exit Price": "47.28",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4297,7 +4297,7 @@
       "Action": "BUY",
       "Qty": "79",
       "Entry Price": "4.35",
-      "Current Price": "4.67",
+      "Current Price": "4.66",
       "Exit Price": "",
       "Stop Loss": "4.32",
       "Take Profit": "4.42",
@@ -4363,7 +4363,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "50.35",
-      "Current Price": "33.79",
+      "Current Price": "33.91",
       "Exit Price": "",
       "Stop Loss": "53.00",
       "Take Profit": "55.70",
@@ -4403,30 +4403,6 @@
     }
   ],
   "equity_history": [
-    {
-      "t": "2026-12-17T06:19:27Z",
-      "equity": 910.7
-    },
-    {
-      "t": "2026-12-17T06:19:44Z",
-      "equity": 910.65
-    },
-    {
-      "t": "2026-12-17T06:20:06Z",
-      "equity": 910.62
-    },
-    {
-      "t": "2026-12-17T06:20:23Z",
-      "equity": 910.65
-    },
-    {
-      "t": "2026-12-17T06:21:23Z",
-      "equity": 910.71
-    },
-    {
-      "t": "2026-12-17T06:24:24Z",
-      "equity": 910.66
-    },
     {
       "t": "2026-12-17T06:24:41Z",
       "equity": 910.75
@@ -6402,9 +6378,642 @@
     {
       "t": "2026-12-17T18:38:21Z",
       "equity": 925.7
+    },
+    {
+      "t": "2026-12-17T18:38:40Z",
+      "equity": 925.84
+    },
+    {
+      "t": "2026-12-17T18:39:03Z",
+      "equity": 925.15
+    },
+    {
+      "t": "2026-12-17T18:39:20Z",
+      "equity": 924.91
+    },
+    {
+      "t": "2026-12-17T18:39:37Z",
+      "equity": 925.45
+    },
+    {
+      "t": "2026-12-17T18:40:18Z",
+      "equity": 925.74
+    },
+    {
+      "t": "2026-12-17T18:40:35Z",
+      "equity": 925.25
     }
   ],
   "audit_events": [
+    {
+      "timestamp": "2026-12-17T18:40:35Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "IMCC",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E",
+      "fields": {
+        "symbol": "IMCC",
+        "verdict": "APPROVED",
+        "size_mult": "0.76x",
+        "ml_prob": "46.6%",
+        "news_sent": "+0.00",
+        "combined": "47.8%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "ANT",
+      "summary": "Waiting for EMA9/21 momentum (close=136.99, EMA9=136.15, EMA21=135.52, RSI=69.6, prev=136.81)",
+      "fields": {
+        "symbol": "ANT",
+        "reason": "Waiting for EMA9/21 momentum (close=136.99, EMA9=136.15, EMA21=135.52, RSI=69.6, prev=136.81)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "TE",
+      "summary": "Waiting for EMA9/21 momentum (close=0.77, EMA9=0.77, EMA21=0.78, RSI=40.1, prev=0.77)",
+      "fields": {
+        "symbol": "TE",
+        "reason": "Waiting for EMA9/21 momentum (close=0.77, EMA9=0.77, EMA21=0.78, RSI=40.1, prev=0.77)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "IMCC",
+      "summary": "Penny-stock filter: IMCC price $0.64 < min $5.00",
+      "fields": {
+        "symbol": "IMCC",
+        "reason": "Penny-stock filter: IMCC price $0.64 < min $5.00"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "IMCC",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E",
+      "fields": {
+        "symbol": "IMCC",
+        "verdict": "APPROVED",
+        "size_mult": "0.76x",
+        "ml_prob": "46.6%",
+        "news_sent": "+0.00",
+        "combined": "47.8%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "MIRA",
+      "summary": "Waiting for EMA9/21 momentum (close=0.11, EMA9=0.10, EMA21=0.10, RSI=56.8, prev=0.11)",
+      "fields": {
+        "symbol": "MIRA",
+        "reason": "Waiting for EMA9/21 momentum (close=0.11, EMA9=0.10, EMA21=0.10, RSI=56.8, prev=0.11)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "UVXY",
+      "summary": "Waiting for EMA9/21 momentum (close=20.01, EMA9=19.99, EMA21=20.05, RSI=40.4, prev=20.01)",
+      "fields": {
+        "symbol": "UVXY",
+        "reason": "Waiting for EMA9/21 momentum (close=20.01, EMA9=19.99, EMA21=20.05, RSI=40.4, prev=20.01)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "NVD",
+      "summary": "Waiting for EMA9/21 momentum (close=5.03, EMA9=5.04, EMA21=5.11, RSI=32.9, prev=5.03)",
+      "fields": {
+        "symbol": "NVD",
+        "reason": "Waiting for EMA9/21 momentum (close=5.03, EMA9=5.04, EMA21=5.11, RSI=32.9, prev=5.03)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "TSLQ",
+      "summary": "Waiting for EMA9/21 momentum (close=14.03, EMA9=14.00, EMA21=14.01, RSI=50.0, prev=13.97)",
+      "fields": {
+        "symbol": "TSLQ",
+        "reason": "Waiting for EMA9/21 momentum (close=14.03, EMA9=14.00, EMA21=14.01, RSI=50.0, prev=13.97)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SDOW",
+      "summary": "Waiting for EMA9/21 momentum (close=28.78, EMA9=28.76, EMA21=28.83, RSI=39.4, prev=28.77)",
+      "fields": {
+        "symbol": "SDOW",
+        "reason": "Waiting for EMA9/21 momentum (close=28.78, EMA9=28.76, EMA21=28.83, RSI=39.4, prev=28.77)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SOXS",
+      "summary": "Waiting for EMA9/21 momentum (close=33.86, EMA9=33.93, EMA21=34.29, RSI=30.3, prev=33.87)",
+      "fields": {
+        "symbol": "SOXS",
+        "reason": "Waiting for EMA9/21 momentum (close=33.86, EMA9=33.93, EMA21=34.29, RSI=30.3, prev=33.87)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SPXS",
+      "summary": "Waiting for EMA9/21 momentum (close=28.78, EMA9=28.77, EMA21=28.89, RSI=34.4, prev=28.78)",
+      "fields": {
+        "symbol": "SPXS",
+        "reason": "Waiting for EMA9/21 momentum (close=28.78, EMA9=28.77, EMA21=28.89, RSI=34.4, prev=28.78)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SH",
+      "summary": "Waiting for EMA9/21 momentum (close=34.60, EMA9=34.61, EMA21=34.66, RSI=28.3, prev=34.59)",
+      "fields": {
+        "symbol": "SH",
+        "reason": "Waiting for EMA9/21 momentum (close=34.60, EMA9=34.61, EMA21=34.66, RSI=28.3, prev=34.59)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "PSQ",
+      "summary": "Waiting for EMA9/21 momentum (close=27.30, EMA9=27.30, EMA21=27.35, RSI=26.9, prev=27.29)",
+      "fields": {
+        "symbol": "PSQ",
+        "reason": "Waiting for EMA9/21 momentum (close=27.30, EMA9=27.30, EMA21=27.35, RSI=26.9, prev=27.29)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SQQQ",
+      "summary": "Waiting for EMA9/21 momentum (close=41.86, EMA9=41.87, EMA21=42.07, RSI=34.4, prev=41.81)",
+      "fields": {
+        "symbol": "SQQQ",
+        "reason": "Waiting for EMA9/21 momentum (close=41.86, EMA9=41.87, EMA21=42.07, RSI=34.4, prev=41.81)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SOXL",
+      "summary": "Waiting for EMA9/21 momentum (close=44.23, EMA9=44.18, EMA21=43.89, RSI=70.3, prev=44.23)",
+      "fields": {
+        "symbol": "SOXL",
+        "reason": "Waiting for EMA9/21 momentum (close=44.23, EMA9=44.18, EMA21=43.89, RSI=70.3, prev=44.23)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "TQQQ",
+      "summary": "Waiting for EMA9/21 momentum (close=51.02, EMA9=50.99, EMA21=50.80, RSI=67.1, prev=51.00)",
+      "fields": {
+        "symbol": "TQQQ",
+        "reason": "Waiting for EMA9/21 momentum (close=51.02, EMA9=50.99, EMA21=50.80, RSI=67.1, prev=51.00)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "QQQ",
+      "summary": "Waiting for EMA9/21 momentum (close=665.00, EMA9=664.86, EMA21=663.97, RSI=70.1, prev=665.01)",
+      "fields": {
+        "symbol": "QQQ",
+        "reason": "Waiting for EMA9/21 momentum (close=665.00, EMA9=664.86, EMA21=663.97, RSI=70.1, prev=665.01)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SPY",
+      "summary": "Waiting for EMA9/21 momentum (close=717.01, EMA9=717.07, EMA21=716.31, RSI=66.0, prev=717.05)",
+      "fields": {
+        "symbol": "SPY",
+        "reason": "Waiting for EMA9/21 momentum (close=717.01, EMA9=717.07, EMA21=716.31, RSI=66.0, prev=717.05)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SMCI",
+      "summary": "Waiting for EMA9/21 momentum (close=24.77, EMA9=24.80, EMA21=24.77, RSI=53.3, prev=24.78)",
+      "fields": {
+        "symbol": "SMCI",
+        "reason": "Waiting for EMA9/21 momentum (close=24.77, EMA9=24.80, EMA21=24.77, RSI=53.3, prev=24.78)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "HIMS",
+      "summary": "Waiting for EMA9/21 momentum (close=12.96, EMA9=12.97, EMA21=12.93, RSI=56.9, prev=12.96)",
+      "fields": {
+        "symbol": "HIMS",
+        "reason": "Waiting for EMA9/21 momentum (close=12.96, EMA9=12.97, EMA21=12.93, RSI=56.9, prev=12.96)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "RKLB",
+      "summary": "Waiting for EMA9/21 momentum (close=55.49, EMA9=55.42, EMA21=55.53, RSI=47.9, prev=55.44)",
+      "fields": {
+        "symbol": "RKLB",
+        "reason": "Waiting for EMA9/21 momentum (close=55.49, EMA9=55.42, EMA21=55.53, RSI=47.9, prev=55.44)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "RIOT",
+      "summary": "Waiting for EMA9/21 momentum (close=17.58, EMA9=17.63, EMA21=17.72, RSI=33.0, prev=17.57)",
+      "fields": {
+        "symbol": "RIOT",
+        "reason": "Waiting for EMA9/21 momentum (close=17.58, EMA9=17.63, EMA21=17.72, RSI=33.0, prev=17.57)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "MARA",
+      "summary": "Waiting for EMA9/21 momentum (close=4.66, EMA9=4.67, EMA21=4.70, RSI=32.9, prev=4.66)",
+      "fields": {
+        "symbol": "MARA",
+        "reason": "Waiting for EMA9/21 momentum (close=4.66, EMA9=4.67, EMA21=4.70, RSI=32.9, prev=4.66)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "HOOD",
+      "summary": "Waiting for EMA9/21 momentum (close=70.95, EMA9=70.96, EMA21=70.81, RSI=62.5, prev=71.01)",
+      "fields": {
+        "symbol": "HOOD",
+        "reason": "Waiting for EMA9/21 momentum (close=70.95, EMA9=70.96, EMA21=70.81, RSI=62.5, prev=71.01)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "MU",
+      "summary": "Waiting for EMA9/21 momentum (close=836.25, EMA9=837.21, EMA21=836.96, RSI=50.2, prev=836.40)",
+      "fields": {
+        "symbol": "MU",
+        "reason": "Waiting for EMA9/21 momentum (close=836.25, EMA9=837.21, EMA21=836.96, RSI=50.2, prev=836.40)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "PLTR",
+      "summary": "Waiting for EMA9/21 momentum (close=193.32, EMA9=193.07, EMA21=192.51, RSI=73.1, prev=193.28)",
+      "fields": {
+        "symbol": "PLTR",
+        "reason": "Waiting for EMA9/21 momentum (close=193.32, EMA9=193.07, EMA21=192.51, RSI=73.1, prev=193.28)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "GOOGL",
+      "summary": "Waiting for EMA9/21 momentum (close=279.46, EMA9=278.82, EMA21=278.32, RSI=70.1, prev=279.34)",
+      "fields": {
+        "symbol": "GOOGL",
+        "reason": "Waiting for EMA9/21 momentum (close=279.46, EMA9=278.82, EMA21=278.32, RSI=70.1, prev=279.34)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "AMZN",
+      "summary": "Waiting for EMA9/21 momentum (close=259.00, EMA9=259.32, EMA21=259.20, RSI=50.0, prev=259.28)",
+      "fields": {
+        "symbol": "AMZN",
+        "reason": "Waiting for EMA9/21 momentum (close=259.00, EMA9=259.32, EMA21=259.20, RSI=50.0, prev=259.28)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "AAPL",
+      "summary": "Waiting for EMA9/21 momentum (close=328.86, EMA9=329.27, EMA21=329.12, RSI=48.0, prev=328.88)",
+      "fields": {
+        "symbol": "AAPL",
+        "reason": "Waiting for EMA9/21 momentum (close=328.86, EMA9=329.27, EMA21=329.12, RSI=48.0, prev=328.88)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:40:18Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "NVDA",
+      "summary": "Waiting for EMA9/21 momentum (close=137.52, EMA9=137.36, EMA21=136.68, RSI=69.0, prev=137.48)",
+      "fields": {
+        "symbol": "NVDA",
+        "reason": "Waiting for EMA9/21 momentum (close=137.52, EMA9=137.36, EMA21=136.68, RSI=69.0, prev=137.48)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:53Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "ANT",
+      "summary": "Local news lexicon (5 headlines, neutral +0.08): Anteros Metals Inc. Announces Winter Drilling Program at Havens Steady",
+      "fields": {
+        "symbol": "ANT",
+        "verdict": "APPROVED",
+        "size_mult": "0.68x",
+        "ml_prob": "40.9%",
+        "news_sent": "+0.08",
+        "combined": "45.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.08): Anteros Metals Inc. Announces Winter Drilling Program at Havens Steady"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:53Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "GOOGL",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "GOOGL",
+        "verdict": "APPROVED",
+        "size_mult": "0.53x",
+        "ml_prob": "41.0%",
+        "news_sent": "n/a",
+        "combined": "41.0%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:36Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "ANT",
+      "summary": "Position sizing yielded 0 shares for ANT (by_risk=17, by_alloc_10pct=2, by_bp=0, entry=$136.90, stop_dist=$0.91)",
+      "fields": {
+        "symbol": "ANT",
+        "reason": "Position sizing yielded 0 shares for ANT (by_risk=17, by_alloc_10pct=2, by_bp=0, entry=$136.90, stop_dist=$0.91)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:36Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "ANT",
+      "summary": "Local news lexicon (5 headlines, neutral +0.08): Anteros Metals Inc. Announces Winter Drilling Program at Havens Steady",
+      "fields": {
+        "symbol": "ANT",
+        "verdict": "APPROVED",
+        "size_mult": "0.68x",
+        "ml_prob": "40.9%",
+        "news_sent": "+0.08",
+        "combined": "45.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.08): Anteros Metals Inc. Announces Winter Drilling Program at Havens Steady"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:36Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "GOOGL",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "GOOGL",
+        "verdict": "APPROVED",
+        "size_mult": "0.54x",
+        "ml_prob": "41.1%",
+        "news_sent": "n/a",
+        "combined": "41.1%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:20Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=REGULAR \u00b7 equity=$924.91 \u00b7 day_pnl=+0.48 \u00b7 month_pnl=-26.48 \u00b7 year_pnl=-26.48 \u00b7 all_time_realized=-28.79",
+      "fields": {
+        "session": "REGULAR",
+        "equity": "$924.91",
+        "day_pnl": "+0.48",
+        "month_pnl": "-26.48",
+        "year_pnl": "-26.48",
+        "all_time_realized": "-28.79",
+        "open_unrealized": "+2.31",
+        "closed_trades": "44",
+        "win_rate": "9.1%",
+        "open_positions": "COIN(3@$91.87->$92.15 +0.84), INTC(5@$57.95->$57.91 -0.23), IONQ(1@$31.79->$32.06 +0.27), SOFI(25@$12.64->$12.69 +1.25)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:20Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "ANT",
+      "summary": "Waiting for EMA9/21 momentum (close=137.44, EMA9=136.07, EMA21=135.43, RSI=72.0, prev=136.04)",
+      "fields": {
+        "symbol": "ANT",
+        "reason": "Waiting for EMA9/21 momentum (close=137.44, EMA9=136.07, EMA21=135.43, RSI=72.0, prev=136.04)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:20Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "GOOGL",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "GOOGL",
+        "verdict": "APPROVED",
+        "size_mult": "0.53x",
+        "ml_prob": "41.0%",
+        "news_sent": "n/a",
+        "combined": "41.0%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:19Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=420 \u00b7 date=2026-12-17 \u00b7 session=REGULAR",
+      "fields": {
+        "cycle": "420",
+        "date": "2026-12-17",
+        "session": "REGULAR"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:03Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "ANT",
+      "summary": "Position sizing yielded 0 shares for ANT (by_risk=17, by_alloc_10pct=2, by_bp=0, entry=$137.14, stop_dist=$0.93)",
+      "fields": {
+        "symbol": "ANT",
+        "reason": "Position sizing yielded 0 shares for ANT (by_risk=17, by_alloc_10pct=2, by_bp=0, entry=$137.14, stop_dist=$0.93)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:03Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "ANT",
+      "summary": "Local news lexicon (5 headlines, neutral +0.08): Anteros Metals Inc. Announces Winter Drilling Program at Havens Steady",
+      "fields": {
+        "symbol": "ANT",
+        "verdict": "APPROVED",
+        "size_mult": "0.69x",
+        "ml_prob": "41.1%",
+        "news_sent": "+0.08",
+        "combined": "45.7%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.08): Anteros Metals Inc. Announces Winter Drilling Program at Havens Steady"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "GOOGL",
+      "summary": "Position sizing yielded 0 shares for GOOGL (by_risk=17, by_alloc_10pct=1, by_bp=0, entry=$279.42, stop_dist=$0.69)",
+      "fields": {
+        "symbol": "GOOGL",
+        "reason": "Position sizing yielded 0 shares for GOOGL (by_risk=17, by_alloc_10pct=1, by_bp=0, entry=$279.42, stop_dist=$0.69)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:39:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "GOOGL",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "GOOGL",
+        "verdict": "APPROVED",
+        "size_mult": "0.53x",
+        "ml_prob": "40.9%",
+        "news_sent": "n/a",
+        "combined": "40.9%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T18:38:23Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
     {
       "timestamp": "2026-12-17T18:38:04Z",
       "level": "INFO",
@@ -7191,601 +7800,6 @@
         "symbol": "PLTR",
         "reason": "Position sizing yielded 0 shares for PLTR (by_risk=27, by_alloc_10pct=1, by_bp=0, entry=$193.13, stop_dist=$0.51)"
       }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:59Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "PLTR",
-      "summary": "Local news lexicon (5 headlines, neutral -0.07): Reports of New York Attorney General Investigation into Palantir",
-      "fields": {
-        "symbol": "PLTR",
-        "verdict": "APPROVED",
-        "size_mult": "0.60x",
-        "ml_prob": "41.1%",
-        "news_sent": "-0.07",
-        "combined": "43.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral -0.07): Reports of New York Attorney General Investigation into Palantir"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:59Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "GOOGL",
-      "summary": "Position sizing yielded 0 shares for GOOGL (by_risk=16, by_alloc_10pct=1, by_bp=0, entry=$279.22, stop_dist=$0.72)",
-      "fields": {
-        "symbol": "GOOGL",
-        "reason": "Position sizing yielded 0 shares for GOOGL (by_risk=16, by_alloc_10pct=1, by_bp=0, entry=$279.22, stop_dist=$0.72)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:59Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "GOOGL",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "GOOGL",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "40.7%",
-        "news_sent": "n/a",
-        "combined": "40.7%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:59Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "AAPL",
-      "summary": "Local news lexicon (5 headlines, neutral +0.08): Researchers Identify New iOS Malware Targeting Keychain and Apple Note",
-      "fields": {
-        "symbol": "AAPL",
-        "verdict": "APPROVED",
-        "size_mult": "0.67x",
-        "ml_prob": "40.4%",
-        "news_sent": "+0.08",
-        "combined": "45.2%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.08): Researchers Identify New iOS Malware Targeting Keychain and Apple Note"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:36Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "IMCC",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E",
-      "fields": {
-        "symbol": "IMCC",
-        "verdict": "APPROVED",
-        "size_mult": "0.77x",
-        "ml_prob": "46.9%",
-        "news_sent": "+0.00",
-        "combined": "48.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:36Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "AAPL",
-      "summary": "Local news lexicon (5 headlines, neutral +0.08): Researchers Identify New iOS Malware Targeting Keychain and Apple Note",
-      "fields": {
-        "symbol": "AAPL",
-        "verdict": "APPROVED",
-        "size_mult": "0.66x",
-        "ml_prob": "39.7%",
-        "news_sent": "+0.08",
-        "combined": "44.8%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.08): Researchers Identify New iOS Malware Targeting Keychain and Apple Note"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:19Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "IMCC",
-      "summary": "Penny-stock filter: IMCC price $0.61 < min $5.00",
-      "fields": {
-        "symbol": "IMCC",
-        "reason": "Penny-stock filter: IMCC price $0.61 < min $5.00"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:19Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "IMCC",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E",
-      "fields": {
-        "symbol": "IMCC",
-        "verdict": "APPROVED",
-        "size_mult": "0.77x",
-        "ml_prob": "46.9%",
-        "news_sent": "+0.00",
-        "combined": "48.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:19Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "AAPL",
-      "summary": "Position sizing yielded 0 shares for AAPL (by_risk=25, by_alloc_10pct=0, by_bp=0, entry=$329.59, stop_dist=$0.61)",
-      "fields": {
-        "symbol": "AAPL",
-        "reason": "Position sizing yielded 0 shares for AAPL (by_risk=25, by_alloc_10pct=0, by_bp=0, entry=$329.59, stop_dist=$0.61)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:19Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "AAPL",
-      "summary": "Local news lexicon (5 headlines, neutral +0.08): Researchers Identify New iOS Malware Targeting Keychain and Apple Note",
-      "fields": {
-        "symbol": "AAPL",
-        "verdict": "APPROVED",
-        "size_mult": "0.68x",
-        "ml_prob": "40.5%",
-        "news_sent": "+0.08",
-        "combined": "45.3%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.08): Researchers Identify New iOS Malware Targeting Keychain and Apple Note"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:02Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=REGULAR \u00b7 equity=$927.03 \u00b7 day_pnl=+2.47 \u00b7 month_pnl=-24.49 \u00b7 year_pnl=-24.49 \u00b7 all_time_realized=-28.79",
-      "fields": {
-        "session": "REGULAR",
-        "equity": "$927.03",
-        "day_pnl": "+2.47",
-        "month_pnl": "-24.49",
-        "year_pnl": "-24.49",
-        "all_time_realized": "-28.79",
-        "open_unrealized": "+4.30",
-        "closed_trades": "44",
-        "win_rate": "9.1%",
-        "open_positions": "COIN(3@$91.87->$92.50 +1.89), INTC(5@$57.95->$57.94 -0.07), IONQ(1@$31.79->$32.11 +0.32), SOFI(25@$12.64->$12.72 +2.12)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:33:01Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=400 \u00b7 date=2026-12-17 \u00b7 session=REGULAR",
-      "fields": {
-        "cycle": "400",
-        "date": "2026-12-17",
-        "session": "REGULAR"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:31:48Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-17T18:31:46Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SXTC",
-      "summary": "Waiting for EMA9/21 momentum (close=0.03, EMA9=0.03, EMA21=0.03, RSI=52.4, prev=0.03)",
-      "fields": {
-        "symbol": "SXTC",
-        "reason": "Waiting for EMA9/21 momentum (close=0.03, EMA9=0.03, EMA21=0.03, RSI=52.4, prev=0.03)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:31:05Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "MIRA",
-      "summary": "Waiting for EMA9/21 momentum (close=0.10, EMA9=0.10, EMA21=0.10, RSI=52.7, prev=0.10)",
-      "fields": {
-        "symbol": "MIRA",
-        "reason": "Waiting for EMA9/21 momentum (close=0.10, EMA9=0.10, EMA21=0.10, RSI=52.7, prev=0.10)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:31:05Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "RETO",
-      "summary": "Waiting for EMA9/21 momentum (close=0.14, EMA9=0.14, EMA21=0.14, RSI=57.4, prev=0.14)",
-      "fields": {
-        "symbol": "RETO",
-        "reason": "Waiting for EMA9/21 momentum (close=0.14, EMA9=0.14, EMA21=0.14, RSI=57.4, prev=0.14)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:29Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "ANT",
-      "summary": "Waiting for EMA9/21 momentum (close=136.09, EMA9=135.73, EMA21=135.23, RSI=63.0, prev=135.72)",
-      "fields": {
-        "symbol": "ANT",
-        "reason": "Waiting for EMA9/21 momentum (close=136.09, EMA9=135.73, EMA21=135.23, RSI=63.0, prev=135.72)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:29Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "NIVF",
-      "summary": "Waiting for EMA9/21 momentum (close=0.02, EMA9=0.02, EMA21=0.02, RSI=46.6, prev=0.02)",
-      "fields": {
-        "symbol": "NIVF",
-        "reason": "Waiting for EMA9/21 momentum (close=0.02, EMA9=0.02, EMA21=0.02, RSI=46.6, prev=0.02)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:29Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "IMCC",
-      "summary": "Waiting for EMA9/21 momentum (close=0.60, EMA9=0.57, EMA21=0.56, RSI=62.8, prev=0.58)",
-      "fields": {
-        "symbol": "IMCC",
-        "reason": "Waiting for EMA9/21 momentum (close=0.60, EMA9=0.57, EMA21=0.56, RSI=62.8, prev=0.58)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:29Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "RKLB",
-      "summary": "Waiting for EMA9/21 momentum (close=55.28, EMA9=55.37, EMA21=55.53, RSI=43.4, prev=55.59)",
-      "fields": {
-        "symbol": "RKLB",
-        "reason": "Waiting for EMA9/21 momentum (close=55.28, EMA9=55.37, EMA21=55.53, RSI=43.4, prev=55.59)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:29Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "HOOD",
-      "summary": "Waiting for EMA9/21 momentum (close=71.03, EMA9=70.94, EMA21=70.77, RSI=66.6, prev=70.97)",
-      "fields": {
-        "symbol": "HOOD",
-        "reason": "Waiting for EMA9/21 momentum (close=71.03, EMA9=70.94, EMA21=70.77, RSI=66.6, prev=70.97)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "TE",
-      "summary": "Waiting for EMA9/21 momentum (close=0.79, EMA9=0.78, EMA21=0.78, RSI=47.4, prev=0.78)",
-      "fields": {
-        "symbol": "TE",
-        "reason": "Waiting for EMA9/21 momentum (close=0.79, EMA9=0.78, EMA21=0.78, RSI=47.4, prev=0.78)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "UVXY",
-      "summary": "Waiting for EMA9/21 momentum (close=19.96, EMA9=19.98, EMA21=20.07, RSI=35.2, prev=19.96)",
-      "fields": {
-        "symbol": "UVXY",
-        "reason": "Waiting for EMA9/21 momentum (close=19.96, EMA9=19.98, EMA21=20.07, RSI=35.2, prev=19.96)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "NVD",
-      "summary": "Waiting for EMA9/21 momentum (close=4.96, EMA9=5.05, EMA21=5.13, RSI=19.6, prev=4.98)",
-      "fields": {
-        "symbol": "NVD",
-        "reason": "Waiting for EMA9/21 momentum (close=4.96, EMA9=5.05, EMA21=5.13, RSI=19.6, prev=4.98)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "TSLQ",
-      "summary": "Waiting for EMA9/21 momentum (close=13.97, EMA9=13.99, EMA21=14.00, RSI=45.0, prev=13.97)",
-      "fields": {
-        "symbol": "TSLQ",
-        "reason": "Waiting for EMA9/21 momentum (close=13.97, EMA9=13.99, EMA21=14.00, RSI=45.0, prev=13.97)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SDOW",
-      "summary": "Waiting for EMA9/21 momentum (close=28.68, EMA9=28.74, EMA21=28.84, RSI=28.5, prev=28.70)",
-      "fields": {
-        "symbol": "SDOW",
-        "reason": "Waiting for EMA9/21 momentum (close=28.68, EMA9=28.74, EMA21=28.84, RSI=28.5, prev=28.70)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SOXS",
-      "summary": "Waiting for EMA9/21 momentum (close=33.63, EMA9=33.93, EMA21=34.37, RSI=22.4, prev=33.58)",
-      "fields": {
-        "symbol": "SOXS",
-        "reason": "Waiting for EMA9/21 momentum (close=33.63, EMA9=33.93, EMA21=34.37, RSI=22.4, prev=33.58)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SPXS",
-      "summary": "Waiting for EMA9/21 momentum (close=28.70, EMA9=28.76, EMA21=28.91, RSI=25.7, prev=28.69)",
-      "fields": {
-        "symbol": "SPXS",
-        "reason": "Waiting for EMA9/21 momentum (close=28.70, EMA9=28.76, EMA21=28.91, RSI=25.7, prev=28.69)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SH",
-      "summary": "Waiting for EMA9/21 momentum (close=34.58, EMA9=34.61, EMA21=34.68, RSI=17.4, prev=34.59)",
-      "fields": {
-        "symbol": "SH",
-        "reason": "Waiting for EMA9/21 momentum (close=34.58, EMA9=34.61, EMA21=34.68, RSI=17.4, prev=34.59)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "PSQ",
-      "summary": "Waiting for EMA9/21 momentum (close=27.29, EMA9=27.31, EMA21=27.36, RSI=22.1, prev=27.29)",
-      "fields": {
-        "symbol": "PSQ",
-        "reason": "Waiting for EMA9/21 momentum (close=27.29, EMA9=27.31, EMA21=27.36, RSI=22.1, prev=27.29)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SQQQ",
-      "summary": "Waiting for EMA9/21 momentum (close=41.77, EMA9=41.89, EMA21=42.12, RSI=29.1, prev=41.75)",
-      "fields": {
-        "symbol": "SQQQ",
-        "reason": "Waiting for EMA9/21 momentum (close=41.77, EMA9=41.89, EMA21=42.12, RSI=29.1, prev=41.75)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SOXL",
-      "summary": "Waiting for EMA9/21 momentum (close=44.42, EMA9=44.18, EMA21=43.83, RSI=79.4, prev=44.47)",
-      "fields": {
-        "symbol": "SOXL",
-        "reason": "Waiting for EMA9/21 momentum (close=44.42, EMA9=44.18, EMA21=43.83, RSI=79.4, prev=44.47)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "TQQQ",
-      "summary": "Waiting for EMA9/21 momentum (close=51.09, EMA9=50.99, EMA21=50.76, RSI=72.8, prev=51.12)",
-      "fields": {
-        "symbol": "TQQQ",
-        "reason": "Waiting for EMA9/21 momentum (close=51.09, EMA9=50.99, EMA21=50.76, RSI=72.8, prev=51.12)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "QQQ",
-      "summary": "Waiting for EMA9/21 momentum (close=665.40, EMA9=664.83, EMA21=663.78, RSI=74.2, prev=665.48)",
-      "fields": {
-        "symbol": "QQQ",
-        "reason": "Waiting for EMA9/21 momentum (close=665.40, EMA9=664.83, EMA21=663.78, RSI=74.2, prev=665.48)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SPY",
-      "summary": "Waiting for EMA9/21 momentum (close=717.70, EMA9=717.16, EMA21=716.20, RSI=75.3, prev=717.73)",
-      "fields": {
-        "symbol": "SPY",
-        "reason": "Waiting for EMA9/21 momentum (close=717.70, EMA9=717.16, EMA21=716.20, RSI=75.3, prev=717.73)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SMCI",
-      "summary": "Waiting for EMA9/21 momentum (close=24.86, EMA9=24.83, EMA21=24.78, RSI=63.1, prev=24.85)",
-      "fields": {
-        "symbol": "SMCI",
-        "reason": "Waiting for EMA9/21 momentum (close=24.86, EMA9=24.83, EMA21=24.78, RSI=63.1, prev=24.85)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "HIMS",
-      "summary": "Waiting for EMA9/21 momentum (close=13.03, EMA9=12.98, EMA21=12.93, RSI=65.9, prev=13.03)",
-      "fields": {
-        "symbol": "HIMS",
-        "reason": "Waiting for EMA9/21 momentum (close=13.03, EMA9=12.98, EMA21=12.93, RSI=65.9, prev=13.03)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "RIOT",
-      "summary": "Waiting for EMA9/21 momentum (close=17.62, EMA9=17.66, EMA21=17.75, RSI=35.6, prev=17.64)",
-      "fields": {
-        "symbol": "RIOT",
-        "reason": "Waiting for EMA9/21 momentum (close=17.62, EMA9=17.66, EMA21=17.75, RSI=35.6, prev=17.64)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "MARA",
-      "summary": "Waiting for EMA9/21 momentum (close=4.67, EMA9=4.68, EMA21=4.71, RSI=37.0, prev=4.67)",
-      "fields": {
-        "symbol": "MARA",
-        "reason": "Waiting for EMA9/21 momentum (close=4.67, EMA9=4.68, EMA21=4.71, RSI=37.0, prev=4.67)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "MU",
-      "summary": "Waiting for EMA9/21 momentum (close=838.62, EMA9=838.09, EMA21=837.26, RSI=57.8, prev=838.71)",
-      "fields": {
-        "symbol": "MU",
-        "reason": "Waiting for EMA9/21 momentum (close=838.62, EMA9=838.09, EMA21=837.26, RSI=57.8, prev=838.71)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "PLTR",
-      "summary": "Waiting for EMA9/21 momentum (close=193.06, EMA9=192.93, EMA21=192.34, RSI=70.6, prev=193.05)",
-      "fields": {
-        "symbol": "PLTR",
-        "reason": "Waiting for EMA9/21 momentum (close=193.06, EMA9=192.93, EMA21=192.34, RSI=70.6, prev=193.05)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "GOOGL",
-      "summary": "Waiting for EMA9/21 momentum (close=278.63, EMA9=278.39, EMA21=278.04, RSI=62.6, prev=278.71)",
-      "fields": {
-        "symbol": "GOOGL",
-        "reason": "Waiting for EMA9/21 momentum (close=278.63, EMA9=278.39, EMA21=278.04, RSI=62.6, prev=278.71)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "AMZN",
-      "summary": "Waiting for EMA9/21 momentum (close=258.92, EMA9=259.34, EMA21=259.17, RSI=49.7, prev=259.03)",
-      "fields": {
-        "symbol": "AMZN",
-        "reason": "Waiting for EMA9/21 momentum (close=258.92, EMA9=259.34, EMA21=259.17, RSI=49.7, prev=259.03)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "AAPL",
-      "summary": "Waiting for EMA9/21 momentum (close=329.57, EMA9=329.51, EMA21=329.18, RSI=59.7, prev=329.44)",
-      "fields": {
-        "symbol": "AAPL",
-        "reason": "Waiting for EMA9/21 momentum (close=329.57, EMA9=329.51, EMA21=329.18, RSI=59.7, prev=329.44)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T18:30:02Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "NVDA",
-      "summary": "Waiting for EMA9/21 momentum (close=138.28, EMA9=137.39, EMA21=136.55, RSI=83.4, prev=138.19)",
-      "fields": {
-        "symbol": "NVDA",
-        "reason": "Waiting for EMA9/21 momentum (close=138.28, EMA9=137.39, EMA21=136.55, RSI=83.4, prev=138.19)"
-      }
     }
   ],
   "ai_engine": {
@@ -7816,11 +7830,146 @@
       "max_multiplier": 1.5
     },
     "stats": {
-      "approvals": 335,
+      "approvals": 344,
       "vetoes": 0,
-      "total_evaluated": 335
+      "total_evaluated": 344
     },
     "recent_decisions": [
+      {
+        "timestamp": "2026-12-17T18:40:35.627264+00:00",
+        "symbol": "IMCC",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.76,
+        "ml_probability": 0.4662,
+        "sentiment_score": 0.0,
+        "combined_score": 0.478,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.76x size) | ML=46.6%, News=+0.00 (lexicon_fallback), Combined=47.8%",
+        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E"
+      },
+      {
+        "timestamp": "2026-12-17T18:40:18.468057+00:00",
+        "symbol": "IMCC",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.76,
+        "ml_probability": 0.4662,
+        "sentiment_score": 0.0,
+        "combined_score": 0.478,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.76x size) | ML=46.6%, News=+0.00 (lexicon_fallback), Combined=47.8%",
+        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E"
+      },
+      {
+        "timestamp": "2026-12-17T18:39:53.828053+00:00",
+        "symbol": "ANT",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.68,
+        "ml_probability": 0.4092,
+        "sentiment_score": 0.083,
+        "combined_score": 0.4555,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.68x size) | ML=40.9%, News=+0.08 (lexicon_fallback), Combined=45.6%",
+        "news_summary": "Local news lexicon (5 headlines, neutral +0.08): Anteros Metals Inc. Announces Winter Drilling Program at Havens Steady"
+      },
+      {
+        "timestamp": "2026-12-17T18:39:53.807719+00:00",
+        "symbol": "GOOGL",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.53,
+        "ml_probability": 0.4101,
+        "sentiment_score": null,
+        "combined_score": 0.4101,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.53x size) | ML=41.0%, News=no_news, Combined=41.0%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-17T18:39:36.948679+00:00",
+        "symbol": "ANT",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.68,
+        "ml_probability": 0.4092,
+        "sentiment_score": 0.083,
+        "combined_score": 0.4555,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.68x size) | ML=40.9%, News=+0.08 (lexicon_fallback), Combined=45.6%",
+        "news_summary": "Local news lexicon (5 headlines, neutral +0.08): Anteros Metals Inc. Announces Winter Drilling Program at Havens Steady"
+      },
+      {
+        "timestamp": "2026-12-17T18:39:36.928941+00:00",
+        "symbol": "GOOGL",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.54,
+        "ml_probability": 0.4106,
+        "sentiment_score": null,
+        "combined_score": 0.4106,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.54x size) | ML=41.1%, News=no_news, Combined=41.1%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-17T18:39:20.048506+00:00",
+        "symbol": "GOOGL",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.53,
+        "ml_probability": 0.4101,
+        "sentiment_score": null,
+        "combined_score": 0.4101,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.53x size) | ML=41.0%, News=no_news, Combined=41.0%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-17T18:39:02.974918+00:00",
+        "symbol": "ANT",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.69,
+        "ml_probability": 0.4113,
+        "sentiment_score": 0.083,
+        "combined_score": 0.4569,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.69x size) | ML=41.1%, News=+0.08 (lexicon_fallback), Combined=45.7%",
+        "news_summary": "Local news lexicon (5 headlines, neutral +0.08): Anteros Metals Inc. Announces Winter Drilling Program at Havens Steady"
+      },
+      {
+        "timestamp": "2026-12-17T18:39:02.954468+00:00",
+        "symbol": "GOOGL",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.53,
+        "ml_probability": 0.4095,
+        "sentiment_score": null,
+        "combined_score": 0.4095,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.53x size) | ML=40.9%, News=no_news, Combined=40.9%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
       {
         "timestamp": "2026-12-17T18:37:46.695920+00:00",
         "symbol": "IMCC",
@@ -7973,141 +8122,6 @@
       },
       {
         "timestamp": "2026-12-17T18:34:52.367980+00:00",
-        "symbol": "PLTR",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.6,
-        "ml_probability": 0.4109,
-        "sentiment_score": -0.067,
-        "combined_score": 0.4303,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.60x size) | ML=41.1%, News=-0.07 (lexicon_fallback), Combined=43.0%",
-        "news_summary": "Local news lexicon (5 headlines, neutral -0.07): Reports of New York Attorney General Investigation into Palantir"
-      },
-      {
-        "timestamp": "2026-12-17T18:34:52.347919+00:00",
-        "symbol": "GOOGL",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.52,
-        "ml_probability": 0.4063,
-        "sentiment_score": null,
-        "combined_score": 0.4063,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.52x size) | ML=40.6%, News=no_news, Combined=40.6%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-17T18:34:35.527414+00:00",
-        "symbol": "IMCC",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.77,
-        "ml_probability": 0.4687,
-        "sentiment_score": 0.0,
-        "combined_score": 0.4797,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.77x size) | ML=46.9%, News=+0.00 (lexicon_fallback), Combined=48.0%",
-        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E"
-      },
-      {
-        "timestamp": "2026-12-17T18:34:35.508484+00:00",
-        "symbol": "PLTR",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.6,
-        "ml_probability": 0.4109,
-        "sentiment_score": -0.067,
-        "combined_score": 0.4303,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.60x size) | ML=41.1%, News=-0.07 (lexicon_fallback), Combined=43.0%",
-        "news_summary": "Local news lexicon (5 headlines, neutral -0.07): Reports of New York Attorney General Investigation into Palantir"
-      },
-      {
-        "timestamp": "2026-12-17T18:34:35.488682+00:00",
-        "symbol": "GOOGL",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.52,
-        "ml_probability": 0.4069,
-        "sentiment_score": null,
-        "combined_score": 0.4069,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.52x size) | ML=40.7%, News=no_news, Combined=40.7%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-17T18:34:18.649413+00:00",
-        "symbol": "IMCC",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.77,
-        "ml_probability": 0.4687,
-        "sentiment_score": 0.0,
-        "combined_score": 0.4797,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.77x size) | ML=46.9%, News=+0.00 (lexicon_fallback), Combined=48.0%",
-        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E"
-      },
-      {
-        "timestamp": "2026-12-17T18:34:18.628493+00:00",
-        "symbol": "PLTR",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.6,
-        "ml_probability": 0.4109,
-        "sentiment_score": -0.067,
-        "combined_score": 0.4303,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.60x size) | ML=41.1%, News=-0.07 (lexicon_fallback), Combined=43.0%",
-        "news_summary": "Local news lexicon (5 headlines, neutral -0.07): Reports of New York Attorney General Investigation into Palantir"
-      },
-      {
-        "timestamp": "2026-12-17T18:34:18.607751+00:00",
-        "symbol": "GOOGL",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.52,
-        "ml_probability": 0.407,
-        "sentiment_score": null,
-        "combined_score": 0.407,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.52x size) | ML=40.7%, News=no_news, Combined=40.7%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-17T18:33:59.873295+00:00",
-        "symbol": "IMCC",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.77,
-        "ml_probability": 0.4688,
-        "sentiment_score": 0.0,
-        "combined_score": 0.4797,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.77x size) | ML=46.9%, News=+0.00 (lexicon_fallback), Combined=48.0%",
-        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier E"
-      },
-      {
-        "timestamp": "2026-12-17T18:33:59.793480+00:00",
         "symbol": "PLTR",
         "approved": true,
         "verdict": "APPROVED",
