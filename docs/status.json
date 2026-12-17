@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:12:52Z",
+  "updated_at": "2026-12-17T05:15:02Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "OVERNIGHT",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7,13 +7,13 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 29,
   "account": {
-    "equity": 908.64,
+    "equity": 908.55,
     "starting_daily_equity": 911.48,
     "cash": 12.68,
     "buying_power": 0.56,
-    "daily_pnl": -2.84,
-    "daily_pnl_pct": -0.31,
-    "unrealized_pnl": -4.09,
+    "daily_pnl": -2.93,
+    "daily_pnl_pct": -0.32,
+    "unrealized_pnl": -3.58,
     "realized_pnl": -26.96,
     "circuit_breaker_triggered": false,
     "max_concurrent_positions": 6
@@ -44,27 +44,27 @@
     "summary": {
       "today_date": "2026-12-17",
       "today_realized_pnl": 0.0,
-      "today_unrealized_pnl": -4.09,
-      "today_total_pnl": -4.09,
+      "today_unrealized_pnl": -3.58,
+      "today_total_pnl": -3.58,
       "today_trades": 0,
       "today_wins": 0,
       "today_losses": 0,
       "mtd_key": "2026-12",
       "mtd_label": "Dec 2026",
       "mtd_realized_pnl": -26.96,
-      "mtd_total_pnl": -31.05,
+      "mtd_total_pnl": -30.54,
       "mtd_trades": 27,
       "mtd_wins": 2,
       "mtd_losses": 7,
       "ytd_key": "2026",
       "ytd_realized_pnl": -26.96,
-      "ytd_total_pnl": -31.05,
+      "ytd_total_pnl": -30.54,
       "ytd_trades": 27,
       "ytd_wins": 2,
       "ytd_losses": 7,
       "all_time_realized_pnl": -26.96,
-      "all_time_total_pnl": -31.05,
-      "open_unrealized_pnl": -4.09,
+      "all_time_total_pnl": -30.54,
+      "open_unrealized_pnl": -3.58,
       "closed_trades": 27,
       "wins": 2,
       "losses": 7,
@@ -117,16 +117,16 @@
         "losses": 0,
         "win_rate_pct": 0.0,
         "realized_pnl": 0.0,
-        "unrealized_pnl": -4.09,
-        "total_pnl": -4.09,
+        "unrealized_pnl": -3.58,
+        "total_pnl": -3.58,
         "cumulative_realized_pnl": -26.96,
         "notional": 0.0,
         "best_trade_pnl": null,
         "worst_trade_pnl": null,
         "is_current": true,
         "starting_equity": 911.48,
-        "ending_equity": 908.64,
-        "equity_change": -2.84
+        "ending_equity": 908.55,
+        "equity_change": -2.93
       }
     ],
     "weekly": [
@@ -138,8 +138,8 @@
         "losses": 7,
         "win_rate_pct": 7.4,
         "realized_pnl": -26.96,
-        "unrealized_pnl": -4.09,
-        "total_pnl": -31.05,
+        "unrealized_pnl": -3.58,
+        "total_pnl": -30.54,
         "cumulative_realized_pnl": -26.96,
         "notional": 4682.72,
         "best_trade_pnl": 0.72,
@@ -156,8 +156,8 @@
         "losses": 7,
         "win_rate_pct": 7.4,
         "realized_pnl": -26.96,
-        "unrealized_pnl": -4.09,
-        "total_pnl": -31.05,
+        "unrealized_pnl": -3.58,
+        "total_pnl": -30.54,
         "cumulative_realized_pnl": -26.96,
         "notional": 4682.72,
         "best_trade_pnl": 0.72,
@@ -174,8 +174,8 @@
         "losses": 7,
         "win_rate_pct": 7.4,
         "realized_pnl": -26.96,
-        "unrealized_pnl": -4.09,
-        "total_pnl": -31.05,
+        "unrealized_pnl": -3.58,
+        "total_pnl": -30.54,
         "cumulative_realized_pnl": -26.96,
         "notional": 4682.72,
         "best_trade_pnl": 0.72,
@@ -355,9 +355,9 @@
         "realized_pnl": -0.12,
         "open_qty": 5.0,
         "open_entry_price": 30.16,
-        "open_current_price": 30.16,
-        "unrealized_pnl": 0.0,
-        "net_pnl": -0.12,
+        "open_current_price": 30.18,
+        "unrealized_pnl": 0.08,
+        "net_pnl": -0.04,
         "avg_entry_price": 30.23,
         "avg_exit_price": 30.17,
         "notional_traded": 60.46,
@@ -373,9 +373,9 @@
         "realized_pnl": 0.0,
         "open_qty": 1.0,
         "open_entry_price": 185.16,
-        "open_current_price": 184.8,
-        "unrealized_pnl": -0.36,
-        "net_pnl": -0.36,
+        "open_current_price": 185.07,
+        "unrealized_pnl": -0.09,
+        "net_pnl": -0.09,
         "avg_entry_price": 181.74,
         "avg_exit_price": 181.74,
         "notional_traded": 545.23,
@@ -391,9 +391,9 @@
         "realized_pnl": 0.0,
         "open_qty": 1.0,
         "open_entry_price": 251.98,
-        "open_current_price": 251.49,
-        "unrealized_pnl": -0.49,
-        "net_pnl": -0.49,
+        "open_current_price": 251.65,
+        "unrealized_pnl": -0.33,
+        "net_pnl": -0.33,
         "avg_entry_price": 251.98,
         "avg_exit_price": null,
         "notional_traded": 0.0,
@@ -813,46 +813,46 @@
       "symbol": "AMZN",
       "qty": 1.0,
       "entry_price": 251.98,
-      "current_price": 251.49,
-      "price_move": -0.49,
+      "current_price": 251.65,
+      "price_move": -0.33,
       "cost_basis": 251.98,
-      "market_value": 251.49,
+      "market_value": 251.65,
       "stop_loss": 250.89,
       "take_profit": 254.16,
-      "unrealized_pnl": -0.49,
-      "unrealized_pnl_pct": -0.19,
+      "unrealized_pnl": -0.33,
+      "unrealized_pnl_pct": -0.13,
       "entry_time": "2026-12-17T05:00:13.838291+00:00",
-      "hold_duration": "12m"
+      "hold_duration": "14m"
     },
     {
       "symbol": "IONQ",
       "qty": 5.0,
       "entry_price": 30.16,
-      "current_price": 30.16,
-      "price_move": 0.0,
+      "current_price": 30.18,
+      "price_move": 0.02,
       "cost_basis": 150.8,
-      "market_value": 150.8,
+      "market_value": 150.88,
       "stop_loss": 29.93,
       "take_profit": 30.69,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
+      "unrealized_pnl": 0.08,
+      "unrealized_pnl_pct": 0.05,
       "entry_time": "2026-12-17T05:00:14.463988+00:00",
-      "hold_duration": "12m"
+      "hold_duration": "14m"
     },
     {
       "symbol": "PLTR",
       "qty": 1.0,
       "entry_price": 185.16,
-      "current_price": 184.8,
-      "price_move": -0.36,
+      "current_price": 185.07,
+      "price_move": -0.09,
       "cost_basis": 185.16,
-      "market_value": 184.8,
+      "market_value": 185.07,
       "stop_loss": 183.98,
       "take_profit": 187.6,
-      "unrealized_pnl": -0.36,
-      "unrealized_pnl_pct": -0.19,
+      "unrealized_pnl": -0.09,
+      "unrealized_pnl_pct": -0.05,
       "entry_time": "2026-12-17T05:00:13.992724+00:00",
-      "hold_duration": "12m"
+      "hold_duration": "14m"
     },
     {
       "symbol": "RIOT",
@@ -867,7 +867,7 @@
       "unrealized_pnl": -3.24,
       "unrealized_pnl_pct": -1.04,
       "entry_time": "2026-12-17T05:00:14.310695+00:00",
-      "hold_duration": "12m"
+      "hold_duration": "14m"
     }
   ],
   "open_orders": [
@@ -889,7 +889,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "12.09",
-      "Current Price": "12.16",
+      "Current Price": "12.11",
       "Exit Price": "",
       "Stop Loss": "12.03",
       "Take Profit": "12.26",
@@ -911,19 +911,19 @@
       "Action": "BUY",
       "Qty": "5",
       "Entry Price": "30.16",
-      "Current Price": "30.16",
+      "Current Price": "30.18",
       "Exit Price": "",
       "Stop Loss": "29.93",
       "Take Profit": "30.69",
-      "Profit/Loss ($)": "+0.00",
-      "Profit/Loss (%)": "+0.00%",
+      "Profit/Loss ($)": "+0.08",
+      "Profit/Loss (%)": "+0.05%",
       "Cumulative P&L ($)": "-26.96",
       "Status": "OPEN",
       "Order ID": "277ef4e9-c3c",
       "Reason": "[OVERNIGHT] [PURE MOMENTUM] EMA9/21 breakout: close=30.14 > prev=29.98, EMA9=29.98 > EMA21=29.88, RSI=64.0 | Approved 5 sh @ $30.14 | SL=$29.93, TP=$30.69 | Risk=$1.05 (0.12%, AI=0.94x), Alloc=$150.70 (16.53%) | AI SIZED (0.94x size) | ML=52.6%, News=+0.08 (lexicon_fallback), Combined=53.2%",
       "Notional ($)": "150.80",
-      "Price Move ($)": "+0.00",
-      "Hold Duration": "12m",
+      "Price Move ($)": "+0.02",
+      "Hold Duration": "14m",
       "Session": "OVERNIGHT",
       "tx_number": 108
     },
@@ -945,7 +945,7 @@
       "Reason": "[OVERNIGHT] [PURE MOMENTUM] EMA9/21 breakout: close=17.09 > prev=16.73, EMA9=16.82 > EMA21=16.71, RSI=67.7 | Approved 18 sh @ $17.09 | SL=$16.89, TP=$17.61 | Risk=$3.60 (0.39%, AI=0.50x), Alloc=$307.62 (33.75%) | AI SIZED (0.50x size) | ML=38.4%, News=-0.13 (lexicon_fallback), Combined=40.1%",
       "Notional ($)": "310.86",
       "Price Move ($)": "-0.18",
-      "Hold Duration": "12m",
+      "Hold Duration": "14m",
       "Session": "OVERNIGHT",
       "tx_number": 107
     },
@@ -955,19 +955,19 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "185.16",
-      "Current Price": "184.80",
+      "Current Price": "185.07",
       "Exit Price": "",
       "Stop Loss": "183.98",
       "Take Profit": "187.60",
-      "Profit/Loss ($)": "-0.36",
-      "Profit/Loss (%)": "-0.19%",
+      "Profit/Loss ($)": "-0.09",
+      "Profit/Loss (%)": "-0.05%",
       "Cumulative P&L ($)": "-26.96",
       "Status": "OPEN",
       "Order ID": "f41fb1ff-a5c",
       "Reason": "[OVERNIGHT] [PURE MOMENTUM] EMA9/21 breakout: close=184.97 > prev=182.88, EMA9=183.51 > EMA21=183.06, RSI=66.7 | Approved 1 sh @ $184.97 | SL=$183.98, TP=$187.60 | Risk=$0.99 (0.11%, AI=0.81x), Alloc=$184.97 (20.29%) | AI SIZED (0.81x size) | ML=50.9%, News=-0.07 (lexicon_fallback), Combined=49.4%",
       "Notional ($)": "185.16",
-      "Price Move ($)": "-0.36",
-      "Hold Duration": "12m",
+      "Price Move ($)": "-0.09",
+      "Hold Duration": "14m",
       "Session": "OVERNIGHT",
       "tx_number": 106
     },
@@ -977,19 +977,19 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "251.98",
-      "Current Price": "251.49",
+      "Current Price": "251.65",
       "Exit Price": "",
       "Stop Loss": "250.89",
       "Take Profit": "254.16",
-      "Profit/Loss ($)": "-0.49",
-      "Profit/Loss (%)": "-0.19%",
+      "Profit/Loss ($)": "-0.33",
+      "Profit/Loss (%)": "-0.13%",
       "Cumulative P&L ($)": "-26.96",
       "Status": "OPEN",
       "Order ID": "4c803754-1af",
       "Reason": "[OVERNIGHT] [PURE MOMENTUM] EMA9/21 breakout: close=251.78 > prev=250.09, EMA9=250.40 > EMA21=250.03, RSI=69.4 | Approved 1 sh @ $251.78 | SL=$250.89, TP=$254.16 | Risk=$0.89 (0.10%, AI=0.83x), Alloc=$251.78 (27.62%) | AI SIZED (0.83x size) | ML=49.8%, News=+0.00 (lexicon_fallback), Combined=49.8%",
       "Notional ($)": "251.98",
-      "Price Move ($)": "-0.49",
-      "Hold Duration": "12m",
+      "Price Move ($)": "-0.33",
+      "Hold Duration": "14m",
       "Session": "OVERNIGHT",
       "tx_number": 105
     },
@@ -999,7 +999,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "44.28",
-      "Current Price": "46.66",
+      "Current Price": "46.69",
       "Exit Price": "44.28",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1043,7 +1043,7 @@
       "Action": "BUY",
       "Qty": "598",
       "Entry Price": "0.21",
-      "Current Price": "0.20",
+      "Current Price": "0.17",
       "Exit Price": "",
       "Stop Loss": "0.18",
       "Take Profit": "0.24",
@@ -1087,7 +1087,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "181.80",
-      "Current Price": "184.80",
+      "Current Price": "185.07",
       "Exit Price": "181.80",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1109,7 +1109,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "11.97",
-      "Current Price": "12.60",
+      "Current Price": "12.58",
       "Exit Price": "",
       "Stop Loss": "11.85",
       "Take Profit": "12.20",
@@ -1153,7 +1153,7 @@
       "Action": "SELL",
       "Qty": "27",
       "Entry Price": "11.99",
-      "Current Price": "12.60",
+      "Current Price": "12.58",
       "Exit Price": "11.99",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1175,7 +1175,7 @@
       "Action": "BUY",
       "Qty": "7",
       "Entry Price": "44.28",
-      "Current Price": "46.66",
+      "Current Price": "46.69",
       "Exit Price": "",
       "Stop Loss": "43.65",
       "Take Profit": "45.53",
@@ -1219,7 +1219,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "181.80",
-      "Current Price": "184.80",
+      "Current Price": "185.07",
       "Exit Price": "",
       "Stop Loss": "179.98",
       "Take Profit": "185.08",
@@ -1241,7 +1241,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.18",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "31.88",
       "Take Profit": "32.77",
@@ -1263,7 +1263,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.79",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.26",
@@ -1285,7 +1285,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.18",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "31.84",
       "Take Profit": "32.73",
@@ -1307,7 +1307,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.79",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.52",
       "Take Profit": "31.24",
@@ -1351,7 +1351,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.18",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "31.87",
       "Take Profit": "32.76",
@@ -1373,7 +1373,7 @@
       "Action": "BUY",
       "Qty": "27",
       "Entry Price": "11.99",
-      "Current Price": "12.60",
+      "Current Price": "12.58",
       "Exit Price": "",
       "Stop Loss": "11.86",
       "Take Profit": "12.23",
@@ -1395,7 +1395,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.26",
@@ -1417,7 +1417,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.17",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "31.87",
       "Take Profit": "32.76",
@@ -1439,7 +1439,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.53",
       "Take Profit": "31.23",
@@ -1461,7 +1461,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.52",
       "Take Profit": "31.22",
@@ -1483,7 +1483,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "32.17",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "31.88",
       "Take Profit": "32.74",
@@ -1505,7 +1505,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.50",
       "Take Profit": "31.18",
@@ -1527,7 +1527,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "31.81",
       "Take Profit": "32.66",
@@ -1549,7 +1549,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "31.80",
       "Take Profit": "32.71",
@@ -1571,7 +1571,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "31.79",
       "Take Profit": "32.70",
@@ -1593,7 +1593,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "31.84",
       "Take Profit": "32.75",
@@ -1615,7 +1615,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "31.83",
       "Take Profit": "32.72",
@@ -1681,7 +1681,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.20",
@@ -1703,7 +1703,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.63",
       "Take Profit": "31.27",
@@ -1725,7 +1725,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.64",
       "Take Profit": "31.26",
@@ -1747,7 +1747,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.59",
       "Take Profit": "31.27",
@@ -1769,7 +1769,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.56",
       "Take Profit": "31.24",
@@ -1791,7 +1791,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "32.55",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "32.55",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1835,7 +1835,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "32.55",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "32.26",
       "Take Profit": "33.09",
@@ -2319,7 +2319,7 @@
       "Action": "BUY",
       "Qty": "120",
       "Entry Price": "0.25",
-      "Current Price": "0.20",
+      "Current Price": "0.17",
       "Exit Price": "",
       "Stop Loss": "0.21",
       "Take Profit": "0.33",
@@ -2429,7 +2429,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "44.63",
-      "Current Price": "46.66",
+      "Current Price": "46.69",
       "Exit Price": "44.63",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2495,7 +2495,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "182.63",
-      "Current Price": "184.80",
+      "Current Price": "185.07",
       "Exit Price": "182.63",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2517,7 +2517,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "182.63",
-      "Current Price": "184.80",
+      "Current Price": "185.07",
       "Exit Price": "",
       "Stop Loss": "180.64",
       "Take Profit": "186.62",
@@ -2539,7 +2539,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "133.67",
-      "Current Price": "134.00",
+      "Current Price": "134.02",
       "Exit Price": "133.67",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2561,7 +2561,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "44.63",
-      "Current Price": "46.66",
+      "Current Price": "46.69",
       "Exit Price": "",
       "Stop Loss": "43.95",
       "Take Profit": "46.03",
@@ -2583,7 +2583,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "121.83",
-      "Current Price": "125.83",
+      "Current Price": "125.70",
       "Exit Price": "",
       "Stop Loss": "120.54",
       "Take Profit": "124.39",
@@ -2605,7 +2605,7 @@
       "Action": "SELL",
       "Qty": "9",
       "Entry Price": "32.63",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "32.71",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2627,7 +2627,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.63",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "32.34",
       "Take Profit": "33.20",
@@ -2671,7 +2671,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "133.67",
-      "Current Price": "134.00",
+      "Current Price": "134.02",
       "Exit Price": "",
       "Stop Loss": "131.63",
       "Take Profit": "138.31",
@@ -2693,7 +2693,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "122.97",
-      "Current Price": "125.83",
+      "Current Price": "125.70",
       "Exit Price": "122.97",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2759,7 +2759,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "30.46",
-      "Current Price": "30.16",
+      "Current Price": "30.18",
       "Exit Price": "30.17",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2781,7 +2781,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "31.08",
-      "Current Price": "30.45",
+      "Current Price": "30.47",
       "Exit Price": "",
       "Stop Loss": "30.89",
       "Take Profit": "31.51",
@@ -2803,7 +2803,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "180.80",
-      "Current Price": "184.80",
+      "Current Price": "185.07",
       "Exit Price": "180.80",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2825,7 +2825,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "180.80",
-      "Current Price": "184.80",
+      "Current Price": "185.07",
       "Exit Price": "",
       "Stop Loss": "179.63",
       "Take Profit": "183.88",
@@ -2891,7 +2891,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.46",
-      "Current Price": "30.16",
+      "Current Price": "30.18",
       "Exit Price": "",
       "Stop Loss": "29.75",
       "Take Profit": "31.08",
@@ -2913,7 +2913,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "30.00",
-      "Current Price": "30.16",
+      "Current Price": "30.18",
       "Exit Price": "30.17",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2979,7 +2979,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "122.97",
-      "Current Price": "125.83",
+      "Current Price": "125.70",
       "Exit Price": "",
       "Stop Loss": "121.51",
       "Take Profit": "124.53",
@@ -3045,7 +3045,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "32.20",
-      "Current Price": "31.16",
+      "Current Price": "31.14",
       "Exit Price": "",
       "Stop Loss": "31.94",
       "Take Profit": "32.70",
@@ -3089,7 +3089,7 @@
       "Action": "SELL",
       "Qty": "24",
       "Entry Price": "12.05",
-      "Current Price": "12.60",
+      "Current Price": "12.58",
       "Exit Price": "12.05",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3111,7 +3111,7 @@
       "Action": "BUY",
       "Qty": "24",
       "Entry Price": "12.05",
-      "Current Price": "12.60",
+      "Current Price": "12.58",
       "Exit Price": "",
       "Stop Loss": "11.93",
       "Take Profit": "12.29",
@@ -3155,7 +3155,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.46",
-      "Current Price": "30.16",
+      "Current Price": "30.18",
       "Exit Price": "",
       "Stop Loss": "29.59",
       "Take Profit": "30.67",
@@ -3265,7 +3265,7 @@
       "Action": "BUY",
       "Qty": "29",
       "Entry Price": "12.05",
-      "Current Price": "12.60",
+      "Current Price": "12.58",
       "Exit Price": "",
       "Stop Loss": "11.93",
       "Take Profit": "12.29",
@@ -3283,22 +3283,6 @@
     }
   ],
   "equity_history": [
-    {
-      "t": "2026-12-16T16:28:28Z",
-      "equity": 961.22
-    },
-    {
-      "t": "2026-12-16T16:28:44Z",
-      "equity": 961.48
-    },
-    {
-      "t": "2026-12-16T16:29:00Z",
-      "equity": 961.72
-    },
-    {
-      "t": "2026-12-16T16:29:16Z",
-      "equity": 961.34
-    },
     {
       "t": "2026-12-16T16:29:37Z",
       "equity": 961.27
@@ -5282,9 +5266,1274 @@
     {
       "t": "2026-12-17T05:12:34Z",
       "equity": 908.63
+    },
+    {
+      "t": "2026-12-17T05:13:10Z",
+      "equity": 908.52
+    },
+    {
+      "t": "2026-12-17T05:13:49Z",
+      "equity": 908.47
+    },
+    {
+      "t": "2026-12-17T05:14:06Z",
+      "equity": 908.43
+    },
+    {
+      "t": "2026-12-17T05:15:02Z",
+      "equity": 908.55
     }
   ],
   "audit_events": [
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SNDK",
+      "summary": "Waiting for EMA9/21 momentum (close=93.62, EMA9=92.70, EMA21=92.19, RSI=75.6, prev=92.73)",
+      "fields": {
+        "symbol": "SNDK",
+        "reason": "Waiting for EMA9/21 momentum (close=93.62, EMA9=92.70, EMA21=92.19, RSI=75.6, prev=92.73)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SPCX",
+      "summary": "Waiting for EMA9/21 momentum (close=148.07, EMA9=147.91, EMA21=147.98, RSI=51.4, prev=147.13)",
+      "fields": {
+        "symbol": "SPCX",
+        "reason": "Waiting for EMA9/21 momentum (close=148.07, EMA9=147.91, EMA21=147.98, RSI=51.4, prev=147.13)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "ANT",
+      "summary": "Waiting for EMA9/21 momentum (close=134.02, EMA9=132.62, EMA21=132.84, RSI=59.2, prev=131.48)",
+      "fields": {
+        "symbol": "ANT",
+        "reason": "Waiting for EMA9/21 momentum (close=134.02, EMA9=132.62, EMA21=132.84, RSI=59.2, prev=131.48)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "NVD",
+      "summary": "Waiting for EMA9/21 momentum (close=6.25, EMA9=6.47, EMA21=6.54, RSI=25.8, prev=6.55)",
+      "fields": {
+        "symbol": "NVD",
+        "reason": "Waiting for EMA9/21 momentum (close=6.25, EMA9=6.47, EMA21=6.54, RSI=25.8, prev=6.55)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SDOW",
+      "summary": "Waiting for EMA9/21 momentum (close=30.47, EMA9=30.49, EMA21=30.48, RSI=48.4, prev=30.60)",
+      "fields": {
+        "symbol": "SDOW",
+        "reason": "Waiting for EMA9/21 momentum (close=30.47, EMA9=30.49, EMA21=30.48, RSI=48.4, prev=30.60)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SPXS",
+      "summary": "Waiting for EMA9/21 momentum (close=31.14, EMA9=31.41, EMA21=31.49, RSI=37.3, prev=31.61)",
+      "fields": {
+        "symbol": "SPXS",
+        "reason": "Waiting for EMA9/21 momentum (close=31.14, EMA9=31.41, EMA21=31.49, RSI=37.3, prev=31.61)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SH",
+      "summary": "Waiting for EMA9/21 momentum (close=35.49, EMA9=35.60, EMA21=35.64, RSI=34.8, prev=35.67)",
+      "fields": {
+        "symbol": "SH",
+        "reason": "Waiting for EMA9/21 momentum (close=35.49, EMA9=35.60, EMA21=35.64, RSI=34.8, prev=35.67)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "PSQ",
+      "summary": "Waiting for EMA9/21 momentum (close=28.23, EMA9=28.35, EMA21=28.40, RSI=31.8, prev=28.44)",
+      "fields": {
+        "symbol": "PSQ",
+        "reason": "Waiting for EMA9/21 momentum (close=28.23, EMA9=28.35, EMA21=28.40, RSI=31.8, prev=28.44)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SQQQ",
+      "summary": "Waiting for EMA9/21 momentum (close=46.34, EMA9=47.25, EMA21=47.39, RSI=30.7, prev=47.43)",
+      "fields": {
+        "symbol": "SQQQ",
+        "reason": "Waiting for EMA9/21 momentum (close=46.34, EMA9=47.25, EMA21=47.39, RSI=30.7, prev=47.43)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "TQQQ",
+      "summary": "Position sizing yielded 0 shares for TQQQ (by_risk=28, by_alloc_10pct=6, by_bp=0, entry=$46.69, stop_dist=$0.43)",
+      "fields": {
+        "symbol": "TQQQ",
+        "reason": "Position sizing yielded 0 shares for TQQQ (by_risk=28, by_alloc_10pct=6, by_bp=0, entry=$46.69, stop_dist=$0.43)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TQQQ",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "TQQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.54x",
+        "ml_prob": "41.2%",
+        "news_sent": "n/a",
+        "combined": "41.1%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "QQQ",
+      "summary": "Position sizing yielded 0 shares for QQQ (by_risk=8, by_alloc_10pct=0, by_bp=0, entry=$644.90, stop_dist=$2.02)",
+      "fields": {
+        "symbol": "QQQ",
+        "reason": "Position sizing yielded 0 shares for QQQ (by_risk=8, by_alloc_10pct=0, by_bp=0, entry=$644.90, stop_dist=$2.02)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.80x",
+        "ml_prob": "48.6%",
+        "news_sent": "+0.00",
+        "combined": "49.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "SPY",
+      "summary": "Position sizing yielded 0 shares for SPY (by_risk=9, by_alloc_10pct=0, by_bp=0, entry=$699.70, stop_dist=$1.72)",
+      "fields": {
+        "symbol": "SPY",
+        "reason": "Position sizing yielded 0 shares for SPY (by_risk=9, by_alloc_10pct=0, by_bp=0, entry=$699.70, stop_dist=$1.72)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.75x",
+        "ml_prob": "47.4%",
+        "news_sent": "n/a",
+        "combined": "47.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SMCI",
+      "summary": "Waiting for EMA9/21 momentum (close=23.41, EMA9=23.14, EMA21=23.03, RSI=73.5, prev=23.02)",
+      "fields": {
+        "symbol": "SMCI",
+        "reason": "Waiting for EMA9/21 momentum (close=23.41, EMA9=23.14, EMA21=23.03, RSI=73.5, prev=23.02)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "INTC",
+      "summary": "Position sizing yielded 0 shares for INTC (by_risk=33, by_alloc_10pct=5, by_bp=0, entry=$54.34, stop_dist=$0.40)",
+      "fields": {
+        "symbol": "INTC",
+        "reason": "Position sizing yielded 0 shares for INTC (by_risk=33, by_alloc_10pct=5, by_bp=0, entry=$54.34, stop_dist=$0.40)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "INTC",
+      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
+      "fields": {
+        "symbol": "INTC",
+        "verdict": "APPROVED",
+        "size_mult": "0.59x",
+        "ml_prob": "42.2%",
+        "news_sent": "-0.13",
+        "combined": "42.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "RKLB",
+      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
+      "fields": {
+        "symbol": "RKLB",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "51.2%",
+        "news_sent": "-0.45",
+        "combined": "42.9%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MARA",
+      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
+      "fields": {
+        "symbol": "MARA",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "39.9%",
+        "news_sent": "-0.25",
+        "combined": "39.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "MU",
+      "summary": "Position sizing yielded 0 shares for MU (by_risk=3, by_alloc_10pct=0, by_bp=0, entry=$813.01, stop_dist=$6.14)",
+      "fields": {
+        "symbol": "MU",
+        "reason": "Position sizing yielded 0 shares for MU (by_risk=3, by_alloc_10pct=0, by_bp=0, entry=$813.01, stop_dist=$6.14)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MU",
+      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+      "fields": {
+        "symbol": "MU",
+        "verdict": "APPROVED",
+        "size_mult": "0.83x",
+        "ml_prob": "43.8%",
+        "news_sent": "+0.22",
+        "combined": "49.8%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "COIN",
+      "summary": "Waiting for EMA9/21 momentum (close=89.53, EMA9=87.28, EMA21=86.91, RSI=78.4, prev=86.54)",
+      "fields": {
+        "symbol": "COIN",
+        "reason": "Waiting for EMA9/21 momentum (close=89.53, EMA9=87.28, EMA21=86.91, RSI=78.4, prev=86.54)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "GOOGL",
+      "summary": "Waiting for EMA9/21 momentum (close=269.27, EMA9=266.67, EMA21=266.16, RSI=77.2, prev=266.45)",
+      "fields": {
+        "symbol": "GOOGL",
+        "reason": "Waiting for EMA9/21 momentum (close=269.27, EMA9=266.67, EMA21=266.16, RSI=77.2, prev=266.45)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:15:02Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "NVDA",
+      "summary": "Waiting for EMA9/21 momentum (close=125.70, EMA9=123.75, EMA21=123.20, RSI=74.9, prev=123.27)",
+      "fields": {
+        "symbol": "NVDA",
+        "reason": "Waiting for EMA9/21 momentum (close=125.70, EMA9=123.75, EMA21=123.20, RSI=74.9, prev=123.27)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:45Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TQQQ",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "TQQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.54x",
+        "ml_prob": "41.2%",
+        "news_sent": "n/a",
+        "combined": "41.2%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:45Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.79x",
+        "ml_prob": "48.1%",
+        "news_sent": "+0.00",
+        "combined": "48.8%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:45Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.75x",
+        "ml_prob": "47.5%",
+        "news_sent": "n/a",
+        "combined": "47.5%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:45Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "INTC",
+      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
+      "fields": {
+        "symbol": "INTC",
+        "verdict": "APPROVED",
+        "size_mult": "0.59x",
+        "ml_prob": "42.2%",
+        "news_sent": "-0.13",
+        "combined": "42.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:45Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "RKLB",
+      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
+      "fields": {
+        "symbol": "RKLB",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "52.4%",
+        "news_sent": "-0.45",
+        "combined": "43.7%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:45Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MARA",
+      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
+      "fields": {
+        "symbol": "MARA",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "39.9%",
+        "news_sent": "-0.25",
+        "combined": "39.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:45Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MU",
+      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+      "fields": {
+        "symbol": "MU",
+        "verdict": "APPROVED",
+        "size_mult": "0.83x",
+        "ml_prob": "43.8%",
+        "news_sent": "+0.22",
+        "combined": "49.8%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:23Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TQQQ",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "TQQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.59x",
+        "ml_prob": "42.7%",
+        "news_sent": "n/a",
+        "combined": "42.7%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:23Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.78x",
+        "ml_prob": "47.7%",
+        "news_sent": "+0.00",
+        "combined": "48.5%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:23Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.75x",
+        "ml_prob": "47.4%",
+        "news_sent": "n/a",
+        "combined": "47.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:23Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SMCI",
+      "summary": "Waiting for EMA9/21 momentum (close=23.37, EMA9=23.13, EMA21=23.02, RSI=72.4, prev=23.02)",
+      "fields": {
+        "symbol": "SMCI",
+        "reason": "Waiting for EMA9/21 momentum (close=23.37, EMA9=23.13, EMA21=23.02, RSI=72.4, prev=23.02)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:23Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "INTC",
+      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
+      "fields": {
+        "symbol": "INTC",
+        "verdict": "APPROVED",
+        "size_mult": "0.59x",
+        "ml_prob": "42.2%",
+        "news_sent": "-0.13",
+        "combined": "42.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:23Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "RKLB",
+      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
+      "fields": {
+        "symbol": "RKLB",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "52.4%",
+        "news_sent": "-0.45",
+        "combined": "43.7%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:23Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MARA",
+      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
+      "fields": {
+        "symbol": "MARA",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "39.9%",
+        "news_sent": "-0.25",
+        "combined": "39.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:23Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MU",
+      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+      "fields": {
+        "symbol": "MU",
+        "verdict": "APPROVED",
+        "size_mult": "0.81x",
+        "ml_prob": "42.9%",
+        "news_sent": "+0.22",
+        "combined": "49.2%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TQQQ",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "TQQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.57x",
+        "ml_prob": "42.0%",
+        "news_sent": "n/a",
+        "combined": "42.0%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.77x",
+        "ml_prob": "47.1%",
+        "news_sent": "+0.00",
+        "combined": "48.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.70x",
+        "ml_prob": "46.1%",
+        "news_sent": "n/a",
+        "combined": "46.1%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SMCI",
+      "summary": "Local news lexicon (5 headlines, bearish -0.28): Supermicro Denies Relationship with Shanghai Chengxin Following Chip D",
+      "fields": {
+        "symbol": "SMCI",
+        "verdict": "APPROVED",
+        "size_mult": "0.52x",
+        "ml_prob": "43.3%",
+        "news_sent": "-0.28",
+        "combined": "40.7%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.28): Supermicro Denies Relationship with Shanghai Chengxin Following Chip D"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "INTC",
+      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
+      "fields": {
+        "symbol": "INTC",
+        "verdict": "APPROVED",
+        "size_mult": "0.59x",
+        "ml_prob": "42.3%",
+        "news_sent": "-0.13",
+        "combined": "42.7%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "RKLB",
+      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
+      "fields": {
+        "symbol": "RKLB",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "52.5%",
+        "news_sent": "-0.45",
+        "combined": "43.8%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MARA",
+      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
+      "fields": {
+        "symbol": "MARA",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "39.9%",
+        "news_sent": "-0.25",
+        "combined": "39.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:14:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MU",
+      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+      "fields": {
+        "symbol": "MU",
+        "verdict": "APPROVED",
+        "size_mult": "0.79x",
+        "ml_prob": "42.4%",
+        "news_sent": "+0.22",
+        "combined": "48.8%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:49Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TQQQ",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "TQQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "41.4%",
+        "news_sent": "n/a",
+        "combined": "41.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:49Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.76x",
+        "ml_prob": "46.8%",
+        "news_sent": "+0.00",
+        "combined": "47.9%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:49Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.68x",
+        "ml_prob": "45.5%",
+        "news_sent": "n/a",
+        "combined": "45.5%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:49Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SMCI",
+      "summary": "Local news lexicon (5 headlines, bearish -0.28): Supermicro Denies Relationship with Shanghai Chengxin Following Chip D",
+      "fields": {
+        "symbol": "SMCI",
+        "verdict": "APPROVED",
+        "size_mult": "0.51x",
+        "ml_prob": "42.7%",
+        "news_sent": "-0.28",
+        "combined": "40.3%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.28): Supermicro Denies Relationship with Shanghai Chengxin Following Chip D"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:49Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "INTC",
+      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
+      "fields": {
+        "symbol": "INTC",
+        "verdict": "APPROVED",
+        "size_mult": "0.57x",
+        "ml_prob": "41.3%",
+        "news_sent": "-0.13",
+        "combined": "42.0%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:49Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "RKLB",
+      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
+      "fields": {
+        "symbol": "RKLB",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "51.9%",
+        "news_sent": "-0.45",
+        "combined": "43.4%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:49Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MARA",
+      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
+      "fields": {
+        "symbol": "MARA",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "39.9%",
+        "news_sent": "-0.25",
+        "combined": "39.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:49Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MU",
+      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+      "fields": {
+        "symbol": "MU",
+        "verdict": "APPROVED",
+        "size_mult": "0.79x",
+        "ml_prob": "42.3%",
+        "news_sent": "+0.22",
+        "combined": "48.8%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:32Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TQQQ",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "TQQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "41.4%",
+        "news_sent": "n/a",
+        "combined": "41.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:32Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.78x",
+        "ml_prob": "47.4%",
+        "news_sent": "+0.00",
+        "combined": "48.3%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:32Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.68x",
+        "ml_prob": "45.5%",
+        "news_sent": "n/a",
+        "combined": "45.5%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:32Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "REJECTED_RISK",
+      "symbol": "SMCI",
+      "summary": "Position sizing yielded 0 shares for SMCI (by_risk=73, by_alloc_10pct=13, by_bp=0, entry=$23.36, stop_dist=$0.16)",
+      "fields": {
+        "symbol": "SMCI",
+        "reason": "Position sizing yielded 0 shares for SMCI (by_risk=73, by_alloc_10pct=13, by_bp=0, entry=$23.36, stop_dist=$0.16)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:32Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SMCI",
+      "summary": "Local news lexicon (5 headlines, bearish -0.28): Supermicro Denies Relationship with Shanghai Chengxin Following Chip D",
+      "fields": {
+        "symbol": "SMCI",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "41.6%",
+        "news_sent": "-0.28",
+        "combined": "39.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.28): Supermicro Denies Relationship with Shanghai Chengxin Following Chip D"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:32Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "INTC",
+      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
+      "fields": {
+        "symbol": "INTC",
+        "verdict": "APPROVED",
+        "size_mult": "0.58x",
+        "ml_prob": "41.7%",
+        "news_sent": "-0.13",
+        "combined": "42.3%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:32Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "RKLB",
+      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
+      "fields": {
+        "symbol": "RKLB",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "51.9%",
+        "news_sent": "-0.45",
+        "combined": "43.4%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:32Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MARA",
+      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
+      "fields": {
+        "symbol": "MARA",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "39.9%",
+        "news_sent": "-0.25",
+        "combined": "39.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:32Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MU",
+      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+      "fields": {
+        "symbol": "MU",
+        "verdict": "APPROVED",
+        "size_mult": "0.80x",
+        "ml_prob": "42.4%",
+        "news_sent": "+0.22",
+        "combined": "48.9%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:10Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "OLB",
+      "summary": "Waiting for EMA9/21 momentum (close=0.17, EMA9=0.21, EMA21=0.21, RSI=30.4, prev=0.22)",
+      "fields": {
+        "symbol": "OLB",
+        "reason": "Waiting for EMA9/21 momentum (close=0.17, EMA9=0.21, EMA21=0.21, RSI=30.4, prev=0.22)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:10Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TQQQ",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "TQQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "41.4%",
+        "news_sent": "n/a",
+        "combined": "41.4%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:10Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "QQQ",
+      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "fields": {
+        "symbol": "QQQ",
+        "verdict": "APPROVED",
+        "size_mult": "0.78x",
+        "ml_prob": "47.4%",
+        "news_sent": "+0.00",
+        "combined": "48.3%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:10Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.68x",
+        "ml_prob": "45.5%",
+        "news_sent": "n/a",
+        "combined": "45.5%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:10Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "INTC",
+      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
+      "fields": {
+        "symbol": "INTC",
+        "verdict": "APPROVED",
+        "size_mult": "0.57x",
+        "ml_prob": "41.3%",
+        "news_sent": "-0.13",
+        "combined": "42.0%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:10Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "RKLB",
+      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
+      "fields": {
+        "symbol": "RKLB",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "51.9%",
+        "news_sent": "-0.45",
+        "combined": "43.4%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:10Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MARA",
+      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
+      "fields": {
+        "symbol": "MARA",
+        "verdict": "APPROVED",
+        "size_mult": "0.50x",
+        "ml_prob": "39.9%",
+        "news_sent": "-0.25",
+        "combined": "39.1%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:13:10Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "MU",
+      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+      "fields": {
+        "symbol": "MU",
+        "verdict": "APPROVED",
+        "size_mult": "0.79x",
+        "ml_prob": "42.3%",
+        "news_sent": "+0.22",
+        "combined": "48.8%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:12:53Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
     {
       "timestamp": "2026-12-17T05:12:51Z",
       "level": "INFO",
@@ -5764,1229 +7013,6 @@
         "symbol": "SMCI",
         "reason": "Position sizing yielded 0 shares for SMCI (by_risk=70, by_alloc_10pct=13, by_bp=0, entry=$23.35, stop_dist=$0.16)"
       }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:56Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SMCI",
-      "summary": "Local news lexicon (5 headlines, bearish -0.28): Supermicro Denies Relationship with Shanghai Chengxin Following Chip D",
-      "fields": {
-        "symbol": "SMCI",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "41.6%",
-        "news_sent": "-0.28",
-        "combined": "39.6%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.28): Supermicro Denies Relationship with Shanghai Chengxin Following Chip D"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:56Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "INTC",
-      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
-      "fields": {
-        "symbol": "INTC",
-        "verdict": "APPROVED",
-        "size_mult": "0.58x",
-        "ml_prob": "41.7%",
-        "news_sent": "-0.13",
-        "combined": "42.3%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:56Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "RKLB",
-      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
-      "fields": {
-        "symbol": "RKLB",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "51.9%",
-        "news_sent": "-0.45",
-        "combined": "43.4%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:56Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MARA",
-      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
-      "fields": {
-        "symbol": "MARA",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "39.9%",
-        "news_sent": "-0.25",
-        "combined": "39.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:56Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MU",
-      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
-      "fields": {
-        "symbol": "MU",
-        "verdict": "APPROVED",
-        "size_mult": "0.79x",
-        "ml_prob": "42.4%",
-        "news_sent": "+0.22",
-        "combined": "48.9%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TQQQ",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "TQQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.57x",
-        "ml_prob": "42.0%",
-        "news_sent": "n/a",
-        "combined": "42.0%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.77x",
-        "ml_prob": "47.1%",
-        "news_sent": "+0.00",
-        "combined": "48.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.70x",
-        "ml_prob": "46.1%",
-        "news_sent": "n/a",
-        "combined": "46.1%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "INTC",
-      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
-      "fields": {
-        "symbol": "INTC",
-        "verdict": "APPROVED",
-        "size_mult": "0.59x",
-        "ml_prob": "42.3%",
-        "news_sent": "-0.13",
-        "combined": "42.7%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "RKLB",
-      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
-      "fields": {
-        "symbol": "RKLB",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "52.5%",
-        "news_sent": "-0.45",
-        "combined": "43.8%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MARA",
-      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
-      "fields": {
-        "symbol": "MARA",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "39.9%",
-        "news_sent": "-0.25",
-        "combined": "39.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MU",
-      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
-      "fields": {
-        "symbol": "MU",
-        "verdict": "APPROVED",
-        "size_mult": "0.80x",
-        "ml_prob": "42.4%",
-        "news_sent": "+0.22",
-        "combined": "48.9%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:22Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TQQQ",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "TQQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.57x",
-        "ml_prob": "42.0%",
-        "news_sent": "n/a",
-        "combined": "42.0%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:22Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.77x",
-        "ml_prob": "47.1%",
-        "news_sent": "+0.00",
-        "combined": "48.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:22Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.70x",
-        "ml_prob": "46.0%",
-        "news_sent": "n/a",
-        "combined": "46.0%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:22Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "INTC",
-      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
-      "fields": {
-        "symbol": "INTC",
-        "verdict": "APPROVED",
-        "size_mult": "0.59x",
-        "ml_prob": "42.3%",
-        "news_sent": "-0.13",
-        "combined": "42.7%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:22Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "RKLB",
-      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
-      "fields": {
-        "symbol": "RKLB",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "52.5%",
-        "news_sent": "-0.45",
-        "combined": "43.8%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:22Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MARA",
-      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
-      "fields": {
-        "symbol": "MARA",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "39.9%",
-        "news_sent": "-0.25",
-        "combined": "39.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:22Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MU",
-      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
-      "fields": {
-        "symbol": "MU",
-        "verdict": "APPROVED",
-        "size_mult": "0.80x",
-        "ml_prob": "42.4%",
-        "news_sent": "+0.22",
-        "combined": "48.9%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:05Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TQQQ",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "TQQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:05Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.80x",
-        "ml_prob": "48.3%",
-        "news_sent": "+0.00",
-        "combined": "48.9%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:05Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.77x",
-        "ml_prob": "48.0%",
-        "news_sent": "n/a",
-        "combined": "48.0%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:05Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "INTC",
-      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
-      "fields": {
-        "symbol": "INTC",
-        "verdict": "APPROVED",
-        "size_mult": "0.59x",
-        "ml_prob": "42.4%",
-        "news_sent": "-0.13",
-        "combined": "42.8%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:05Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "RKLB",
-      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
-      "fields": {
-        "symbol": "RKLB",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "52.6%",
-        "news_sent": "-0.45",
-        "combined": "43.8%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:05Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MARA",
-      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
-      "fields": {
-        "symbol": "MARA",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "39.9%",
-        "news_sent": "-0.25",
-        "combined": "39.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:11:05Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MU",
-      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
-      "fields": {
-        "symbol": "MU",
-        "verdict": "APPROVED",
-        "size_mult": "0.83x",
-        "ml_prob": "44.2%",
-        "news_sent": "+0.22",
-        "combined": "50.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:43Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=OVERNIGHT \u00b7 equity=$908.57 \u00b7 day_pnl=-4.23 \u00b7 month_pnl=-31.19 \u00b7 year_pnl=-31.19 \u00b7 all_time_realized=-26.96",
-      "fields": {
-        "session": "OVERNIGHT",
-        "equity": "$908.57",
-        "day_pnl": "-4.23",
-        "month_pnl": "-31.19",
-        "year_pnl": "-31.19",
-        "all_time_realized": "-26.96",
-        "open_unrealized": "-4.23",
-        "closed_trades": "27",
-        "win_rate": "7.4%",
-        "open_positions": "AMZN(1@$251.98->$251.70 -0.28), IONQ(5@$30.16->$30.12 -0.20), PLTR(1@$185.16->$185.07 -0.09), RIOT(18@$17.27->$17.14 -2.34)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:43Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-17T05:10:41Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TQQQ",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "TQQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.54x",
-        "ml_prob": "41.2%",
-        "news_sent": "n/a",
-        "combined": "41.2%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:41Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.79x",
-        "ml_prob": "48.1%",
-        "news_sent": "+0.00",
-        "combined": "48.8%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:41Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.75x",
-        "ml_prob": "47.5%",
-        "news_sent": "n/a",
-        "combined": "47.5%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:41Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "INTC",
-      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
-      "fields": {
-        "symbol": "INTC",
-        "verdict": "APPROVED",
-        "size_mult": "0.59x",
-        "ml_prob": "42.2%",
-        "news_sent": "-0.13",
-        "combined": "42.6%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:41Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "RKLB",
-      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
-      "fields": {
-        "symbol": "RKLB",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "52.4%",
-        "news_sent": "-0.45",
-        "combined": "43.7%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:41Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MARA",
-      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
-      "fields": {
-        "symbol": "MARA",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "39.9%",
-        "news_sent": "-0.25",
-        "combined": "39.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:41Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SOFI",
-      "summary": "Waiting for EMA9/21 momentum (close=12.16, EMA9=12.01, EMA21=11.97, RSI=75.7, prev=11.98)",
-      "fields": {
-        "symbol": "SOFI",
-        "reason": "Waiting for EMA9/21 momentum (close=12.16, EMA9=12.01, EMA21=11.97, RSI=75.7, prev=11.98)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:41Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MU",
-      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
-      "fields": {
-        "symbol": "MU",
-        "verdict": "APPROVED",
-        "size_mult": "0.83x",
-        "ml_prob": "43.9%",
-        "news_sent": "+0.22",
-        "combined": "49.8%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:40Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=540 \u00b7 date=2026-12-17 \u00b7 session=OVERNIGHT",
-      "fields": {
-        "cycle": "540",
-        "date": "2026-12-17",
-        "session": "OVERNIGHT"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:24Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TQQQ",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "TQQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.54x",
-        "ml_prob": "41.2%",
-        "news_sent": "n/a",
-        "combined": "41.2%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:24Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.79x",
-        "ml_prob": "48.1%",
-        "news_sent": "+0.00",
-        "combined": "48.8%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:24Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.75x",
-        "ml_prob": "47.5%",
-        "news_sent": "n/a",
-        "combined": "47.5%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:24Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SMCI",
-      "summary": "Waiting for EMA9/21 momentum (close=23.46, EMA9=23.15, EMA21=23.03, RSI=74.7, prev=23.02)",
-      "fields": {
-        "symbol": "SMCI",
-        "reason": "Waiting for EMA9/21 momentum (close=23.46, EMA9=23.15, EMA21=23.03, RSI=74.7, prev=23.02)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:24Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "INTC",
-      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
-      "fields": {
-        "symbol": "INTC",
-        "verdict": "APPROVED",
-        "size_mult": "0.59x",
-        "ml_prob": "42.2%",
-        "news_sent": "-0.13",
-        "combined": "42.6%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:24Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "RKLB",
-      "summary": "Position sizing yielded 0 shares for RKLB (by_risk=15, by_alloc_10pct=5, by_bp=0, entry=$54.81, stop_dist=$0.72)",
-      "fields": {
-        "symbol": "RKLB",
-        "reason": "Position sizing yielded 0 shares for RKLB (by_risk=15, by_alloc_10pct=5, by_bp=0, entry=$54.81, stop_dist=$0.72)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:24Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "RKLB",
-      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
-      "fields": {
-        "symbol": "RKLB",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "52.4%",
-        "news_sent": "-0.45",
-        "combined": "43.7%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:24Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MARA",
-      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
-      "fields": {
-        "symbol": "MARA",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "39.9%",
-        "news_sent": "-0.25",
-        "combined": "39.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:24Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MU",
-      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
-      "fields": {
-        "symbol": "MU",
-        "verdict": "APPROVED",
-        "size_mult": "0.83x",
-        "ml_prob": "43.9%",
-        "news_sent": "+0.22",
-        "combined": "49.8%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SNDK",
-      "summary": "Waiting for EMA9/21 momentum (close=93.64, EMA9=92.70, EMA21=92.20, RSI=75.7, prev=92.73)",
-      "fields": {
-        "symbol": "SNDK",
-        "reason": "Waiting for EMA9/21 momentum (close=93.64, EMA9=92.70, EMA21=92.20, RSI=75.7, prev=92.73)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SPCX",
-      "summary": "Waiting for EMA9/21 momentum (close=148.16, EMA9=147.93, EMA21=147.99, RSI=52.4, prev=147.13)",
-      "fields": {
-        "symbol": "SPCX",
-        "reason": "Waiting for EMA9/21 momentum (close=148.16, EMA9=147.93, EMA21=147.99, RSI=52.4, prev=147.13)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "ANT",
-      "summary": "Waiting for EMA9/21 momentum (close=134.00, EMA9=132.62, EMA21=132.84, RSI=59.1, prev=131.48)",
-      "fields": {
-        "symbol": "ANT",
-        "reason": "Waiting for EMA9/21 momentum (close=134.00, EMA9=132.62, EMA21=132.84, RSI=59.1, prev=131.48)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "UVXY",
-      "summary": "Waiting for EMA9/21 momentum (close=21.88, EMA9=22.19, EMA21=22.27, RSI=38.0, prev=22.48)",
-      "fields": {
-        "symbol": "UVXY",
-        "reason": "Waiting for EMA9/21 momentum (close=21.88, EMA9=22.19, EMA21=22.27, RSI=38.0, prev=22.48)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "NVD",
-      "summary": "Waiting for EMA9/21 momentum (close=6.25, EMA9=6.47, EMA21=6.54, RSI=25.6, prev=6.55)",
-      "fields": {
-        "symbol": "NVD",
-        "reason": "Waiting for EMA9/21 momentum (close=6.25, EMA9=6.47, EMA21=6.54, RSI=25.6, prev=6.55)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SDOW",
-      "summary": "Waiting for EMA9/21 momentum (close=30.48, EMA9=30.49, EMA21=30.49, RSI=48.9, prev=30.60)",
-      "fields": {
-        "symbol": "SDOW",
-        "reason": "Waiting for EMA9/21 momentum (close=30.48, EMA9=30.49, EMA21=30.49, RSI=48.9, prev=30.60)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SPXS",
-      "summary": "Waiting for EMA9/21 momentum (close=31.12, EMA9=31.40, EMA21=31.48, RSI=36.9, prev=31.61)",
-      "fields": {
-        "symbol": "SPXS",
-        "reason": "Waiting for EMA9/21 momentum (close=31.12, EMA9=31.40, EMA21=31.48, RSI=36.9, prev=31.61)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SH",
-      "summary": "Waiting for EMA9/21 momentum (close=35.47, EMA9=35.59, EMA21=35.63, RSI=33.1, prev=35.67)",
-      "fields": {
-        "symbol": "SH",
-        "reason": "Waiting for EMA9/21 momentum (close=35.47, EMA9=35.59, EMA21=35.63, RSI=33.1, prev=35.67)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "PSQ",
-      "summary": "Waiting for EMA9/21 momentum (close=28.16, EMA9=28.34, EMA21=28.40, RSI=28.7, prev=28.44)",
-      "fields": {
-        "symbol": "PSQ",
-        "reason": "Waiting for EMA9/21 momentum (close=28.16, EMA9=28.34, EMA21=28.40, RSI=28.7, prev=28.44)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SQQQ",
-      "summary": "Waiting for EMA9/21 momentum (close=46.31, EMA9=47.24, EMA21=47.39, RSI=30.4, prev=47.43)",
-      "fields": {
-        "symbol": "SQQQ",
-        "reason": "Waiting for EMA9/21 momentum (close=46.31, EMA9=47.24, EMA21=47.39, RSI=30.4, prev=47.43)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "TQQQ",
-      "summary": "Position sizing yielded 0 shares for TQQQ (by_risk=28, by_alloc_10pct=6, by_bp=0, entry=$46.76, stop_dist=$0.43)",
-      "fields": {
-        "symbol": "TQQQ",
-        "reason": "Position sizing yielded 0 shares for TQQQ (by_risk=28, by_alloc_10pct=6, by_bp=0, entry=$46.76, stop_dist=$0.43)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TQQQ",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "TQQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.54x",
-        "ml_prob": "41.2%",
-        "news_sent": "n/a",
-        "combined": "41.2%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "QQQ",
-      "summary": "Position sizing yielded 0 shares for QQQ (by_risk=8, by_alloc_10pct=0, by_bp=0, entry=$645.18, stop_dist=$2.04)",
-      "fields": {
-        "symbol": "QQQ",
-        "reason": "Position sizing yielded 0 shares for QQQ (by_risk=8, by_alloc_10pct=0, by_bp=0, entry=$645.18, stop_dist=$2.04)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.79x",
-        "ml_prob": "48.1%",
-        "news_sent": "+0.00",
-        "combined": "48.8%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "SPY",
-      "summary": "Position sizing yielded 0 shares for SPY (by_risk=9, by_alloc_10pct=0, by_bp=0, entry=$699.70, stop_dist=$1.73)",
-      "fields": {
-        "symbol": "SPY",
-        "reason": "Position sizing yielded 0 shares for SPY (by_risk=9, by_alloc_10pct=0, by_bp=0, entry=$699.70, stop_dist=$1.73)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.75x",
-        "ml_prob": "47.4%",
-        "news_sent": "n/a",
-        "combined": "47.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "INTC",
-      "summary": "Position sizing yielded 0 shares for INTC (by_risk=33, by_alloc_10pct=5, by_bp=0, entry=$54.38, stop_dist=$0.41)",
-      "fields": {
-        "symbol": "INTC",
-        "reason": "Position sizing yielded 0 shares for INTC (by_risk=33, by_alloc_10pct=5, by_bp=0, entry=$54.38, stop_dist=$0.41)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "INTC",
-      "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
-      "fields": {
-        "symbol": "INTC",
-        "verdict": "APPROVED",
-        "size_mult": "0.59x",
-        "ml_prob": "42.2%",
-        "news_sent": "-0.13",
-        "combined": "42.6%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "HIMS",
-      "summary": "Waiting for EMA9/21 momentum (close=12.60, EMA9=12.41, EMA21=12.29, RSI=77.8, prev=12.46)",
-      "fields": {
-        "symbol": "HIMS",
-        "reason": "Waiting for EMA9/21 momentum (close=12.60, EMA9=12.41, EMA21=12.29, RSI=77.8, prev=12.46)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "RKLB",
-      "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat",
-      "fields": {
-        "symbol": "RKLB",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "51.4%",
-        "news_sent": "-0.45",
-        "combined": "43.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MARA",
-      "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating",
-      "fields": {
-        "symbol": "MARA",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "39.9%",
-        "news_sent": "-0.25",
-        "combined": "39.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "HOOD",
-      "summary": "Waiting for EMA9/21 momentum (close=66.44, EMA9=64.84, EMA21=64.50, RSI=80.9, prev=64.59)",
-      "fields": {
-        "symbol": "HOOD",
-        "reason": "Waiting for EMA9/21 momentum (close=66.44, EMA9=64.84, EMA21=64.50, RSI=80.9, prev=64.59)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "MU",
-      "summary": "Position sizing yielded 0 shares for MU (by_risk=3, by_alloc_10pct=0, by_bp=0, entry=$812.28, stop_dist=$6.05)",
-      "fields": {
-        "symbol": "MU",
-        "reason": "Position sizing yielded 0 shares for MU (by_risk=3, by_alloc_10pct=0, by_bp=0, entry=$812.28, stop_dist=$6.05)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "MU",
-      "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects",
-      "fields": {
-        "symbol": "MU",
-        "verdict": "APPROVED",
-        "size_mult": "0.83x",
-        "ml_prob": "43.9%",
-        "news_sent": "+0.22",
-        "combined": "49.8%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "COIN",
-      "summary": "Waiting for EMA9/21 momentum (close=89.56, EMA9=87.28, EMA21=86.91, RSI=78.5, prev=86.54)",
-      "fields": {
-        "symbol": "COIN",
-        "reason": "Waiting for EMA9/21 momentum (close=89.56, EMA9=87.28, EMA21=86.91, RSI=78.5, prev=86.54)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "GOOGL",
-      "summary": "Waiting for EMA9/21 momentum (close=269.14, EMA9=266.65, EMA21=266.15, RSI=76.8, prev=266.45)",
-      "fields": {
-        "symbol": "GOOGL",
-        "reason": "Waiting for EMA9/21 momentum (close=269.14, EMA9=266.65, EMA21=266.15, RSI=76.8, prev=266.45)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "AAPL",
-      "summary": "Waiting for EMA9/21 momentum (close=327.69, EMA9=326.59, EMA21=326.66, RSI=59.6, prev=326.52)",
-      "fields": {
-        "symbol": "AAPL",
-        "reason": "Waiting for EMA9/21 momentum (close=327.69, EMA9=326.59, EMA21=326.66, RSI=59.6, prev=326.52)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T05:10:07Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "NVDA",
-      "summary": "Waiting for EMA9/21 momentum (close=125.78, EMA9=123.76, EMA21=123.20, RSI=75.2, prev=123.27)",
-      "fields": {
-        "symbol": "NVDA",
-        "reason": "Waiting for EMA9/21 momentum (close=125.78, EMA9=123.76, EMA21=123.20, RSI=75.2, prev=123.27)"
-      }
     }
   ],
   "ai_engine": {
@@ -7017,193 +7043,88 @@
       "max_multiplier": 1.5
     },
     "stats": {
-      "approvals": 312,
+      "approvals": 364,
       "vetoes": 0,
-      "total_evaluated": 312
+      "total_evaluated": 364
     },
     "recent_decisions": [
       {
-        "timestamp": "2026-12-17T05:12:51.787139+00:00",
+        "timestamp": "2026-12-17T05:15:02.714056+00:00",
         "symbol": "TQQQ",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.55,
-        "ml_probability": 0.4137,
+        "size_multiplier": 0.54,
+        "ml_probability": 0.4115,
         "sentiment_score": null,
-        "combined_score": 0.4137,
+        "combined_score": 0.4115,
         "llm_provider": "no_news",
         "llm_model": "none",
         "headlines_count": 0,
-        "reason": "AI SIZED (0.55x size) | ML=41.4%, News=no_news, Combined=41.4%",
+        "reason": "AI SIZED (0.54x size) | ML=41.2%, News=no_news, Combined=41.1%",
         "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       },
       {
-        "timestamp": "2026-12-17T05:12:51.769729+00:00",
+        "timestamp": "2026-12-17T05:15:02.697051+00:00",
         "symbol": "QQQ",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.76,
-        "ml_probability": 0.4651,
+        "size_multiplier": 0.8,
+        "ml_probability": 0.486,
         "sentiment_score": 0.0,
-        "combined_score": 0.4773,
+        "combined_score": 0.4909,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.76x size) | ML=46.5%, News=+0.00 (lexicon_fallback), Combined=47.7%",
+        "reason": "AI SIZED (0.80x size) | ML=48.6%, News=+0.00 (lexicon_fallback), Combined=49.1%",
         "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
       },
       {
-        "timestamp": "2026-12-17T05:12:51.752220+00:00",
+        "timestamp": "2026-12-17T05:15:02.680065+00:00",
         "symbol": "SPY",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.68,
-        "ml_probability": 0.4549,
+        "size_multiplier": 0.75,
+        "ml_probability": 0.4741,
         "sentiment_score": null,
-        "combined_score": 0.4549,
+        "combined_score": 0.4741,
         "llm_provider": "no_news",
         "llm_model": "none",
         "headlines_count": 0,
-        "reason": "AI SIZED (0.68x size) | ML=45.5%, News=no_news, Combined=45.5%",
+        "reason": "AI SIZED (0.75x size) | ML=47.4%, News=no_news, Combined=47.4%",
         "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       },
       {
-        "timestamp": "2026-12-17T05:12:51.734902+00:00",
-        "symbol": "INTC",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.57,
-        "ml_probability": 0.4134,
-        "sentiment_score": -0.133,
-        "combined_score": 0.4204,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.57x size) | ML=41.3%, News=-0.13 (lexicon_fallback), Combined=42.0%",
-        "news_summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
-      },
-      {
-        "timestamp": "2026-12-17T05:12:51.717893+00:00",
-        "symbol": "RKLB",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.5,
-        "ml_probability": 0.519,
-        "sentiment_score": -0.45,
-        "combined_score": 0.4336,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=51.9%, News=-0.45 (lexicon_fallback), Combined=43.4%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
-      },
-      {
-        "timestamp": "2026-12-17T05:12:51.700228+00:00",
-        "symbol": "MARA",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.5,
-        "ml_probability": 0.399,
-        "sentiment_score": -0.25,
-        "combined_score": 0.3906,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=39.9%, News=-0.25 (lexicon_fallback), Combined=39.1%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
-      },
-      {
-        "timestamp": "2026-12-17T05:12:51.681695+00:00",
-        "symbol": "MU",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.79,
-        "ml_probability": 0.4234,
-        "sentiment_score": 0.217,
-        "combined_score": 0.4882,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.79x size) | ML=42.3%, News=+0.22 (lexicon_fallback), Combined=48.8%",
-        "news_summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
-      },
-      {
-        "timestamp": "2026-12-17T05:12:34.645585+00:00",
-        "symbol": "TQQQ",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.57,
-        "ml_probability": 0.4196,
-        "sentiment_score": null,
-        "combined_score": 0.4196,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.57x size) | ML=42.0%, News=no_news, Combined=42.0%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-17T05:12:34.628013+00:00",
-        "symbol": "QQQ",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.78,
-        "ml_probability": 0.474,
-        "sentiment_score": 0.0,
-        "combined_score": 0.4831,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.78x size) | ML=47.4%, News=+0.00 (lexicon_fallback), Combined=48.3%",
-        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      },
-      {
-        "timestamp": "2026-12-17T05:12:34.610435+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.7,
-        "ml_probability": 0.4611,
-        "sentiment_score": null,
-        "combined_score": 0.4611,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.70x size) | ML=46.1%, News=no_news, Combined=46.1%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-17T05:12:34.593205+00:00",
+        "timestamp": "2026-12-17T05:15:02.662806+00:00",
         "symbol": "INTC",
         "approved": true,
         "verdict": "APPROVED",
         "size_multiplier": 0.59,
-        "ml_probability": 0.4231,
+        "ml_probability": 0.4217,
         "sentiment_score": -0.133,
-        "combined_score": 0.4268,
+        "combined_score": 0.4258,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.59x size) | ML=42.3%, News=-0.13 (lexicon_fallback), Combined=42.7%",
+        "reason": "AI SIZED (0.59x size) | ML=42.2%, News=-0.13 (lexicon_fallback), Combined=42.6%",
         "news_summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
       },
       {
-        "timestamp": "2026-12-17T05:12:34.576283+00:00",
+        "timestamp": "2026-12-17T05:15:02.646167+00:00",
         "symbol": "RKLB",
         "approved": true,
         "verdict": "APPROVED",
         "size_multiplier": 0.5,
-        "ml_probability": 0.525,
+        "ml_probability": 0.5123,
         "sentiment_score": -0.45,
-        "combined_score": 0.4375,
+        "combined_score": 0.4293,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=52.5%, News=-0.45 (lexicon_fallback), Combined=43.8%",
+        "reason": "AI SIZED (0.50x size) | ML=51.2%, News=-0.45 (lexicon_fallback), Combined=42.9%",
         "news_summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
       },
       {
-        "timestamp": "2026-12-17T05:12:34.558516+00:00",
+        "timestamp": "2026-12-17T05:15:02.628720+00:00",
         "symbol": "MARA",
         "approved": true,
         "verdict": "APPROVED",
@@ -7218,97 +7139,202 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
       },
       {
-        "timestamp": "2026-12-17T05:12:34.540171+00:00",
+        "timestamp": "2026-12-17T05:15:02.610330+00:00",
         "symbol": "MU",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.8,
-        "ml_probability": 0.4243,
+        "size_multiplier": 0.83,
+        "ml_probability": 0.4383,
         "sentiment_score": 0.217,
-        "combined_score": 0.4888,
+        "combined_score": 0.4979,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.80x size) | ML=42.4%, News=+0.22 (lexicon_fallback), Combined=48.9%",
+        "reason": "AI SIZED (0.83x size) | ML=43.8%, News=+0.22 (lexicon_fallback), Combined=49.8%",
         "news_summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
       },
       {
-        "timestamp": "2026-12-17T05:12:17.628449+00:00",
+        "timestamp": "2026-12-17T05:14:45.716072+00:00",
         "symbol": "TQQQ",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.55,
-        "ml_probability": 0.4136,
+        "size_multiplier": 0.54,
+        "ml_probability": 0.4116,
         "sentiment_score": null,
-        "combined_score": 0.4136,
+        "combined_score": 0.4116,
         "llm_provider": "no_news",
         "llm_model": "none",
         "headlines_count": 0,
-        "reason": "AI SIZED (0.55x size) | ML=41.4%, News=no_news, Combined=41.4%",
+        "reason": "AI SIZED (0.54x size) | ML=41.2%, News=no_news, Combined=41.2%",
         "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       },
       {
-        "timestamp": "2026-12-17T05:12:17.611171+00:00",
+        "timestamp": "2026-12-17T05:14:45.698779+00:00",
         "symbol": "QQQ",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.76,
-        "ml_probability": 0.4651,
+        "size_multiplier": 0.79,
+        "ml_probability": 0.4814,
         "sentiment_score": 0.0,
-        "combined_score": 0.4773,
+        "combined_score": 0.4879,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.76x size) | ML=46.5%, News=+0.00 (lexicon_fallback), Combined=47.7%",
+        "reason": "AI SIZED (0.79x size) | ML=48.1%, News=+0.00 (lexicon_fallback), Combined=48.8%",
         "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
       },
       {
-        "timestamp": "2026-12-17T05:12:17.593768+00:00",
+        "timestamp": "2026-12-17T05:14:45.681525+00:00",
         "symbol": "SPY",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.68,
-        "ml_probability": 0.4548,
+        "size_multiplier": 0.75,
+        "ml_probability": 0.4748,
         "sentiment_score": null,
-        "combined_score": 0.4548,
+        "combined_score": 0.4748,
         "llm_provider": "no_news",
         "llm_model": "none",
         "headlines_count": 0,
-        "reason": "AI SIZED (0.68x size) | ML=45.5%, News=no_news, Combined=45.5%",
+        "reason": "AI SIZED (0.75x size) | ML=47.5%, News=no_news, Combined=47.5%",
         "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       },
       {
-        "timestamp": "2026-12-17T05:12:17.541672+00:00",
+        "timestamp": "2026-12-17T05:14:45.664445+00:00",
         "symbol": "INTC",
         "approved": true,
         "verdict": "APPROVED",
-        "size_multiplier": 0.57,
-        "ml_probability": 0.4134,
+        "size_multiplier": 0.59,
+        "ml_probability": 0.4218,
         "sentiment_score": -0.133,
-        "combined_score": 0.4204,
+        "combined_score": 0.4259,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.57x size) | ML=41.3%, News=-0.13 (lexicon_fallback), Combined=42.0%",
+        "reason": "AI SIZED (0.59x size) | ML=42.2%, News=-0.13 (lexicon_fallback), Combined=42.6%",
         "news_summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
       },
       {
-        "timestamp": "2026-12-17T05:12:17.524472+00:00",
+        "timestamp": "2026-12-17T05:14:45.647683+00:00",
         "symbol": "RKLB",
         "approved": true,
         "verdict": "APPROVED",
         "size_multiplier": 0.5,
-        "ml_probability": 0.5189,
+        "ml_probability": 0.5238,
         "sentiment_score": -0.45,
-        "combined_score": 0.4336,
+        "combined_score": 0.4367,
         "llm_provider": "lexicon_fallback",
         "llm_model": "financial-lexicon-v1",
         "headlines_count": 5,
-        "reason": "AI SIZED (0.50x size) | ML=51.9%, News=-0.45 (lexicon_fallback), Combined=43.4%",
+        "reason": "AI SIZED (0.50x size) | ML=52.4%, News=-0.45 (lexicon_fallback), Combined=43.7%",
         "news_summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
       },
       {
-        "timestamp": "2026-12-17T05:12:17.506888+00:00",
+        "timestamp": "2026-12-17T05:14:45.630105+00:00",
+        "symbol": "MARA",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.5,
+        "ml_probability": 0.399,
+        "sentiment_score": -0.25,
+        "combined_score": 0.3906,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.50x size) | ML=39.9%, News=-0.25 (lexicon_fallback), Combined=39.1%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.25): KeyBanc Initiates Coverage of MARA Holdings with Underweight Rating"
+      },
+      {
+        "timestamp": "2026-12-17T05:14:45.611264+00:00",
+        "symbol": "MU",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.83,
+        "ml_probability": 0.4384,
+        "sentiment_score": 0.217,
+        "combined_score": 0.4979,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.83x size) | ML=43.8%, News=+0.22 (lexicon_fallback), Combined=49.8%",
+        "news_summary": "Local news lexicon (5 headlines, bullish +0.22): Micron Commits $90 Million to Accelerate Boise Roadway Projects"
+      },
+      {
+        "timestamp": "2026-12-17T05:14:23.570939+00:00",
+        "symbol": "TQQQ",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.59,
+        "ml_probability": 0.4272,
+        "sentiment_score": null,
+        "combined_score": 0.4272,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.59x size) | ML=42.7%, News=no_news, Combined=42.7%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-17T05:14:23.553513+00:00",
+        "symbol": "QQQ",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.78,
+        "ml_probability": 0.4771,
+        "sentiment_score": 0.0,
+        "combined_score": 0.4851,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.78x size) | ML=47.7%, News=+0.00 (lexicon_fallback), Combined=48.5%",
+        "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+      },
+      {
+        "timestamp": "2026-12-17T05:14:23.536092+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.75,
+        "ml_probability": 0.4742,
+        "sentiment_score": null,
+        "combined_score": 0.4742,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.75x size) | ML=47.4%, News=no_news, Combined=47.4%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-17T05:14:23.518793+00:00",
+        "symbol": "INTC",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.59,
+        "ml_probability": 0.422,
+        "sentiment_score": -0.133,
+        "combined_score": 0.426,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.59x size) | ML=42.2%, News=-0.13 (lexicon_fallback), Combined=42.6%",
+        "news_summary": "Local news lexicon (5 headlines, neutral -0.13): Intel Selects Bechtel to Complete Fab 62 Facility in Arizona"
+      },
+      {
+        "timestamp": "2026-12-17T05:14:23.501883+00:00",
+        "symbol": "RKLB",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.5,
+        "ml_probability": 0.5239,
+        "sentiment_score": -0.45,
+        "combined_score": 0.4368,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.50x size) | ML=52.4%, News=-0.45 (lexicon_fallback), Combined=43.7%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.45): Rocket Lab Receives FCC Approval for Acquisition of Iridium Communicat"
+      },
+      {
+        "timestamp": "2026-12-17T05:14:23.484264+00:00",
         "symbol": "MARA",
         "approved": true,
         "verdict": "APPROVED",
