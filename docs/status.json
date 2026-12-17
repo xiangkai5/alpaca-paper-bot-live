@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:41:52Z",
+  "updated_at": "2026-12-17T00:44:01Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,15 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-17T00:41:53Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-17T00:39:47Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -6237,19 +6246,6 @@
         "closed_trades": "27",
         "win_rate": "7.4%",
         "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T22:40:58Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=20 \u00b7 date=2026-12-16 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "20",
-        "date": "2026-12-16",
-        "session": "AFTER_HOURS"
       }
     }
   ],
