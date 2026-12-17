@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:35:23Z",
+  "updated_at": "2026-12-17T00:37:35Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,24 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-17T00:35:41Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (OLB,AMOD,NVDA,SOXL,BZAI,LIDR,ANT,CSAI,SOXS,SPCX,SNDK,INTC)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-17T00:35:25Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-17T00:33:13Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -6228,30 +6246,6 @@
         "closed_trades": "27",
         "win_rate": "7.4%",
         "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T22:35:11Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SNDK",
-      "summary": "In uptrend (>EMA100 89.52) \u2014 waiting for dip (<=BB_low 91.66 & RSI<42) or momentum impulse (EMA9=92.47/EMA21=92.05, RSI=67.3, prev=92.82)",
-      "fields": {
-        "symbol": "SNDK",
-        "reason": "In uptrend (>EMA100 89.52) \u2014 waiting for dip (<=BB_low 91.66 & RSI<42) or momentum impulse (EMA9=92.47/EMA21=92.05, RSI=67.3, prev=92.82)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T22:35:11Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SPCX",
-      "summary": "Entry rejected: below EMA(100) trend filter (147.13 <= 147.77)",
-      "fields": {
-        "symbol": "SPCX",
-        "reason": "Entry rejected: below EMA(100) trend filter (147.13 <= 147.77)"
       }
     }
   ],
