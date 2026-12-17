@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:02:52Z",
+  "updated_at": "2026-12-17T00:04:57Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,15 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-17T00:02:53Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-17T00:01:16Z",
       "level": "INFO",
       "category": "PNL",
@@ -6242,18 +6251,6 @@
       "fields": {
         "symbol": "MARA",
         "reason": "In uptrend (>EMA100 4.27) \u2014 waiting for dip (<=BB_low 4.26 & RSI<42) or momentum impulse (EMA9=4.33/EMA21=4.31, RSI=56.7, prev=4.34)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T22:35:11Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "REJECTED_RISK",
-      "symbol": "SOFI",
-      "summary": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76",
-      "fields": {
-        "symbol": "SOFI",
-        "reason": "Daily loss circuit breaker triggered: loss $80.22 (8.02%) >= 8.00% of capital base $999.76"
       }
     }
   ],
