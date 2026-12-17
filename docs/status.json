@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:11:32Z",
+  "updated_at": "2026-12-17T00:13:38Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,28 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-17T00:13:37Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=320 \u00b7 date=2026-12-16 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "320",
+        "date": "2026-12-16",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T00:11:33Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-17T00:09:22Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -6224,30 +6246,6 @@
       "fields": {
         "symbol": "QQQ",
         "reason": "In uptrend (>EMA100 636.41) \u2014 waiting for dip (<=BB_low 638.60 & RSI<42) or momentum impulse (EMA9=639.71/EMA21=639.60, RSI=53.8, prev=640.00)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T22:35:11Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SPY",
-      "summary": "In uptrend (>EMA100 694.92) \u2014 waiting for dip (<=BB_low 696.13 & RSI<42) or momentum impulse (EMA9=696.93/EMA21=696.85, RSI=47.1, prev=696.11)",
-      "fields": {
-        "symbol": "SPY",
-        "reason": "In uptrend (>EMA100 694.92) \u2014 waiting for dip (<=BB_low 696.13 & RSI<42) or momentum impulse (EMA9=696.93/EMA21=696.85, RSI=47.1, prev=696.11)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T22:35:11Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SMCI",
-      "summary": "In uptrend (>EMA100 22.39) \u2014 waiting for dip (<=BB_low 22.89 & RSI<42) or momentum impulse (EMA9=23.07/EMA21=22.99, RSI=57.3, prev=23.11)",
-      "fields": {
-        "symbol": "SMCI",
-        "reason": "In uptrend (>EMA100 22.39) \u2014 waiting for dip (<=BB_low 22.89 & RSI<42) or momentum impulse (EMA9=23.07/EMA21=22.99, RSI=57.3, prev=23.11)"
       }
     }
   ],
