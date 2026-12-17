@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:18:57Z",
+  "updated_at": "2026-12-17T21:21:08Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7,13 +7,13 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 29,
   "account": {
-    "equity": 901.27,
+    "equity": 902.28,
     "starting_daily_equity": 911.48,
     "cash": 28.32,
     "buying_power": 28.32,
-    "daily_pnl": -10.21,
-    "daily_pnl_pct": -1.12,
-    "unrealized_pnl": 2.32,
+    "daily_pnl": -9.2,
+    "daily_pnl_pct": -1.01,
+    "unrealized_pnl": 2.27,
     "realized_pnl": -46.66,
     "circuit_breaker_triggered": false,
     "max_concurrent_positions": 6
@@ -44,27 +44,27 @@
     "summary": {
       "today_date": "2026-12-17",
       "today_realized_pnl": -19.7,
-      "today_unrealized_pnl": 2.32,
-      "today_total_pnl": -17.38,
+      "today_unrealized_pnl": 2.27,
+      "today_total_pnl": -17.43,
       "today_trades": 30,
       "today_wins": 3,
       "today_losses": 11,
       "mtd_key": "2026-12",
       "mtd_label": "Dec 2026",
       "mtd_realized_pnl": -46.66,
-      "mtd_total_pnl": -44.34,
+      "mtd_total_pnl": -44.39,
       "mtd_trades": 57,
       "mtd_wins": 5,
       "mtd_losses": 18,
       "ytd_key": "2026",
       "ytd_realized_pnl": -46.66,
-      "ytd_total_pnl": -44.34,
+      "ytd_total_pnl": -44.39,
       "ytd_trades": 57,
       "ytd_wins": 5,
       "ytd_losses": 18,
       "all_time_realized_pnl": -46.66,
-      "all_time_total_pnl": -44.34,
-      "open_unrealized_pnl": 2.32,
+      "all_time_total_pnl": -44.39,
+      "open_unrealized_pnl": 2.27,
       "closed_trades": 57,
       "wins": 5,
       "losses": 18,
@@ -117,16 +117,16 @@
         "losses": 11,
         "win_rate_pct": 10.0,
         "realized_pnl": -19.7,
-        "unrealized_pnl": 2.32,
-        "total_pnl": -17.38,
+        "unrealized_pnl": 2.27,
+        "total_pnl": -17.43,
         "cumulative_realized_pnl": -46.66,
         "notional": 5635.93,
         "best_trade_pnl": 2.5,
         "worst_trade_pnl": -8.79,
         "is_current": true,
         "starting_equity": 911.48,
-        "ending_equity": 901.27,
-        "equity_change": -10.21
+        "ending_equity": 902.28,
+        "equity_change": -9.2
       }
     ],
     "weekly": [
@@ -138,8 +138,8 @@
         "losses": 18,
         "win_rate_pct": 8.8,
         "realized_pnl": -46.66,
-        "unrealized_pnl": 2.32,
-        "total_pnl": -44.34,
+        "unrealized_pnl": 2.27,
+        "total_pnl": -44.39,
         "cumulative_realized_pnl": -46.66,
         "notional": 10318.65,
         "best_trade_pnl": 2.5,
@@ -156,8 +156,8 @@
         "losses": 18,
         "win_rate_pct": 8.8,
         "realized_pnl": -46.66,
-        "unrealized_pnl": 2.32,
-        "total_pnl": -44.34,
+        "unrealized_pnl": 2.27,
+        "total_pnl": -44.39,
         "cumulative_realized_pnl": -46.66,
         "notional": 10318.65,
         "best_trade_pnl": 2.5,
@@ -174,8 +174,8 @@
         "losses": 18,
         "win_rate_pct": 8.8,
         "realized_pnl": -46.66,
-        "unrealized_pnl": 2.32,
-        "total_pnl": -44.34,
+        "unrealized_pnl": 2.27,
+        "total_pnl": -44.39,
         "cumulative_realized_pnl": -46.66,
         "notional": 10318.65,
         "best_trade_pnl": 2.5,
@@ -289,24 +289,6 @@
         "avg_entry_price": 12.02,
         "avg_exit_price": 12.02,
         "notional_traded": 612.93,
-        "best_trade_pnl": 0.0,
-        "worst_trade_pnl": 0.0
-      },
-      {
-        "symbol": "NVD",
-        "closed_trades": 2,
-        "wins": 0,
-        "losses": 0,
-        "win_rate_pct": 0.0,
-        "realized_pnl": 0.0,
-        "open_qty": 2.0,
-        "open_entry_price": 5.06,
-        "open_current_price": 5.07,
-        "unrealized_pnl": 0.01,
-        "net_pnl": 0.01,
-        "avg_entry_price": 6.95,
-        "avg_exit_price": 6.95,
-        "notional_traded": 468.17,
         "best_trade_pnl": 0.0,
         "worst_trade_pnl": 0.0
       },
@@ -469,6 +451,24 @@
         "avg_entry_price": 25.01,
         "avg_exit_price": 25.01,
         "notional_traded": 275.11,
+        "best_trade_pnl": 0.0,
+        "worst_trade_pnl": 0.0
+      },
+      {
+        "symbol": "NVD",
+        "closed_trades": 2,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": 0.0,
+        "realized_pnl": 0.0,
+        "open_qty": 2.0,
+        "open_entry_price": 5.06,
+        "open_current_price": 5.04,
+        "unrealized_pnl": -0.04,
+        "net_pnl": -0.04,
+        "avg_entry_price": 6.95,
+        "avg_exit_price": 6.95,
+        "notional_traded": 468.17,
         "best_trade_pnl": 0.0,
         "worst_trade_pnl": 0.0
       },
@@ -1326,7 +1326,7 @@
       "unrealized_pnl": 0.9,
       "unrealized_pnl_pct": 0.32,
       "entry_time": "2026-12-17T21:14:35.091221+00:00",
-      "hold_duration": "4m"
+      "hold_duration": "6m"
     },
     {
       "symbol": "HIMS",
@@ -1341,7 +1341,7 @@
       "unrealized_pnl": 0.01,
       "unrealized_pnl_pct": 0.08,
       "entry_time": "2026-12-17T19:39:48.169796+00:00",
-      "hold_duration": "1h 39m"
+      "hold_duration": "1h 41m"
     },
     {
       "symbol": "IONQ",
@@ -1356,22 +1356,22 @@
       "unrealized_pnl": 0.9,
       "unrealized_pnl_pct": 0.3,
       "entry_time": "2026-12-17T20:56:34.919561+00:00",
-      "hold_duration": "22m"
+      "hold_duration": "24m"
     },
     {
       "symbol": "NVD",
       "qty": 2.0,
       "entry_price": 5.06,
-      "current_price": 5.07,
-      "price_move": 0.01,
+      "current_price": 5.04,
+      "price_move": -0.02,
       "cost_basis": 10.12,
-      "market_value": 10.13,
+      "market_value": 10.08,
       "stop_loss": 5.0,
       "take_profit": 5.19,
-      "unrealized_pnl": 0.01,
-      "unrealized_pnl_pct": 0.1,
+      "unrealized_pnl": -0.04,
+      "unrealized_pnl_pct": -0.4,
       "entry_time": "2026-12-17T21:11:07.070757+00:00",
-      "hold_duration": "7m"
+      "hold_duration": "10m"
     },
     {
       "symbol": "RKLB",
@@ -1386,7 +1386,7 @@
       "unrealized_pnl": 0.5,
       "unrealized_pnl_pct": 0.18,
       "entry_time": "2026-12-17T20:56:35.008150+00:00",
-      "hold_duration": "22m"
+      "hold_duration": "24m"
     }
   ],
   "open_orders": [
@@ -1440,7 +1440,7 @@
       "Reason": "[AFTER_HOURS] [PURE MOMENTUM] EMA9/21 breakout: close=92.90 > prev=92.62, EMA9=92.75 > EMA21=92.64, RSI=58.0 | Approved 3 sh @ $92.90 | SL=$92.54, TP=$93.86 | Risk=$1.08 (0.12%, AI=0.54x), Alloc=$278.70 (30.86%) | AI SIZED (0.54x size) | ML=43.3%, News=-0.25 (lexicon_fallback), Combined=41.3%",
       "Notional ($)": "277.80",
       "Price Move ($)": "+0.30",
-      "Hold Duration": "4m",
+      "Hold Duration": "6m",
       "Session": "AFTER_HOURS",
       "tx_number": 183
     },
@@ -1472,19 +1472,19 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "5.06",
-      "Current Price": "5.07",
+      "Current Price": "5.04",
       "Exit Price": "",
       "Stop Loss": "5.00",
       "Take Profit": "5.19",
-      "Profit/Loss ($)": "+0.01",
-      "Profit/Loss (%)": "+0.10%",
+      "Profit/Loss ($)": "-0.04",
+      "Profit/Loss (%)": "-0.40%",
       "Cumulative P&L ($)": "-37.87",
       "Status": "OPEN",
       "Order ID": "33113993-6fc",
       "Reason": "[AFTER_HOURS] [PURE MOMENTUM] EMA9/21 breakout: close=5.05 > prev=4.99, EMA9=5.00 > EMA21=5.00, RSI=59.4 | Approved 2 sh @ $5.05 | SL=$5.00, TP=$5.19 | Risk=$0.11 (0.01%, AI=0.94x), Alloc=$10.11 (1.12%) | AI SIZED (0.94x size) | ML=43.2%, News=+0.43 (lexicon_fallback), Combined=53.2%",
       "Notional ($)": "10.12",
-      "Price Move ($)": "+0.01",
-      "Hold Duration": "7m",
+      "Price Move ($)": "-0.02",
+      "Hold Duration": "10m",
       "Session": "AFTER_HOURS",
       "tx_number": 181
     },
@@ -1638,7 +1638,7 @@
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=56.73 > prev=56.36, EMA9=56.38 > EMA21=56.12, RSI=70.8 | Approved 5 sh @ $56.73 | SL=$56.40, TP=$57.60 | Risk=$1.63 (0.18%, AI=0.50x), Alloc=$283.62 (30.83%) | AI SIZED (0.50x size) | ML=43.9%, News=-0.43 (lexicon_fallback), Combined=38.4%",
       "Notional ($)": "283.25",
       "Price Move ($)": "+0.10",
-      "Hold Duration": "22m",
+      "Hold Duration": "24m",
       "Session": "REGULAR",
       "tx_number": 174
     },
@@ -1660,7 +1660,7 @@
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=32.99 > prev=32.84, EMA9=32.88 > EMA21=32.67, RSI=67.1 | Approved 9 sh @ $32.99 | SL=$32.76, TP=$33.63 | Risk=$2.11 (0.23%, AI=0.74x), Alloc=$296.95 (32.28%) | AI SIZED (0.74x size) | ML=43.6%, News=+0.08 (lexicon_fallback), Combined=47.3%",
       "Notional ($)": "297.00",
       "Price Move ($)": "+0.10",
-      "Hold Duration": "22m",
+      "Hold Duration": "24m",
       "Session": "REGULAR",
       "tx_number": 173
     },
@@ -2144,7 +2144,7 @@
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=13.01 > prev=12.99, EMA9=13.00 > EMA21=12.98, RSI=55.6 | Approved 1 sh @ $13.01 | SL=$12.94, TP=$13.19 | Risk=$0.07 (0.01%, AI=0.50x), Alloc=$13.01 (1.41%) | AI SIZED (0.50x size) | ML=41.6%, News=-0.42 (lexicon_fallback), Combined=37.2%",
       "Notional ($)": "13.00",
       "Price Move ($)": "+0.01",
-      "Hold Duration": "1h 39m",
+      "Hold Duration": "1h 41m",
       "Session": "REGULAR",
       "tx_number": 151
     },
@@ -2352,7 +2352,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "29.93",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -2374,7 +2374,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2440,7 +2440,7 @@
       "Action": "SELL",
       "Qty": "4",
       "Entry Price": "30.11",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "29.94",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2462,7 +2462,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -2550,7 +2550,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2616,7 +2616,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -2638,7 +2638,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2660,7 +2660,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -2682,7 +2682,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2748,7 +2748,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -2770,7 +2770,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "30.11",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -2836,7 +2836,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "123.27",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2858,7 +2858,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "30.20",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "30.06",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2924,7 +2924,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.20",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -2946,7 +2946,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "123.27",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -3430,7 +3430,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.79",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.26",
@@ -3474,7 +3474,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.79",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.52",
       "Take Profit": "31.24",
@@ -3562,7 +3562,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.26",
@@ -3606,7 +3606,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.53",
       "Take Profit": "31.23",
@@ -3628,7 +3628,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.52",
       "Take Profit": "31.22",
@@ -3672,7 +3672,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.50",
       "Take Profit": "31.18",
@@ -3826,7 +3826,7 @@
       "Action": "SELL",
       "Qty": "44",
       "Entry Price": "7.07",
-      "Current Price": "5.07",
+      "Current Price": "5.04",
       "Exit Price": "7.07",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3848,7 +3848,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.20",
@@ -3870,7 +3870,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.63",
       "Take Profit": "31.27",
@@ -3892,7 +3892,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.64",
       "Take Profit": "31.26",
@@ -3914,7 +3914,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.59",
       "Take Profit": "31.27",
@@ -3936,7 +3936,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.56",
       "Take Profit": "31.24",
@@ -3980,7 +3980,7 @@
       "Action": "BUY",
       "Qty": "44",
       "Entry Price": "7.07",
-      "Current Price": "5.07",
+      "Current Price": "5.04",
       "Exit Price": "",
       "Stop Loss": "6.96",
       "Take Profit": "7.27",
@@ -4222,7 +4222,7 @@
       "Action": "BUY",
       "Qty": "3",
       "Entry Price": "28.91",
-      "Current Price": "27.30",
+      "Current Price": "27.29",
       "Exit Price": "",
       "Stop Loss": "28.78",
       "Take Profit": "29.15",
@@ -4464,7 +4464,7 @@
       "Action": "SELL",
       "Qty": "23",
       "Entry Price": "6.83",
-      "Current Price": "5.07",
+      "Current Price": "5.04",
       "Exit Price": "6.83",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4508,7 +4508,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "49.36",
-      "Current Price": "41.84",
+      "Current Price": "41.77",
       "Exit Price": "",
       "Stop Loss": "48.60",
       "Take Profit": "50.86",
@@ -4640,7 +4640,7 @@
       "Action": "BUY",
       "Qty": "49",
       "Entry Price": "6.83",
-      "Current Price": "5.07",
+      "Current Price": "5.04",
       "Exit Price": "",
       "Stop Loss": "6.71",
       "Take Profit": "7.05",
@@ -4750,7 +4750,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "121.83",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "",
       "Stop Loss": "120.54",
       "Take Profit": "124.39",
@@ -4860,7 +4860,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "122.97",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "122.97",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4948,7 +4948,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "31.08",
-      "Current Price": "28.54",
+      "Current Price": "28.51",
       "Exit Price": "",
       "Stop Loss": "30.89",
       "Take Profit": "31.51",
@@ -5146,7 +5146,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "122.97",
-      "Current Price": "136.44",
+      "Current Price": "137.06",
       "Exit Price": "",
       "Stop Loss": "121.51",
       "Take Profit": "124.53",
@@ -5300,7 +5300,7 @@
       "Action": "SELL",
       "Qty": "6",
       "Entry Price": "50.35",
-      "Current Price": "34.01",
+      "Current Price": "33.76",
       "Exit Price": "47.28",
       "Stop Loss": "",
       "Take Profit": "",
@@ -5410,7 +5410,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "50.35",
-      "Current Price": "34.01",
+      "Current Price": "33.76",
       "Exit Price": "",
       "Stop Loss": "53.00",
       "Take Profit": "55.70",
@@ -5450,34 +5450,6 @@
     }
   ],
   "equity_history": [
-    {
-      "t": "2026-12-17T18:31:46Z",
-      "equity": 926.76
-    },
-    {
-      "t": "2026-12-17T18:32:05Z",
-      "equity": 926.51
-    },
-    {
-      "t": "2026-12-17T18:32:22Z",
-      "equity": 926.88
-    },
-    {
-      "t": "2026-12-17T18:32:45Z",
-      "equity": 927.39
-    },
-    {
-      "t": "2026-12-17T18:33:02Z",
-      "equity": 927.03
-    },
-    {
-      "t": "2026-12-17T18:33:20Z",
-      "equity": 927.28
-    },
-    {
-      "t": "2026-12-17T18:33:37Z",
-      "equity": 927.08
-    },
     {
       "t": "2026-12-17T18:34:00Z",
       "equity": 927.18
@@ -7449,11 +7421,39 @@
     {
       "t": "2026-12-17T21:18:57Z",
       "equity": 901.27
+    },
+    {
+      "t": "2026-12-17T21:19:16Z",
+      "equity": 901.58
+    },
+    {
+      "t": "2026-12-17T21:19:33Z",
+      "equity": 902.02
+    },
+    {
+      "t": "2026-12-17T21:19:55Z",
+      "equity": 901.79
+    },
+    {
+      "t": "2026-12-17T21:20:12Z",
+      "equity": 901.56
+    },
+    {
+      "t": "2026-12-17T21:20:28Z",
+      "equity": 901.38
+    },
+    {
+      "t": "2026-12-17T21:20:45Z",
+      "equity": 901.81
+    },
+    {
+      "t": "2026-12-17T21:21:08Z",
+      "equity": 902.28
     }
   ],
   "audit_events": [
     {
-      "timestamp": "2026-12-17T21:18:56Z",
+      "timestamp": "2026-12-17T21:21:07Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7472,171 +7472,19 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:18:56Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:18:56Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:18:56Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:18:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:18:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:18:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:18:39Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:18:17Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:18:17Z",
+      "timestamp": "2026-12-17T21:21:07Z",
       "level": "INFO",
       "category": "STRATEGY",
       "event_type": "REJECTED_STRATEGY",
       "symbol": "SXTC",
-      "summary": "Waiting for EMA9/21 momentum (close=0.02, EMA9=0.03, EMA21=0.03, RSI=44.5, prev=0.03)",
+      "summary": "Waiting for EMA9/21 momentum (close=0.02, EMA9=0.03, EMA21=0.03, RSI=44.5, prev=0.02)",
       "fields": {
         "symbol": "SXTC",
-        "reason": "Waiting for EMA9/21 momentum (close=0.02, EMA9=0.03, EMA21=0.03, RSI=44.5, prev=0.03)"
+        "reason": "Waiting for EMA9/21 momentum (close=0.02, EMA9=0.03, EMA21=0.03, RSI=44.5, prev=0.02)"
       }
     },
     {
-      "timestamp": "2026-12-17T21:18:17Z",
+      "timestamp": "2026-12-17T21:21:07Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7655,7 +7503,7 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:18:17Z",
+      "timestamp": "2026-12-17T21:21:07Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7674,7 +7522,7 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:18:17Z",
+      "timestamp": "2026-12-17T21:21:07Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7693,7 +7541,7 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:18:00Z",
+      "timestamp": "2026-12-17T21:20:45Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7712,7 +7560,7 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:18:00Z",
+      "timestamp": "2026-12-17T21:20:45Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7731,7 +7579,7 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:18:00Z",
+      "timestamp": "2026-12-17T21:20:45Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7750,7 +7598,7 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:18:00Z",
+      "timestamp": "2026-12-17T21:20:45Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7769,7 +7617,7 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:17:43Z",
+      "timestamp": "2026-12-17T21:20:28Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7788,7 +7636,7 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:17:43Z",
+      "timestamp": "2026-12-17T21:20:28Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7807,7 +7655,7 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:17:43Z",
+      "timestamp": "2026-12-17T21:20:28Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7826,7 +7674,7 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:17:43Z",
+      "timestamp": "2026-12-17T21:20:28Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -7845,1053 +7693,19 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:17:26Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:17:26Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:17:26Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:17:26Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:17:05Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$902.98 \u00b7 day_pnl=-17.36 \u00b7 month_pnl=-44.32 \u00b7 year_pnl=-44.32 \u00b7 all_time_realized=-46.66",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$902.98",
-        "day_pnl": "-17.36",
-        "month_pnl": "-44.32",
-        "year_pnl": "-44.32",
-        "all_time_realized": "-46.66",
-        "open_unrealized": "+2.34",
-        "closed_trades": "57",
-        "win_rate": "8.8%",
-        "open_positions": "COIN(3@$92.60->$92.53 -0.21), HIMS(1@$13.00->$12.95 -0.05), IONQ(9@$33.00->$32.55 -4.03), NVD(2@$5.06->$5.08 +0.04), RKLB(5@$56.65->$56.20 -2.26)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:17:04Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:17:04Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:17:04Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:17:04Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:17:04Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=920 \u00b7 date=2026-12-17 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "920",
-        "date": "2026-12-17",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:48Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-17T21:16:46Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:46Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:45Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:45Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:28Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:28Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:28Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:28Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:11Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:11Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:11Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:16:11Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:49Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:49Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:49Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:49Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:32Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:32Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:32Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:32Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:15Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:15Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:15Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SDOW",
-      "summary": "Waiting for EMA9/21 momentum (close=28.56, EMA9=28.67, EMA21=28.71, RSI=32.6, prev=28.60)",
-      "fields": {
-        "symbol": "SDOW",
-        "reason": "Waiting for EMA9/21 momentum (close=28.56, EMA9=28.67, EMA21=28.71, RSI=32.6, prev=28.60)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:15Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "PSQ",
-      "summary": "Waiting for EMA9/21 momentum (close=27.30, EMA9=27.26, EMA21=27.28, RSI=52.3, prev=27.24)",
-      "fields": {
-        "symbol": "PSQ",
-        "reason": "Waiting for EMA9/21 momentum (close=27.30, EMA9=27.26, EMA21=27.28, RSI=52.3, prev=27.24)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:15Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SQQQ",
-      "summary": "Waiting for EMA9/21 momentum (close=41.83, EMA9=41.73, EMA21=41.77, RSI=50.5, prev=41.89)",
-      "fields": {
-        "symbol": "SQQQ",
-        "reason": "Waiting for EMA9/21 momentum (close=41.83, EMA9=41.73, EMA21=41.77, RSI=50.5, prev=41.89)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:15Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SOXL",
-      "summary": "Waiting for EMA9/21 momentum (close=43.30, EMA9=43.96, EMA21=44.16, RSI=39.2, prev=43.13)",
-      "fields": {
-        "symbol": "SOXL",
-        "reason": "Waiting for EMA9/21 momentum (close=43.30, EMA9=43.96, EMA21=44.16, RSI=39.2, prev=43.13)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:15Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:15Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:15:15Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "MU",
-      "summary": "Waiting for EMA9/21 momentum (close=825.29, EMA9=833.96, EMA21=837.78, RSI=41.7, prev=819.01)",
-      "fields": {
-        "symbol": "MU",
-        "reason": "Waiting for EMA9/21 momentum (close=825.29, EMA9=833.96, EMA21=837.78, RSI=41.7, prev=819.01)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:58Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:58Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:58Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:58Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:53Z",
-      "level": "INFO",
-      "category": "FILL",
-      "event_type": "FILL_CONFIRMED",
-      "symbol": "COIN",
-      "summary": "Entry order filled",
-      "fields": {
-        "order_id": "1dac3478-7e2e-4f90-b715-3752f48685df",
-        "symbol": "COIN",
-        "side": "buy",
-        "qty": "3.00",
-        "fill_price": "92.60",
-        "notional": "$277.80",
-        "profit_after_tx": "-46.66",
-        "session": "REGULAR",
-        "reason": "Entry order filled"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:37Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$903.06 \u00b7 day_pnl=-17.65 \u00b7 month_pnl=-44.61 \u00b7 year_pnl=-44.61 \u00b7 all_time_realized=-46.66",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$903.06",
-        "day_pnl": "-17.65",
-        "month_pnl": "-44.61",
-        "year_pnl": "-44.61",
-        "all_time_realized": "-46.66",
-        "open_unrealized": "+2.05",
-        "closed_trades": "57",
-        "win_rate": "8.8%",
-        "open_positions": "COIN(2@$92.60->$92.50 -0.19), HIMS(1@$13.00->$12.97 -0.03), IONQ(9@$33.00->$32.54 -4.14), NVD(2@$5.06->$5.08 +0.04), RKLB(5@$56.65->$56.19 -2.30)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:37Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-17T21:14:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:35Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SOXL",
-      "summary": "Waiting for EMA9/21 momentum (close=43.39, EMA9=44.18, EMA21=44.27, RSI=39.0, prev=43.82)",
-      "fields": {
-        "symbol": "SOXL",
-        "reason": "Waiting for EMA9/21 momentum (close=43.39, EMA9=44.18, EMA21=44.27, RSI=39.0, prev=43.82)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:35Z",
-      "level": "INFO",
-      "category": "ORDER",
-      "event_type": "ORDER_SUBMITTED",
-      "symbol": "COIN",
-      "summary": "[AFTER_HOURS] [PURE MOMENTUM] EMA9/21 breakout: close=92.90 > prev=92.62, EMA9=92.75 > EMA21=92.64, RSI=58.0",
-      "fields": {
-        "order_id": "1dac3478-7e2e-4f90-b715-3752f48685df",
-        "symbol": "COIN",
-        "side": "buy",
-        "qty": "3.00",
-        "entry_price": "92.90",
-        "notional": "$278.70",
-        "sl": "92.54",
-        "tp": "93.86",
-        "risk": "$1.08",
-        "rr": "2.67x",
-        "cum_pnl_before": "-46.66",
-        "session": "AFTER_HOURS",
-        "status": "pending_new",
-        "reason": "[AFTER_HOURS] [PURE MOMENTUM] EMA9/21 breakout: close=92.90 > prev=92.62, EMA9=92.75 > EMA21=92.64, RSI=58.0",
-        "SL": "$92.54, TP=$93.86",
-        "Risk": "$1.08 (0.12%, AI=0.54x), Alloc=$278.70 (30.86%)",
-        "ML": "43.3%, News=-0.25 (lexicon_fallback), Combined=41.3%"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:35Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Submitting EXTENDED-HOURS LIMIT BUY: COIN qty=3 limit=$93.09 (local SL=$92.54 TP=$93.86)",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-17T21:14:35Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "COIN",
-      "summary": "Local news lexicon (5 headlines, bearish -0.25): Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryp",
-      "fields": {
-        "symbol": "COIN",
-        "verdict": "APPROVED",
-        "size_mult": "0.54x",
-        "ml_prob": "43.3%",
-        "news_sent": "-0.25",
-        "combined": "41.3%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.25): Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryp"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:35Z",
+      "timestamp": "2026-12-17T21:20:28Z",
       "level": "INFO",
       "category": "STRATEGY",
       "event_type": "REJECTED_STRATEGY",
       "symbol": "NVDA",
-      "summary": "Waiting for EMA9/21 momentum (close=136.44, EMA9=137.48, EMA21=137.64, RSI=31.0, prev=137.25)",
+      "summary": "Waiting for EMA9/21 momentum (close=136.92, EMA9=137.37, EMA21=137.57, RSI=40.6, prev=136.44)",
       "fields": {
         "symbol": "NVDA",
-        "reason": "Waiting for EMA9/21 momentum (close=136.44, EMA9=137.48, EMA21=137.64, RSI=31.0, prev=137.25)"
+        "reason": "Waiting for EMA9/21 momentum (close=136.92, EMA9=137.37, EMA21=137.57, RSI=40.6, prev=136.44)"
       }
     },
     {
-      "timestamp": "2026-12-17T21:14:34Z",
-      "level": "INFO",
-      "category": "FILL",
-      "event_type": "FILL_CONFIRMED",
-      "symbol": "SOXL",
-      "summary": "Bracket Stop-Loss filled",
-      "fields": {
-        "order_id": "82e3dede-cec9-40ec-8abf-0121c04ad5ce",
-        "symbol": "SOXL",
-        "side": "sell",
-        "qty": "7.00",
-        "entry_price": "44.60",
-        "exit_price": "43.34",
-        "price_move": "-1.26",
-        "notional": "$312.20",
-        "proceeds": "$303.41",
-        "realized_pnl": "-8.79",
-        "pnl_pct": "-2.82%",
-        "profit_after_tx": "-46.66",
-        "hold": "8m",
-        "session": "REGULAR",
-        "day_pnl": "-8.44",
-        "month_pnl": "-64.17",
-        "year_pnl": "-64.17",
-        "reason": "Bracket Stop-Loss filled"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:18Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$903.21 \u00b7 day_pnl=-13.83 \u00b7 month_pnl=-40.79 \u00b7 year_pnl=-40.79 \u00b7 all_time_realized=-37.87",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$903.21",
-        "day_pnl": "-13.83",
-        "month_pnl": "-40.79",
-        "year_pnl": "-40.79",
-        "all_time_realized": "-37.87",
-        "open_unrealized": "-2.92",
-        "closed_trades": "56",
-        "win_rate": "8.9%",
-        "open_positions": "HIMS(1@$13.00->$12.97 -0.03), IONQ(9@$33.00->$32.54 -4.14), NVD(2@$5.06->$5.11 +0.10), RKLB(5@$56.65->$56.20 -2.25), SOXL(3@$44.60->$43.35 -3.75)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:18Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-17T21:14:16Z",
+      "timestamp": "2026-12-17T21:20:11Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -8910,7 +7724,19 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:14:16Z",
+      "timestamp": "2026-12-17T21:20:11Z",
+      "level": "INFO",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "OPTT",
+      "summary": "Waiting for EMA9/21 momentum (close=0.27, EMA9=0.26, EMA21=0.26, RSI=58.9, prev=0.26)",
+      "fields": {
+        "symbol": "OPTT",
+        "reason": "Waiting for EMA9/21 momentum (close=0.27, EMA9=0.26, EMA21=0.26, RSI=58.9, prev=0.26)"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T21:20:11Z",
       "level": "INFO",
       "category": "RISK",
       "event_type": "AI_DECISION",
@@ -8929,320 +7755,39 @@
       }
     },
     {
-      "timestamp": "2026-12-17T21:14:15Z",
+      "timestamp": "2026-12-17T21:20:11Z",
       "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SDOW",
+      "summary": "Waiting for EMA9/21 momentum (close=28.52, EMA9=28.66, EMA21=28.71, RSI=30.5, prev=28.60)",
       "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
+        "symbol": "SDOW",
+        "reason": "Waiting for EMA9/21 momentum (close=28.52, EMA9=28.66, EMA21=28.71, RSI=30.5, prev=28.60)"
       }
     },
     {
-      "timestamp": "2026-12-17T21:14:15Z",
+      "timestamp": "2026-12-17T21:20:11Z",
       "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "PSQ",
+      "summary": "Waiting for EMA9/21 momentum (close=27.30, EMA9=27.26, EMA21=27.28, RSI=51.7, prev=27.24)",
       "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+        "symbol": "PSQ",
+        "reason": "Waiting for EMA9/21 momentum (close=27.30, EMA9=27.26, EMA21=27.28, RSI=51.7, prev=27.24)"
       }
     },
     {
-      "timestamp": "2026-12-17T21:14:15Z",
+      "timestamp": "2026-12-17T21:20:11Z",
       "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "COIN",
-      "summary": "Local news lexicon (5 headlines, bearish -0.25): Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryp",
+      "category": "STRATEGY",
+      "event_type": "REJECTED_STRATEGY",
+      "symbol": "SQQQ",
+      "summary": "Waiting for EMA9/21 momentum (close=41.81, EMA9=41.75, EMA21=41.77, RSI=50.1, prev=41.81)",
       "fields": {
-        "symbol": "COIN",
-        "verdict": "APPROVED",
-        "size_mult": "0.54x",
-        "ml_prob": "43.3%",
-        "news_sent": "-0.25",
-        "combined": "41.3%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.25): Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryp"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:15Z",
-      "level": "INFO",
-      "category": "ORDER",
-      "event_type": "ORDER_SUBMITTED",
-      "symbol": "SOXL",
-      "summary": "[AFTER_HOURS] Re-pricing stale exit limit ($44.55 -> near $43.13, age=5m)",
-      "fields": {
-        "order_id": "82e3dede-cec9-40ec-8abf-0121c04ad5ce",
-        "symbol": "SOXL",
-        "side": "sell",
-        "qty": "7.00",
-        "entry_price": "43.13",
-        "notional": "$301.91",
-        "sl": "",
-        "tp": "43.04",
-        "risk": "\u2014",
-        "rr": "\u2014",
-        "cum_pnl_before": "-37.87",
-        "session": "AFTER_HOURS",
-        "status": "pending_new",
-        "reason": "[AFTER_HOURS] Re-pricing stale exit limit ($44.55 -> near $43.13, age=5m)"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:14:15Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Submitting EXTENDED-HOURS LIMIT SELL: SOXL qty=7 limit=$43.04",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-17T21:14:15Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Cancelled open order 33806a04-5cc4-4d1e-b47c-9f95ca36d358 for SOXL",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-17T21:13:58Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.52x",
-        "ml_prob": "41.2%",
-        "news_sent": "-0.22",
-        "combined": "40.5%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:13:58Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:13:58Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:13:58Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:13:58Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "COIN",
-      "summary": "Local news lexicon (5 headlines, bearish -0.25): Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryp",
-      "fields": {
-        "symbol": "COIN",
-        "verdict": "APPROVED",
-        "size_mult": "0.54x",
-        "ml_prob": "43.3%",
-        "news_sent": "-0.25",
-        "combined": "41.3%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.25): Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryp"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:13:36Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.57x",
-        "ml_prob": "43.7%",
-        "news_sent": "-0.22",
-        "combined": "42.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:13:36Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "LVWR",
-      "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed",
-      "fields": {
-        "symbol": "LVWR",
-        "verdict": "APPROVED",
-        "size_mult": "0.50x",
-        "ml_prob": "42.0%",
-        "news_sent": "-0.55",
-        "combined": "35.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:13:36Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "QQQ",
-      "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at",
-      "fields": {
-        "symbol": "QQQ",
-        "verdict": "APPROVED",
-        "size_mult": "0.73x",
-        "ml_prob": "45.4%",
-        "news_sent": "+0.00",
-        "combined": "47.0%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:13:36Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:13:36Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "COIN",
-      "summary": "Local news lexicon (5 headlines, bearish -0.25): Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryp",
-      "fields": {
-        "symbol": "COIN",
-        "verdict": "APPROVED",
-        "size_mult": "0.54x",
-        "ml_prob": "43.3%",
-        "news_sent": "-0.25",
-        "combined": "41.3%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.25): Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryp"
-      }
-    },
-    {
-      "timestamp": "2026-12-17T21:13:20Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-17T21:13:17Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.57x",
-        "ml_prob": "43.7%",
-        "news_sent": "-0.22",
-        "combined": "42.1%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+        "symbol": "SQQQ",
+        "reason": "Waiting for EMA9/21 momentum (close=41.81, EMA9=41.75, EMA21=41.77, RSI=50.1, prev=41.81)"
       }
     }
   ],
@@ -9274,13 +7819,13 @@
       "max_multiplier": 1.5
     },
     "stats": {
-      "approvals": 1069,
+      "approvals": 1099,
       "vetoes": 0,
-      "total_evaluated": 1069
+      "total_evaluated": 1099
     },
     "recent_decisions": [
       {
-        "timestamp": "2026-12-17T21:18:56.777557+00:00",
+        "timestamp": "2026-12-17T21:21:07.850481+00:00",
         "symbol": "TE",
         "approved": true,
         "verdict": "APPROVED",
@@ -9295,7 +7840,7 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
       },
       {
-        "timestamp": "2026-12-17T21:18:56.758788+00:00",
+        "timestamp": "2026-12-17T21:21:07.830448+00:00",
         "symbol": "LVWR",
         "approved": true,
         "verdict": "APPROVED",
@@ -9310,7 +7855,7 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
       },
       {
-        "timestamp": "2026-12-17T21:18:56.736813+00:00",
+        "timestamp": "2026-12-17T21:21:07.807591+00:00",
         "symbol": "QQQ",
         "approved": true,
         "verdict": "APPROVED",
@@ -9325,7 +7870,7 @@
         "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
       },
       {
-        "timestamp": "2026-12-17T21:18:56.716354+00:00",
+        "timestamp": "2026-12-17T21:21:07.786691+00:00",
         "symbol": "SPY",
         "approved": true,
         "verdict": "APPROVED",
@@ -9340,7 +7885,7 @@
         "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       },
       {
-        "timestamp": "2026-12-17T21:18:39.726755+00:00",
+        "timestamp": "2026-12-17T21:20:45.484119+00:00",
         "symbol": "TE",
         "approved": true,
         "verdict": "APPROVED",
@@ -9355,7 +7900,7 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
       },
       {
-        "timestamp": "2026-12-17T21:18:39.708399+00:00",
+        "timestamp": "2026-12-17T21:20:45.465794+00:00",
         "symbol": "LVWR",
         "approved": true,
         "verdict": "APPROVED",
@@ -9370,7 +7915,7 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
       },
       {
-        "timestamp": "2026-12-17T21:18:39.686679+00:00",
+        "timestamp": "2026-12-17T21:20:45.444803+00:00",
         "symbol": "QQQ",
         "approved": true,
         "verdict": "APPROVED",
@@ -9385,7 +7930,7 @@
         "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
       },
       {
-        "timestamp": "2026-12-17T21:18:39.666329+00:00",
+        "timestamp": "2026-12-17T21:20:45.424564+00:00",
         "symbol": "SPY",
         "approved": true,
         "verdict": "APPROVED",
@@ -9400,7 +7945,7 @@
         "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       },
       {
-        "timestamp": "2026-12-17T21:18:17.361821+00:00",
+        "timestamp": "2026-12-17T21:20:28.645983+00:00",
         "symbol": "TE",
         "approved": true,
         "verdict": "APPROVED",
@@ -9415,7 +7960,7 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
       },
       {
-        "timestamp": "2026-12-17T21:18:17.343688+00:00",
+        "timestamp": "2026-12-17T21:20:28.626696+00:00",
         "symbol": "LVWR",
         "approved": true,
         "verdict": "APPROVED",
@@ -9430,7 +7975,7 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
       },
       {
-        "timestamp": "2026-12-17T21:18:17.322186+00:00",
+        "timestamp": "2026-12-17T21:20:28.605272+00:00",
         "symbol": "QQQ",
         "approved": true,
         "verdict": "APPROVED",
@@ -9445,7 +7990,7 @@
         "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
       },
       {
-        "timestamp": "2026-12-17T21:18:17.301595+00:00",
+        "timestamp": "2026-12-17T21:20:28.585030+00:00",
         "symbol": "SPY",
         "approved": true,
         "verdict": "APPROVED",
@@ -9460,7 +8005,7 @@
         "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       },
       {
-        "timestamp": "2026-12-17T21:18:00.503177+00:00",
+        "timestamp": "2026-12-17T21:20:11.803972+00:00",
         "symbol": "TE",
         "approved": true,
         "verdict": "APPROVED",
@@ -9475,7 +8020,7 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
       },
       {
-        "timestamp": "2026-12-17T21:18:00.485176+00:00",
+        "timestamp": "2026-12-17T21:20:11.785261+00:00",
         "symbol": "LVWR",
         "approved": true,
         "verdict": "APPROVED",
@@ -9490,7 +8035,7 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
       },
       {
-        "timestamp": "2026-12-17T21:18:00.464025+00:00",
+        "timestamp": "2026-12-17T21:20:11.762924+00:00",
         "symbol": "QQQ",
         "approved": true,
         "verdict": "APPROVED",
@@ -9505,7 +8050,7 @@
         "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
       },
       {
-        "timestamp": "2026-12-17T21:18:00.443815+00:00",
+        "timestamp": "2026-12-17T21:20:11.742208+00:00",
         "symbol": "SPY",
         "approved": true,
         "verdict": "APPROVED",
@@ -9520,7 +8065,7 @@
         "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       },
       {
-        "timestamp": "2026-12-17T21:17:43.592158+00:00",
+        "timestamp": "2026-12-17T21:19:54.947803+00:00",
         "symbol": "TE",
         "approved": true,
         "verdict": "APPROVED",
@@ -9535,7 +8080,22 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
       },
       {
-        "timestamp": "2026-12-17T21:17:43.575852+00:00",
+        "timestamp": "2026-12-17T21:19:54.933629+00:00",
+        "symbol": "OPTT",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.59,
+        "ml_probability": 0.4172,
+        "sentiment_score": -0.117,
+        "combined_score": 0.4257,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.59x size) | ML=41.7%, News=-0.12 (lexicon_fallback), Combined=42.6%",
+        "news_summary": "Local news lexicon (5 headlines, neutral -0.12): Ocean Power Technologies Concludes Exclusivity Period with Nauticus Ro"
+      },
+      {
+        "timestamp": "2026-12-17T21:19:54.917097+00:00",
         "symbol": "LVWR",
         "approved": true,
         "verdict": "APPROVED",
@@ -9550,7 +8110,7 @@
         "news_summary": "Local news lexicon (5 headlines, bearish -0.55): LiveWire Group, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceed"
       },
       {
-        "timestamp": "2026-12-17T21:17:43.556428+00:00",
+        "timestamp": "2026-12-17T21:19:54.894822+00:00",
         "symbol": "QQQ",
         "approved": true,
         "verdict": "APPROVED",
@@ -9563,21 +8123,6 @@
         "headlines_count": 5,
         "reason": "AI SIZED (0.73x size) | ML=45.4%, News=+0.00 (lexicon_fallback), Combined=47.0%",
         "news_summary": "Local news lexicon (5 headlines, neutral +0.00): Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at"
-      },
-      {
-        "timestamp": "2026-12-17T21:17:43.536105+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.55,
-        "ml_probability": 0.414,
-        "sentiment_score": null,
-        "combined_score": 0.414,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.55x size) | ML=41.4%, News=no_news, Combined=41.4%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       }
     ]
   }
