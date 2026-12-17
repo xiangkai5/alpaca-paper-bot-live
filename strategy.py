@@ -613,14 +613,13 @@ class ActiveIntradayDualStrategy(BaseStrategy):
 
 
 class MomentumTrendFollowStrategy(ActiveIntradayDualStrategy):
-    """Pure Trend-Following Momentum Strategy (NO dip-guessing / NO catching falling knives).
+    """Pure Trend-Following Momentum Strategy using EMA(9) & EMA(21) (NO dip-guessing).
 
     Entry (BUY):
-      1. Macro uptrend: Close > EMA(100)
-      2. Fast trend alignment & slope: EMA(9) > EMA(21) and EMA(9) rising
-      3. Confirmed upward impulse: Close > EMA(9), Close > prev Close, bullish bar (Close >= Open)
-      4. Healthy momentum strength: 52 <= RSI(14) <= 72
-      5. Volume confirmation (relaxed during extended hours)
+      1. Fast trend alignment & slope: EMA(9) > EMA(21) and EMA(9) rising
+      2. Confirmed upward impulse: Close > EMA(9), Close > prev Close, bullish bar (Close >= Open)
+      3. Healthy momentum strength: 52 <= RSI(14) <= 72
+      4. Volume confirmation (relaxed during extended hours)
 
     Exit (EXIT):
       - Let winners run while trend holds; exit early ONLY on confirmed trend breakdown
@@ -629,7 +628,7 @@ class MomentumTrendFollowStrategy(ActiveIntradayDualStrategy):
 
     @property
     def name(self) -> str:
-        return "PureMomentumTrend_5M"
+        return "PureMomentumEMA9_21_5M"
 
     def evaluate(
         self,
@@ -686,7 +685,7 @@ class MomentumTrendFollowStrategy(ActiveIntradayDualStrategy):
             prev_rel_volume=prev_rel_vol,
         )
 
-        # Exit logic: let momentum winners run; only exit early when trend breaks down
+        # Exit logic: let momentum winners run; only exit early when EMA(9)/EMA(21) trend breaks down
         if has_open_position:
             if snapshot.close < ema21 and ema9 < ema21:
                 return StrategyDecision(
@@ -711,16 +710,6 @@ class MomentumTrendFollowStrategy(ActiveIntradayDualStrategy):
         if snapshot.atr <= 0:
             return StrategyDecision(sym, SignalAction.HOLD, "Entry rejected: ATR is non-positive", snapshot)
 
-        if snapshot.close <= snapshot.ema_200:
-            return StrategyDecision(
-                symbol=sym,
-                action=SignalAction.HOLD,
-                reason=(
-                    f"No uptrend: close={snapshot.close:.2f} <= EMA({self.ema_trend_window})={snapshot.ema_200:.2f}"
-                ),
-                snapshot=snapshot,
-            )
-
         vol_ok = relax_volume_filter or (rel_vol >= self.min_relative_volume)
         rsi_ok = 52.0 <= snapshot.rsi <= 72.0
         trend_aligned = ema9 > ema21 and ema9 >= prev_ema9
@@ -731,9 +720,8 @@ class MomentumTrendFollowStrategy(ActiveIntradayDualStrategy):
                 symbol=sym,
                 action=SignalAction.BUY,
                 reason=(
-                    f"[PURE MOMENTUM] Confirmed trend breakout: close={snapshot.close:.2f} > prev={prev_close:.2f} "
-                    f"& EMA9={ema9:.2f} > EMA21={ema21:.2f} > EMA{self.ema_trend_window}={snapshot.ema_200:.2f}, "
-                    f"RSI={snapshot.rsi:.1f}"
+                    f"[PURE MOMENTUM] EMA9/21 breakout: close={snapshot.close:.2f} > prev={prev_close:.2f}, "
+                    f"EMA9={ema9:.2f} > EMA21={ema21:.2f}, RSI={snapshot.rsi:.1f}"
                 ),
                 snapshot=snapshot,
                 entry_price=snapshot.close,
@@ -744,7 +732,7 @@ class MomentumTrendFollowStrategy(ActiveIntradayDualStrategy):
             symbol=sym,
             action=SignalAction.HOLD,
             reason=(
-                f"Waiting for confirmed momentum (close={snapshot.close:.2f}, EMA9={ema9:.2f}, "
+                f"Waiting for EMA9/21 momentum (close={snapshot.close:.2f}, EMA9={ema9:.2f}, "
                 f"EMA21={ema21:.2f}, RSI={snapshot.rsi:.1f}, prev={prev_close:.2f})"
             ),
             snapshot=snapshot,
