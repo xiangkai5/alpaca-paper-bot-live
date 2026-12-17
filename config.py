@@ -82,6 +82,9 @@ class BotConfig:
     atr_tp_multiplier: float = 3.0
     max_concurrent_positions: int = 5
     daily_max_loss_pct: float = 0.03
+    disable_daily_circuit_breaker: bool = False
+    min_entry_price: float = 0.0  # >0 blocks penny stocks below this price ($)
+    reentry_cooldown_seconds: int = 0  # >0 prevents rapid re-entry churn on same symbol
 
     # Persistence, logging & public dashboard publishing
     state_db_path: Path = Path("bot_state.db")
@@ -145,9 +148,9 @@ class BotConfig:
             raise ValueError(
                 f"BAR_TIMEFRAME must be one of 1Min, 5Min, 15Min, 1Hour; got '{self.bar_timeframe}'."
             )
-        if self.strategy_mode not in {"pullback", "active_dual"}:
+        if self.strategy_mode not in {"pullback", "active_dual", "momentum_only"}:
             raise ValueError(
-                f"STRATEGY_MODE must be 'pullback' or 'active_dual'; got '{self.strategy_mode}'."
+                f"STRATEGY_MODE must be 'pullback', 'active_dual', or 'momentum_only'; got '{self.strategy_mode}'."
             )
         if not self.watchlist:
             raise ValueError("WATCHLIST must contain at least one ticker symbol.")
@@ -244,6 +247,11 @@ class BotConfig:
             atr_tp_multiplier=float(os.getenv("ATR_TP_MULTIPLIER", "3.0")),
             max_concurrent_positions=int(os.getenv("MAX_CONCURRENT_POSITIONS", "5")),
             daily_max_loss_pct=float(os.getenv("DAILY_MAX_LOSS_PCT", "0.03")),
+            disable_daily_circuit_breaker=_parse_bool(
+                os.getenv("DISABLE_DAILY_CIRCUIT_BREAKER"), False
+            ),
+            min_entry_price=float(os.getenv("MIN_ENTRY_PRICE", "0")),
+            reentry_cooldown_seconds=int(os.getenv("REENTRY_COOLDOWN_SECONDS", "0")),
             state_db_path=Path(os.getenv("STATE_DB_PATH", "bot_state.db")),
             audit_log_path=Path(os.getenv("AUDIT_LOG_PATH", "trade_audit.log")),
             trades_csv_path=Path(os.getenv("TRADES_CSV_PATH", "trades.csv")),

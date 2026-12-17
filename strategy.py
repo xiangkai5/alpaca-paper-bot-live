@@ -612,8 +612,149 @@ class ActiveIntradayDualStrategy(BaseStrategy):
         )
 
 
+class MomentumTrendFollowStrategy(ActiveIntradayDualStrategy):
+    """Pure Trend-Following Momentum Strategy (NO dip-guessing / NO catching falling knives).
+
+    Entry (BUY):
+      1. Macro uptrend: Close > EMA(100)
+      2. Fast trend alignment & slope: EMA(9) > EMA(21) and EMA(9) rising
+      3. Confirmed upward impulse: Close > EMA(9), Close > prev Close, bullish bar (Close >= Open)
+      4. Healthy momentum strength: 52 <= RSI(14) <= 72
+      5. Volume confirmation (relaxed during extended hours)
+
+    Exit (EXIT):
+      - Let winners run while trend holds; exit early ONLY on confirmed trend breakdown
+        (Close < EMA(21) AND EMA(9) < EMA(21)), or via tight SL / big TP targets.
+    """
+
+    @property
+    def name(self) -> str:
+        return "PureMomentumTrend_5M"
+
+    def evaluate(
+        self,
+        symbol: str,
+        df: pd.DataFrame | None,
+        has_open_position: bool = False,
+        relax_volume_filter: bool = False,
+    ) -> StrategyDecision:
+        sym = symbol.upper()
+        if df is None or df.empty or len(df) < self.min_bars_required:
+            bar_count = 0 if df is None else len(df)
+            return StrategyDecision(
+                symbol=sym,
+                action=SignalAction.HOLD,
+                reason=(
+                    f"Insufficient bars for {self.name}: {bar_count} < "
+                    f"{self.min_bars_required} required"
+                ),
+            )
+
+        enriched = self.compute_indicators(df)
+        latest = enriched.iloc[-1]
+        prev = enriched.iloc[-2]
+
+        required_fields = ("bb_upper", "bb_mid", "bb_lower", "rsi", "ema_200", "atr", "ema_9", "ema_21")
+        if any(pd.isna(latest[col]) for col in required_fields):
+            return StrategyDecision(
+                symbol=sym,
+                action=SignalAction.HOLD,
+                reason="Indicators warming up (NaN values on latest bar)",
+            )
+
+        rel_vol = 1.0 if pd.isna(latest["rel_volume"]) else float(latest["rel_volume"])
+        prev_rel_vol = 1.0 if pd.isna(prev["rel_volume"]) else float(prev["rel_volume"])
+        ema9 = float(latest["ema_9"])
+        prev_ema9 = float(prev["ema_9"]) if not pd.isna(prev["ema_9"]) else ema9
+        ema21 = float(latest["ema_21"])
+        prev_close = float(prev["close"])
+        open_px = float(latest["open"])
+
+        snapshot = IndicatorSnapshot(
+            timestamp=str(enriched.index[-1]),
+            close=float(latest["close"]),
+            high=float(latest["high"]),
+            low=float(latest["low"]),
+            volume=float(latest["volume"]),
+            bb_upper=float(latest["bb_upper"]),
+            bb_mid=float(latest["bb_mid"]),
+            bb_lower=float(latest["bb_lower"]),
+            rsi=float(latest["rsi"]),
+            ema_200=float(latest["ema_200"]),
+            atr=float(latest["atr"]),
+            rel_volume=rel_vol,
+            prev_rel_volume=prev_rel_vol,
+        )
+
+        # Exit logic: let momentum winners run; only exit early when trend breaks down
+        if has_open_position:
+            if snapshot.close < ema21 and ema9 < ema21:
+                return StrategyDecision(
+                    symbol=sym,
+                    action=SignalAction.EXIT,
+                    reason=(
+                        f"Momentum breakdown exit: close={snapshot.close:.2f} < EMA21={ema21:.2f} "
+                        f"and EMA9={ema9:.2f} < EMA21={ema21:.2f}"
+                    ),
+                    snapshot=snapshot,
+                )
+            return StrategyDecision(
+                symbol=sym,
+                action=SignalAction.HOLD,
+                reason=(
+                    f"Riding momentum trend: close={snapshot.close:.2f}, EMA9={ema9:.2f}, "
+                    f"EMA21={ema21:.2f}, RSI={snapshot.rsi:.1f} (SL/TP active)"
+                ),
+                snapshot=snapshot,
+            )
+
+        if snapshot.atr <= 0:
+            return StrategyDecision(sym, SignalAction.HOLD, "Entry rejected: ATR is non-positive", snapshot)
+
+        if snapshot.close <= snapshot.ema_200:
+            return StrategyDecision(
+                symbol=sym,
+                action=SignalAction.HOLD,
+                reason=(
+                    f"No uptrend: close={snapshot.close:.2f} <= EMA({self.ema_trend_window})={snapshot.ema_200:.2f}"
+                ),
+                snapshot=snapshot,
+            )
+
+        vol_ok = relax_volume_filter or (rel_vol >= self.min_relative_volume)
+        rsi_ok = 52.0 <= snapshot.rsi <= 72.0
+        trend_aligned = ema9 > ema21 and ema9 >= prev_ema9
+        price_following = snapshot.close > ema9 and snapshot.close > prev_close and snapshot.close >= open_px
+
+        if trend_aligned and price_following and rsi_ok and vol_ok:
+            return StrategyDecision(
+                symbol=sym,
+                action=SignalAction.BUY,
+                reason=(
+                    f"[PURE MOMENTUM] Confirmed trend breakout: close={snapshot.close:.2f} > prev={prev_close:.2f} "
+                    f"& EMA9={ema9:.2f} > EMA21={ema21:.2f} > EMA{self.ema_trend_window}={snapshot.ema_200:.2f}, "
+                    f"RSI={snapshot.rsi:.1f}"
+                ),
+                snapshot=snapshot,
+                entry_price=snapshot.close,
+                atr=snapshot.atr,
+            )
+
+        return StrategyDecision(
+            symbol=sym,
+            action=SignalAction.HOLD,
+            reason=(
+                f"Waiting for confirmed momentum (close={snapshot.close:.2f}, EMA9={ema9:.2f}, "
+                f"EMA21={ema21:.2f}, RSI={snapshot.rsi:.1f}, prev={prev_close:.2f})"
+            ),
+            snapshot=snapshot,
+        )
+
+
 def build_strategy(config: BotConfig) -> BaseStrategy:
     """Instantiate the configured strategy engine."""
+    if config.strategy_mode == "momentum_only":
+        return MomentumTrendFollowStrategy.from_config(config)
     if config.strategy_mode == "active_dual":
         return ActiveIntradayDualStrategy.from_config(config)
     return MomentumVolatilityReversionStrategy.from_config(config)

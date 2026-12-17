@@ -88,6 +88,7 @@ class AutonomousTradingBot:
         self._last_bars_fetch_mono: float = 0.0
         self._dynamic_symbols: list[str] = []
         self._last_screener_mono: float = 0.0
+        self._recent_exit_mono: dict[str, float] = {}
         self._last_rejection_key: dict[str, tuple[str, str]] = {}
 
     def request_stop(self, *_args: Any) -> None:
@@ -217,6 +218,7 @@ class AutonomousTradingBot:
                     exit_reason=exit_reason,
                     trading_date=trading_date,
                 )
+                self._recent_exit_mono[sym] = time.monotonic()
                 realized = closed_pos.realized_pnl if closed_pos else 0.0
                 if matching_sell:
                     self.state.record_order(
@@ -374,6 +376,7 @@ class AutonomousTradingBot:
                 exit_reason=reason,
                 trading_date=trading_date,
             )
+            self._recent_exit_mono[symbol.upper()] = time.monotonic()
             if exit_order and exit_order.status == "filled":
                 self.audit.log_fill_confirmation(
                     symbol=symbol,
@@ -756,6 +759,17 @@ class AutonomousTradingBot:
                 self._log_rejection_deduped(dec.symbol, reason, dec.snapshot, stage="RISK")
                 summary.rejected_signals[dec.symbol] = reason
                 continue
+
+            if self.config.reentry_cooldown_seconds > 0:
+                last_exit = self._recent_exit_mono.get(dec.symbol)
+                if last_exit is not None:
+                    elapsed = time.monotonic() - last_exit
+                    if elapsed < self.config.reentry_cooldown_seconds:
+                        rem_min = max(1, int((self.config.reentry_cooldown_seconds - elapsed) // 60) + 1)
+                        reason = f"Anti-churn cooldown: {dec.symbol} closed recently ({rem_min}m remaining)"
+                        self._log_rejection_deduped(dec.symbol, reason, dec.snapshot, stage="RISK")
+                        summary.rejected_signals[dec.symbol] = reason
+                        continue
 
             if session.is_extended and live_snaps and dec.symbol not in live_snaps:
                 reason = f"Extended-hours guard: no fresh live {session.value} quote for {dec.symbol} (waiting for Regular Hours)"

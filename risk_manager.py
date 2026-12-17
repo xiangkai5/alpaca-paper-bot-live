@@ -97,16 +97,20 @@ class RiskManager:
             and effective_pnl <= -loss_limit_dollars
         )
 
-        tripped = daily_state.circuit_breaker_triggered or breached
-        halted_reason = daily_state.halted_reason
+        if self.config.disable_daily_circuit_breaker:
+            tripped = False
+            halted_reason = ""
+        else:
+            tripped = daily_state.circuit_breaker_triggered or breached
+            halted_reason = daily_state.halted_reason
 
-        if breached and not daily_state.circuit_breaker_triggered:
-            loss_pct = abs(effective_pnl) / capital_base * 100.0
-            halted_reason = (
-                f"Daily loss circuit breaker triggered: loss ${abs(effective_pnl):,.2f} "
-                f"({loss_pct:.2f}%) >= {self.config.daily_max_loss_pct * 100:.2f}% "
-                f"of capital base ${capital_base:,.2f}"
-            )
+            if breached and not daily_state.circuit_breaker_triggered:
+                loss_pct = abs(effective_pnl) / capital_base * 100.0
+                halted_reason = (
+                    f"Daily loss circuit breaker triggered: loss ${abs(effective_pnl):,.2f} "
+                    f"({loss_pct:.2f}%) >= {self.config.daily_max_loss_pct * 100:.2f}% "
+                    f"of capital base ${capital_base:,.2f}"
+                )
 
         updated_state = self.state_store.update_daily_metrics(
             trading_date=trading_date,
@@ -133,6 +137,11 @@ class RiskManager:
             return RiskAssessment(False, f"Non-positive account equity ({equity:.2f})")
         if entry_price <= 0:
             return RiskAssessment(False, f"Non-positive entry price ({entry_price:.2f})")
+        if self.config.min_entry_price > 0 and entry_price < self.config.min_entry_price:
+            return RiskAssessment(
+                False,
+                f"Penny-stock filter: {sym} price ${entry_price:.2f} < min ${self.config.min_entry_price:.2f}",
+            )
         if atr <= 0:
             return RiskAssessment(False, f"Non-positive ATR ({atr:.4f})")
         if buying_power <= 0:

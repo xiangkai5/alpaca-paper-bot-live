@@ -84,9 +84,9 @@ jobs:
           DYNAMIC_SCREENER_TOP: "12"
           DYNAMIC_SCREENER_REFRESH_SECONDS: "1800"
 
-          # Fast 5-Minute 24/5 Strategy (15s real-time scanning)
+          # Fast 5-Minute 24/5 Pure Momentum Trend-Following (NO dip-guessing)
           BAR_TIMEFRAME: "5Min"
-          STRATEGY_MODE: "active_dual"
+          STRATEGY_MODE: "momentum_only"
           LOOKBACK_DAYS: "35"
           POLL_INTERVAL_SECONDS: "15"
           BAR_REFRESH_SECONDS: "60"
@@ -94,7 +94,7 @@ jobs:
           EXTENDED_HOURS_LIMIT_SLIPPAGE_PCT: "0.002"
           RELAX_VOLUME_EXTENDED_HOURS: "true"
 
-          # Aggressive Swing Parameters
+          # Pure Momentum Parameters
           BB_WINDOW: "20"
           BB_STD_DEV: "1.7"
           RSI_WINDOW: "14"
@@ -104,14 +104,17 @@ jobs:
           REL_VOLUME_WINDOW: "20"
           MIN_RELATIVE_VOLUME: "0.6"
 
-          # Risk & Capital Guardrails ($10k virtual cap, 2:1 R:R, 6 slots)
+          # Trend-Following Risk (2.67:1 R:R, no daily halt restriction, $5+ stocks, 15m anti-churn cooldown)
           MAX_TRADING_CAPITAL: "10000"
           RISK_PER_TRADE_PCT: "0.025"
           MAX_POSITION_PCT: "0.35"
-          ATR_STOP_MULTIPLIER: "2.0"
+          ATR_STOP_MULTIPLIER: "1.5"
           ATR_TP_MULTIPLIER: "4.0"
           MAX_CONCURRENT_POSITIONS: "6"
           DAILY_MAX_LOSS_PCT: "0.08"
+          DISABLE_DAILY_CIRCUIT_BREAKER: "true"
+          MIN_ENTRY_PRICE: "5.0"
+          REENTRY_COOLDOWN_SECONDS: "900"
 
           # Hybrid AI Supportive Sizer Mode (ML + Gemini News scale size; no hard vetoes)
           AI_ENABLED: "true"
