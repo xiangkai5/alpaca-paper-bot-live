@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:20:12Z",
+  "updated_at": "2026-12-17T00:22:26Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "ActiveIntradayDual_5M",
@@ -5049,6 +5049,28 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-17T00:20:50Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Local ML ensemble trained (LGBM+HGB+LogReg Calibrated Ensemble) | samples=60698 across 37 symbols | val_acc=59.6% | val_auc=0.550",
+      "fields": {
+        "samples": "60698 across 37 symbols",
+        "val_acc": "59.6%",
+        "val_auc": "0.550"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T00:20:13Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-17T00:19:49Z",
       "level": "INFO",
       "category": "PNL",
@@ -6231,30 +6253,6 @@
         "symbol": "SDOW",
         "reason": "Entry rejected: below EMA(100) trend filter (30.54 <= 30.55)"
       }
-    },
-    {
-      "timestamp": "2026-12-16T22:35:11Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SOXS",
-      "summary": "Entry rejected: below EMA(100) trend filter (43.23 <= 46.29)",
-      "fields": {
-        "symbol": "SOXS",
-        "reason": "Entry rejected: below EMA(100) trend filter (43.23 <= 46.29)"
-      }
-    },
-    {
-      "timestamp": "2026-12-16T22:35:11Z",
-      "level": "INFO",
-      "category": "STRATEGY",
-      "event_type": "REJECTED_STRATEGY",
-      "symbol": "SPXS",
-      "summary": "Entry rejected: below EMA(100) trend filter (31.61 <= 31.80)",
-      "fields": {
-        "symbol": "SPXS",
-        "reason": "Entry rejected: below EMA(100) trend filter (31.61 <= 31.80)"
-      }
     }
   ],
   "ai_engine": {
@@ -6264,12 +6262,12 @@
       "enabled": true,
       "ready": true,
       "model_type": "LGBM+HGB+LogReg Calibrated Ensemble",
-      "trained_at": "2026-12-16T18:20:33.555298+00:00",
-      "samples_total": 60604,
-      "symbols_used": 38,
+      "trained_at": "2026-12-17T00:20:50.029104+00:00",
+      "samples_total": 60698,
+      "symbols_used": 37,
       "feature_count": 22,
-      "val_accuracy_pct": 61.5,
-      "val_auc": 0.544,
+      "val_accuracy_pct": 59.6,
+      "val_auc": 0.55,
       "min_confidence_pct": 38.0
     },
     "llm": {
