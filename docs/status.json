@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:43:12Z",
+  "updated_at": "2026-12-18T12:45:28Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7721,6 +7721,48 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-18T12:45:06Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$890.73",
+        "day_pnl": "-18.47",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T12:45:06Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=200 \u00b7 date=2026-12-18 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "200",
+        "date": "2026-12-18",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T12:43:14Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-18T12:40:57Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -8817,37 +8859,6 @@
         "win_rate": "10.8%",
         "open_positions": "none"
       }
-    },
-    {
-      "timestamp": "2026-12-18T11:53:53Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=20 \u00b7 date=2026-12-18 \u00b7 session=PRE_MARKET",
-      "fields": {
-        "cycle": "20",
-        "date": "2026-12-18",
-        "session": "PRE_MARKET"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T11:52:00Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:51:59Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for STAN",
-      "fields": {}
     }
   ],
   "ai_engine": {
