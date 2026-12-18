@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:23:30Z",
+  "updated_at": "2026-12-18T12:25:31Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7721,6 +7721,42 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-18T12:25:31Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for STAN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:25:31Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TITC",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:25:31Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TASE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:23:32Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-18T12:23:30Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8705,46 +8741,6 @@
     },
     {
       "timestamp": "2026-12-18T11:42:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:42:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for STAN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:42:12Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=1060 \u00b7 date=2026-12-18 \u00b7 session=PRE_MARKET",
-      "fields": {
-        "cycle": "1060",
-        "date": "2026-12-18",
-        "session": "PRE_MARKET"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T11:41:57Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:41:40Z",
       "level": "WARNING",
       "category": "SYSTEM",
       "event_type": "SYSTEM",
