@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:03:23Z",
+  "updated_at": "2026-12-18T12:05:39Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7721,6 +7721,75 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-18T12:05:39Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for STAN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:05:39Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TITC",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:05:39Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TASE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:05:17Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$890.73",
+        "day_pnl": "-18.47",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T12:05:17Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=60 \u00b7 date=2026-12-18 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "60",
+        "date": "2026-12-18",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T12:03:25Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-18T12:03:23Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8693,69 +8762,6 @@
         "source": "NEWS+VOLUME",
         "summary": "Local news lexicon (5 headlines, neutral +0.00): Qualcomm to Reduce Alphawave Workforce by About 5%"
       }
-    },
-    {
-      "timestamp": "2026-12-18T11:33:11Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "SCCO",
-      "summary": "BREAKOUT_SIGNAL | symbol=SCCO | suggested_buy=$139.33 | vol=9.9x | score=100 | sl=$138.98 | tp=$140.28 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bullish +0.30): JPMorgan Upgrades Southern Copper to Neutral",
-      "fields": {
-        "symbol": "SCCO",
-        "suggested_buy": "$139.33",
-        "vol": "9.9x",
-        "score": "100",
-        "sl": "$138.98",
-        "tp": "$140.28",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, bullish +0.30): JPMorgan Upgrades Southern Copper to Neutral"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T11:33:11Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for STAN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:32:49Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:32:33Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:32:17Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:32:01Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -8797,7 +8803,7 @@
     "signal_only_mode": true,
     "sim_stake": 1000.0,
     "scanned_candidates": 40,
-    "news_tickers_count": 39,
+    "news_tickers_count": 38,
     "summary": {
       "total_signals": 19,
       "tracking_count": 18,
