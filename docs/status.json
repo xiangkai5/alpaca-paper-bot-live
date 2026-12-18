@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:33:24Z",
+  "updated_at": "2026-12-18T00:35:42Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7,12 +7,12 @@
   "scan_interval_seconds": 15,
   "watchlist_count": 29,
   "account": {
-    "equity": 889.46,
+    "equity": 890.0,
     "starting_daily_equity": 911.48,
     "cash": 38.3,
     "buying_power": 38.3,
-    "daily_pnl": -22.02,
-    "daily_pnl_pct": -2.42,
+    "daily_pnl": -21.48,
+    "daily_pnl_pct": -2.36,
     "unrealized_pnl": 2.31,
     "realized_pnl": -46.8,
     "circuit_breaker_triggered": false,
@@ -125,8 +125,8 @@
         "worst_trade_pnl": -8.79,
         "is_current": true,
         "starting_equity": 911.48,
-        "ending_equity": 889.46,
-        "equity_change": -22.02
+        "ending_equity": 890.0,
+        "equity_change": -21.48
       }
     ],
     "weekly": [
@@ -1338,7 +1338,7 @@
       "unrealized_pnl": 0.9,
       "unrealized_pnl_pct": 0.32,
       "entry_time": "2026-12-17T21:14:35.091221+00:00",
-      "hold_duration": "3h 18m"
+      "hold_duration": "3h 21m"
     },
     {
       "symbol": "HIMS",
@@ -1353,7 +1353,7 @@
       "unrealized_pnl": 0.01,
       "unrealized_pnl_pct": 0.08,
       "entry_time": "2026-12-17T19:39:48.169796+00:00",
-      "hold_duration": "4h 53m"
+      "hold_duration": "4h 55m"
     },
     {
       "symbol": "IONQ",
@@ -1368,7 +1368,7 @@
       "unrealized_pnl": 0.9,
       "unrealized_pnl_pct": 0.3,
       "entry_time": "2026-12-17T20:56:34.919561+00:00",
-      "hold_duration": "3h 36m"
+      "hold_duration": "3h 39m"
     },
     {
       "symbol": "RKLB",
@@ -1383,7 +1383,7 @@
       "unrealized_pnl": 0.5,
       "unrealized_pnl_pct": 0.18,
       "entry_time": "2026-12-17T20:56:35.008150+00:00",
-      "hold_duration": "3h 36m"
+      "hold_duration": "3h 39m"
     }
   ],
   "open_orders": [
@@ -1459,7 +1459,7 @@
       "Reason": "[AFTER_HOURS] [PURE MOMENTUM] EMA9/21 breakout: close=92.90 > prev=92.62, EMA9=92.75 > EMA21=92.64, RSI=58.0 | Approved 3 sh @ $92.90 | SL=$92.54, TP=$93.86 | Risk=$1.08 (0.12%, AI=0.54x), Alloc=$278.70 (30.86%) | AI SIZED (0.54x size) | ML=43.3%, News=-0.25 (lexicon_fallback), Combined=41.3%",
       "Notional ($)": "277.80",
       "Price Move ($)": "+0.30",
-      "Hold Duration": "3h 18m",
+      "Hold Duration": "3h 21m",
       "Session": "AFTER_HOURS",
       "tx_number": 183
     },
@@ -1657,7 +1657,7 @@
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=56.73 > prev=56.36, EMA9=56.38 > EMA21=56.12, RSI=70.8 | Approved 5 sh @ $56.73 | SL=$56.40, TP=$57.60 | Risk=$1.63 (0.18%, AI=0.50x), Alloc=$283.62 (30.83%) | AI SIZED (0.50x size) | ML=43.9%, News=-0.43 (lexicon_fallback), Combined=38.4%",
       "Notional ($)": "283.25",
       "Price Move ($)": "+0.10",
-      "Hold Duration": "3h 36m",
+      "Hold Duration": "3h 39m",
       "Session": "REGULAR",
       "tx_number": 174
     },
@@ -1679,7 +1679,7 @@
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=32.99 > prev=32.84, EMA9=32.88 > EMA21=32.67, RSI=67.1 | Approved 9 sh @ $32.99 | SL=$32.76, TP=$33.63 | Risk=$2.11 (0.23%, AI=0.74x), Alloc=$296.95 (32.28%) | AI SIZED (0.74x size) | ML=43.6%, News=+0.08 (lexicon_fallback), Combined=47.3%",
       "Notional ($)": "297.00",
       "Price Move ($)": "+0.10",
-      "Hold Duration": "3h 36m",
+      "Hold Duration": "3h 39m",
       "Session": "REGULAR",
       "tx_number": 173
     },
@@ -2163,7 +2163,7 @@
       "Reason": "[REGULAR] [PURE MOMENTUM] EMA9/21 breakout: close=13.01 > prev=12.99, EMA9=13.00 > EMA21=12.98, RSI=55.6 | Approved 1 sh @ $13.01 | SL=$12.94, TP=$13.19 | Risk=$0.07 (0.01%, AI=0.50x), Alloc=$13.01 (1.41%) | AI SIZED (0.50x size) | ML=41.6%, News=-0.42 (lexicon_fallback), Combined=37.2%",
       "Notional ($)": "13.00",
       "Price Move ($)": "+0.01",
-      "Hold Duration": "4h 53m",
+      "Hold Duration": "4h 55m",
       "Session": "REGULAR",
       "tx_number": 151
     },
@@ -5470,22 +5470,6 @@
   ],
   "equity_history": [
     {
-      "t": "2026-12-17T19:41:05Z",
-      "equity": 921.55
-    },
-    {
-      "t": "2026-12-17T19:41:22Z",
-      "equity": 921.49
-    },
-    {
-      "t": "2026-12-17T19:41:55Z",
-      "equity": 921.9
-    },
-    {
-      "t": "2026-12-17T19:42:19Z",
-      "equity": 922.84
-    },
-    {
       "t": "2026-12-17T19:42:36Z",
       "equity": 922.8
     },
@@ -7468,9 +7452,371 @@
     {
       "t": "2026-12-18T00:33:24Z",
       "equity": 889.46
+    },
+    {
+      "t": "2026-12-18T00:34:34Z",
+      "equity": 889.55
+    },
+    {
+      "t": "2026-12-18T00:34:50Z",
+      "equity": 889.24
+    },
+    {
+      "t": "2026-12-18T00:35:06Z",
+      "equity": 889.82
+    },
+    {
+      "t": "2026-12-18T00:35:42Z",
+      "equity": 890.0
     }
   ],
   "audit_events": [
+    {
+      "timestamp": "2026-12-18T00:35:42Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TE",
+      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
+      "fields": {
+        "symbol": "TE",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "42.9%",
+        "news_sent": "-0.22",
+        "combined": "41.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:35:42Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.60x",
+        "ml_prob": "42.9%",
+        "news_sent": "n/a",
+        "combined": "42.9%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:35:22Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TE",
+      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
+      "fields": {
+        "symbol": "TE",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "42.9%",
+        "news_sent": "-0.22",
+        "combined": "41.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:35:22Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.60x",
+        "ml_prob": "42.9%",
+        "news_sent": "n/a",
+        "combined": "42.9%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:35:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TE",
+      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
+      "fields": {
+        "symbol": "TE",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "42.9%",
+        "news_sent": "-0.22",
+        "combined": "41.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:35:06Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.60x",
+        "ml_prob": "42.9%",
+        "news_sent": "n/a",
+        "combined": "42.9%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:34:50Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TE",
+      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
+      "fields": {
+        "symbol": "TE",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "42.9%",
+        "news_sent": "-0.22",
+        "combined": "41.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:34:50Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.60x",
+        "ml_prob": "42.9%",
+        "news_sent": "n/a",
+        "combined": "42.9%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:34:34Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TE",
+      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
+      "fields": {
+        "symbol": "TE",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "42.9%",
+        "news_sent": "-0.22",
+        "combined": "41.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:34:34Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.60x",
+        "ml_prob": "42.9%",
+        "news_sent": "n/a",
+        "combined": "42.9%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:34:14Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$889.46 \u00b7 day_pnl=-17.53 \u00b7 month_pnl=-44.49 \u00b7 year_pnl=-44.49 \u00b7 all_time_realized=-46.80",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$889.46",
+        "day_pnl": "-17.53",
+        "month_pnl": "-44.49",
+        "year_pnl": "-44.49",
+        "all_time_realized": "-46.80",
+        "open_unrealized": "+2.31",
+        "closed_trades": "58",
+        "win_rate": "8.6%",
+        "open_positions": "COIN(3@$92.60->$91.01 -4.77), HIMS(1@$13.00->$12.85 -0.15), IONQ(9@$33.00->$31.92 -9.72), RKLB(5@$56.65->$55.60 -5.25)"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:34:14Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TE",
+      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
+      "fields": {
+        "symbol": "TE",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "42.9%",
+        "news_sent": "-0.22",
+        "combined": "41.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:34:14Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.60x",
+        "ml_prob": "42.9%",
+        "news_sent": "n/a",
+        "combined": "42.9%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:34:13Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=220 \u00b7 date=2026-12-17 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "220",
+        "date": "2026-12-17",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:33:58Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TE",
+      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
+      "fields": {
+        "symbol": "TE",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "42.9%",
+        "news_sent": "-0.22",
+        "combined": "41.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:33:58Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.60x",
+        "ml_prob": "42.9%",
+        "news_sent": "n/a",
+        "combined": "42.9%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:33:42Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "TE",
+      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
+      "fields": {
+        "symbol": "TE",
+        "verdict": "APPROVED",
+        "size_mult": "0.55x",
+        "ml_prob": "42.9%",
+        "news_sent": "-0.22",
+        "combined": "41.6%",
+        "provider": "lexicon_fallback",
+        "headlines": "5",
+        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:33:42Z",
+      "level": "INFO",
+      "category": "RISK",
+      "event_type": "AI_DECISION",
+      "symbol": "SPY",
+      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
+      "fields": {
+        "symbol": "SPY",
+        "verdict": "APPROVED",
+        "size_mult": "0.60x",
+        "ml_prob": "42.9%",
+        "news_sent": "n/a",
+        "combined": "42.9%",
+        "provider": "no_news",
+        "headlines": "0",
+        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      }
+    },
+    {
+      "timestamp": "2026-12-18T00:33:26Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
     {
       "timestamp": "2026-12-18T00:33:24Z",
       "level": "INFO",
@@ -8954,336 +9300,6 @@
         "headlines": "0",
         "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
       }
-    },
-    {
-      "timestamp": "2026-12-18T00:22:43Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$888.97 \u00b7 day_pnl=-17.53 \u00b7 month_pnl=-44.49 \u00b7 year_pnl=-44.49 \u00b7 all_time_realized=-46.80",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$888.97",
-        "day_pnl": "-17.53",
-        "month_pnl": "-44.49",
-        "year_pnl": "-44.49",
-        "all_time_realized": "-46.80",
-        "open_unrealized": "+2.31",
-        "closed_trades": "58",
-        "win_rate": "8.6%",
-        "open_positions": "COIN(3@$92.60->$90.99 -4.83), HIMS(1@$13.00->$12.84 -0.16), IONQ(9@$33.00->$31.89 -9.99), RKLB(5@$56.65->$55.57 -5.40)"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:22:43Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T00:22:41Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "42.9%",
-        "news_sent": "-0.22",
-        "combined": "41.6%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:22:41Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.60x",
-        "ml_prob": "42.9%",
-        "news_sent": "n/a",
-        "combined": "42.9%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:22:40Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=180 \u00b7 date=2026-12-17 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "180",
-        "date": "2026-12-17",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:22:25Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "42.9%",
-        "news_sent": "-0.22",
-        "combined": "41.6%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:22:24Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.60x",
-        "ml_prob": "42.9%",
-        "news_sent": "n/a",
-        "combined": "42.9%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:22:08Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "42.9%",
-        "news_sent": "-0.22",
-        "combined": "41.6%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:22:08Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.60x",
-        "ml_prob": "42.9%",
-        "news_sent": "n/a",
-        "combined": "42.9%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:21:52Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "42.9%",
-        "news_sent": "-0.22",
-        "combined": "41.6%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:21:52Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.60x",
-        "ml_prob": "42.9%",
-        "news_sent": "n/a",
-        "combined": "42.9%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:21:52Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Local ML ensemble trained (LGBM+HGB+LogReg Calibrated Ensemble) | samples=60130 across 38 symbols | val_acc=57.1% | val_auc=0.542",
-      "fields": {
-        "samples": "60130 across 38 symbols",
-        "val_acc": "57.1%",
-        "val_auc": "0.542"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:21:28Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.51x",
-        "ml_prob": "41.1%",
-        "news_sent": "-0.22",
-        "combined": "40.4%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:21:28Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:21:12Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.51x",
-        "ml_prob": "41.1%",
-        "news_sent": "-0.22",
-        "combined": "40.4%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:21:12Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:20:56Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "TE",
-      "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering",
-      "fields": {
-        "symbol": "TE",
-        "verdict": "APPROVED",
-        "size_mult": "0.51x",
-        "ml_prob": "41.1%",
-        "news_sent": "-0.22",
-        "combined": "40.4%",
-        "provider": "lexicon_fallback",
-        "headlines": "5",
-        "summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:20:56Z",
-      "level": "INFO",
-      "category": "RISK",
-      "event_type": "AI_DECISION",
-      "symbol": "SPY",
-      "summary": "No recent Alpaca news headlines; relying on Local ML ensemble.",
-      "fields": {
-        "symbol": "SPY",
-        "verdict": "APPROVED",
-        "size_mult": "0.55x",
-        "ml_prob": "41.4%",
-        "news_sent": "n/a",
-        "combined": "41.4%",
-        "provider": "no_news",
-        "headlines": "0",
-        "summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      }
-    },
-    {
-      "timestamp": "2026-12-18T00:20:40Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -9314,11 +9330,251 @@
       "max_multiplier": 1.5
     },
     "stats": {
-      "approvals": 434,
+      "approvals": 450,
       "vetoes": 0,
-      "total_evaluated": 434
+      "total_evaluated": 450
     },
     "recent_decisions": [
+      {
+        "timestamp": "2026-12-18T00:35:42.340714+00:00",
+        "symbol": "TE",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.4286,
+        "sentiment_score": -0.217,
+        "combined_score": 0.4156,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      },
+      {
+        "timestamp": "2026-12-18T00:35:42.324054+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.6,
+        "ml_probability": 0.4287,
+        "sentiment_score": null,
+        "combined_score": 0.4287,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-18T00:35:22.853446+00:00",
+        "symbol": "TE",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.4286,
+        "sentiment_score": -0.217,
+        "combined_score": 0.4156,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      },
+      {
+        "timestamp": "2026-12-18T00:35:22.836824+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.6,
+        "ml_probability": 0.4287,
+        "sentiment_score": null,
+        "combined_score": 0.4287,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-18T00:35:06.701919+00:00",
+        "symbol": "TE",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.4286,
+        "sentiment_score": -0.217,
+        "combined_score": 0.4156,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      },
+      {
+        "timestamp": "2026-12-18T00:35:06.685647+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.6,
+        "ml_probability": 0.4287,
+        "sentiment_score": null,
+        "combined_score": 0.4287,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-18T00:34:50.551342+00:00",
+        "symbol": "TE",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.4286,
+        "sentiment_score": -0.217,
+        "combined_score": 0.4156,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      },
+      {
+        "timestamp": "2026-12-18T00:34:50.535041+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.6,
+        "ml_probability": 0.4287,
+        "sentiment_score": null,
+        "combined_score": 0.4287,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-18T00:34:34.393369+00:00",
+        "symbol": "TE",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.4286,
+        "sentiment_score": -0.217,
+        "combined_score": 0.4156,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      },
+      {
+        "timestamp": "2026-12-18T00:34:34.377237+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.6,
+        "ml_probability": 0.4287,
+        "sentiment_score": null,
+        "combined_score": 0.4287,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-18T00:34:14.444057+00:00",
+        "symbol": "TE",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.4286,
+        "sentiment_score": -0.217,
+        "combined_score": 0.4156,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      },
+      {
+        "timestamp": "2026-12-18T00:34:14.426998+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.6,
+        "ml_probability": 0.4287,
+        "sentiment_score": null,
+        "combined_score": 0.4287,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-18T00:33:58.210843+00:00",
+        "symbol": "TE",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.4286,
+        "sentiment_score": -0.217,
+        "combined_score": 0.4156,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      },
+      {
+        "timestamp": "2026-12-18T00:33:58.194114+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.6,
+        "ml_probability": 0.4287,
+        "sentiment_score": null,
+        "combined_score": 0.4287,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
+      {
+        "timestamp": "2026-12-18T00:33:42.051523+00:00",
+        "symbol": "TE",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.55,
+        "ml_probability": 0.4286,
+        "sentiment_score": -0.217,
+        "combined_score": 0.4156,
+        "llm_provider": "lexicon_fallback",
+        "llm_model": "financial-lexicon-v1",
+        "headlines_count": 5,
+        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
+        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
+      },
+      {
+        "timestamp": "2026-12-18T00:33:42.034437+00:00",
+        "symbol": "SPY",
+        "approved": true,
+        "verdict": "APPROVED",
+        "size_multiplier": 0.6,
+        "ml_probability": 0.4287,
+        "sentiment_score": null,
+        "combined_score": 0.4287,
+        "llm_provider": "no_news",
+        "llm_model": "none",
+        "headlines_count": 0,
+        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
+        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
+      },
       {
         "timestamp": "2026-12-18T00:33:24.307901+00:00",
         "symbol": "TE",
@@ -9366,246 +9622,6 @@
       },
       {
         "timestamp": "2026-12-18T00:33:04.462574+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.6,
-        "ml_probability": 0.4287,
-        "sentiment_score": null,
-        "combined_score": 0.4287,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-18T00:32:48.267048+00:00",
-        "symbol": "TE",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.55,
-        "ml_probability": 0.4286,
-        "sentiment_score": -0.217,
-        "combined_score": 0.4156,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      },
-      {
-        "timestamp": "2026-12-18T00:32:48.247848+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.6,
-        "ml_probability": 0.4287,
-        "sentiment_score": null,
-        "combined_score": 0.4287,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-18T00:32:32.127029+00:00",
-        "symbol": "TE",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.55,
-        "ml_probability": 0.4286,
-        "sentiment_score": -0.217,
-        "combined_score": 0.4156,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      },
-      {
-        "timestamp": "2026-12-18T00:32:32.109703+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.6,
-        "ml_probability": 0.4287,
-        "sentiment_score": null,
-        "combined_score": 0.4287,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-18T00:32:16.021555+00:00",
-        "symbol": "TE",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.55,
-        "ml_probability": 0.4286,
-        "sentiment_score": -0.217,
-        "combined_score": 0.4156,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      },
-      {
-        "timestamp": "2026-12-18T00:32:16.004319+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.6,
-        "ml_probability": 0.4287,
-        "sentiment_score": null,
-        "combined_score": 0.4287,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-18T00:31:56.463973+00:00",
-        "symbol": "TE",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.55,
-        "ml_probability": 0.4286,
-        "sentiment_score": -0.217,
-        "combined_score": 0.4156,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      },
-      {
-        "timestamp": "2026-12-18T00:31:56.400977+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.6,
-        "ml_probability": 0.4287,
-        "sentiment_score": null,
-        "combined_score": 0.4287,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-18T00:31:40.225416+00:00",
-        "symbol": "TE",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.55,
-        "ml_probability": 0.4286,
-        "sentiment_score": -0.217,
-        "combined_score": 0.4156,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      },
-      {
-        "timestamp": "2026-12-18T00:31:40.207959+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.6,
-        "ml_probability": 0.4287,
-        "sentiment_score": null,
-        "combined_score": 0.4287,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-18T00:31:24.106401+00:00",
-        "symbol": "TE",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.55,
-        "ml_probability": 0.4286,
-        "sentiment_score": -0.217,
-        "combined_score": 0.4156,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      },
-      {
-        "timestamp": "2026-12-18T00:31:24.088105+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.6,
-        "ml_probability": 0.4287,
-        "sentiment_score": null,
-        "combined_score": 0.4287,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-18T00:31:06.370674+00:00",
-        "symbol": "TE",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.55,
-        "ml_probability": 0.4286,
-        "sentiment_score": -0.217,
-        "combined_score": 0.4156,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      },
-      {
-        "timestamp": "2026-12-18T00:31:06.246270+00:00",
-        "symbol": "SPY",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.6,
-        "ml_probability": 0.4287,
-        "sentiment_score": null,
-        "combined_score": 0.4287,
-        "llm_provider": "no_news",
-        "llm_model": "none",
-        "headlines_count": 0,
-        "reason": "AI SIZED (0.60x size) | ML=42.9%, News=no_news, Combined=42.9%",
-        "news_summary": "No recent Alpaca news headlines; relying on Local ML ensemble."
-      },
-      {
-        "timestamp": "2026-12-18T00:30:46.147316+00:00",
-        "symbol": "TE",
-        "approved": true,
-        "verdict": "APPROVED",
-        "size_multiplier": 0.55,
-        "ml_probability": 0.4286,
-        "sentiment_score": -0.217,
-        "combined_score": 0.4156,
-        "llm_provider": "lexicon_fallback",
-        "llm_model": "financial-lexicon-v1",
-        "headlines_count": 5,
-        "reason": "AI SIZED (0.55x size) | ML=42.9%, News=-0.22 (lexicon_fallback), Combined=41.6%",
-        "news_summary": "Local news lexicon (5 headlines, bearish -0.22): T1 Energy Announces Launch of Proposed Public Offering"
-      },
-      {
-        "timestamp": "2026-12-18T00:30:46.128019+00:00",
         "symbol": "SPY",
         "approved": true,
         "verdict": "APPROVED",
