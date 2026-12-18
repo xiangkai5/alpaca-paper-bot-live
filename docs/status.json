@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:29:33Z",
+  "updated_at": "2026-12-18T12:31:50Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7721,6 +7721,42 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-18T12:31:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for STAN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:31:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TITC",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:31:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TASE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:29:34Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-18T12:29:33Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8714,42 +8750,6 @@
       "event_type": "SYSTEM",
       "symbol": "",
       "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:45:07Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:44:51Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:44:35Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:44:35Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for STAN",
       "fields": {}
     }
   ],
