@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:07:55Z",
+  "updated_at": "2026-12-18T12:10:10Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7721,6 +7721,42 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-18T12:10:10Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for STAN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:10:10Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TITC",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:10:10Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TASE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:07:56Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-18T12:07:54Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8681,51 +8717,6 @@
       "symbol": "",
       "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:33:44Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:33:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:33:12Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T11:33:12Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "V",
-      "summary": "BREAKOUT_SIGNAL | symbol=V | suggested_buy=$423.92 | vol=4.6x | score=92 | sl=$423.21 | tp=$425.79 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): Visa Expands Cardholder Benefits and Launches New Installment Credenti",
-      "fields": {
-        "symbol": "V",
-        "suggested_buy": "$423.92",
-        "vol": "4.6x",
-        "score": "92",
-        "sl": "$423.21",
-        "tp": "$425.79",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Visa Expands Cardholder Benefits and Launches New Installment Credenti"
-      }
     }
   ],
   "ai_engine": {
