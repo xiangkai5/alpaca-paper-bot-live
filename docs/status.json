@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:05:39Z",
+  "updated_at": "2026-12-18T12:07:55Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7721,6 +7721,42 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-18T12:07:54Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for STAN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:07:54Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TITC",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:07:54Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TASE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-18T12:05:41Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-18T12:05:39Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8689,78 +8725,6 @@
         "tp": "$425.79",
         "source": "NEWS+VOLUME",
         "summary": "Local news lexicon (5 headlines, neutral +0.00): Visa Expands Cardholder Benefits and Launches New Installment Credenti"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T11:33:12Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "ANET",
-      "summary": "BREAKOUT_SIGNAL | symbol=ANET | suggested_buy=$219.66 | vol=10.8x | score=95 | sl=$218.87 | tp=$221.77 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): Arista Networks Insider Sells Shares Worth $57.4 Million",
-      "fields": {
-        "symbol": "ANET",
-        "suggested_buy": "$219.66",
-        "vol": "10.8x",
-        "score": "95",
-        "sl": "$218.87",
-        "tp": "$221.77",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Arista Networks Insider Sells Shares Worth $57.4 Million"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T11:33:12Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "AME",
-      "summary": "BREAKOUT_SIGNAL | symbol=AME | suggested_buy=$236.61 | vol=17.2x | score=93 | sl=$236.05 | tp=$238.10 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.13): Jefferies Initiates Coverage of AMETEK with Buy Rating",
-      "fields": {
-        "symbol": "AME",
-        "suggested_buy": "$236.61",
-        "vol": "17.2x",
-        "score": "93",
-        "sl": "$236.05",
-        "tp": "$238.10",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, neutral +0.13): Jefferies Initiates Coverage of AMETEK with Buy Rating"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T11:33:12Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "OKE",
-      "summary": "BREAKOUT_SIGNAL | symbol=OKE | suggested_buy=$88.56 | vol=7.9x | score=93 | sl=$88.36 | tp=$89.08 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bearish -0.30): Wells Fargo Downgrades ONEOK to Equalweight From Overweight, Price Tar",
-      "fields": {
-        "symbol": "OKE",
-        "suggested_buy": "$88.56",
-        "vol": "7.9x",
-        "score": "93",
-        "sl": "$88.36",
-        "tp": "$89.08",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, bearish -0.30): Wells Fargo Downgrades ONEOK to Equalweight From Overweight, Price Tar"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T11:33:12Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "QCOM",
-      "summary": "BREAKOUT_SIGNAL | symbol=QCOM | suggested_buy=$168.08 | vol=12.9x | score=93 | sl=$167.30 | tp=$170.17 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): Qualcomm to Reduce Alphawave Workforce by About 5%",
-      "fields": {
-        "symbol": "QCOM",
-        "suggested_buy": "$168.08",
-        "vol": "12.9x",
-        "score": "93",
-        "sl": "$167.30",
-        "tp": "$170.17",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Qualcomm to Reduce Alphawave Workforce by About 5%"
       }
     }
   ],
