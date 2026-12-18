@@ -131,6 +131,12 @@ jobs:
           AI_MIN_SIZE_MULTIPLIER: "0.50"
           AI_MAX_SIZE_MULTIPLIER: "1.50"
 
+          # Market-Wide Breaking News & Early High-Volume Breakout Radar (Signal-Only Profit Tracker)
+          BREAKOUT_RADAR_ENABLED: "true"
+          SIGNAL_ONLY_MODE: "true"
+          BREAKOUT_SIM_STAKE: "1000"
+          BREAKOUT_SCAN_INTERVAL_SECONDS: "120"
+
           # Auto-publish live dashboard updates every 2 minutes directly from main.py
           GITHUB_PAGES_ENABLED: "true"
           GITHUB_PAGES_AUTO_PUSH: "true"

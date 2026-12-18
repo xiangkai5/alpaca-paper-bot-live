@@ -205,6 +205,32 @@ class StateStore:
                     submitted_at TEXT NOT NULL,
                     updated_at TEXT NOT NULL
                 );
+
+                CREATE TABLE IF NOT EXISTS breakout_signals (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    detected_at TEXT NOT NULL,
+                    symbol TEXT NOT NULL,
+                    suggested_buy_price REAL NOT NULL,
+                    current_price REAL NOT NULL,
+                    peak_price REAL NOT NULL,
+                    trough_price REAL NOT NULL,
+                    stop_loss REAL NOT NULL,
+                    take_profit REAL NOT NULL,
+                    volume_ratio REAL NOT NULL,
+                    rsi REAL NOT NULL,
+                    breakout_pct REAL NOT NULL,
+                    signal_score REAL NOT NULL,
+                    source_tag TEXT NOT NULL,
+                    catalyst_headline TEXT,
+                    ai_summary TEXT,
+                    sentiment_score REAL,
+                    sim_invested REAL NOT NULL DEFAULT 1000.0,
+                    status TEXT NOT NULL DEFAULT 'TRACKING',
+                    resolved_at TEXT,
+                    updated_at TEXT NOT NULL
+                );
+                CREATE INDEX IF NOT EXISTS idx_breakout_signals_sym
+                    ON breakout_signals(symbol, detected_at DESC);
                 """
             )
 
@@ -594,3 +620,212 @@ class StateStore:
             realized_pnl=float(row["realized_pnl"]),
             updated_at=row["updated_at"],
         )
+
+    # ------------------------------------------------------------------
+    # Market-Wide News & Breakout Signal Tracker ("If I Really Bought It")
+    # ------------------------------------------------------------------
+
+    def has_recent_breakout_signal(self, symbol: str, cooldown_minutes: int = 120) -> bool:
+        """Return True if a suggestion for `symbol` was recorded within `cooldown_minutes` or is still TRACKING."""
+        sym = symbol.upper()
+        with self._connect() as conn:
+            row = conn.execute(
+                """
+                SELECT detected_at, status FROM breakout_signals
+                WHERE symbol = ?
+                ORDER BY id DESC LIMIT 1
+                """,
+                (sym,),
+            ).fetchone()
+        if row is None:
+            return False
+        if row["status"] == "TRACKING":
+            return True
+        try:
+            dt = datetime.fromisoformat(str(row["detected_at"]).replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            age_min = (datetime.now(timezone.utc) - dt).total_seconds() / 60.0
+            return age_min < cooldown_minutes
+        except ValueError:
+            return False
+
+    def record_breakout_signal(
+        self,
+        *,
+        symbol: str,
+        suggested_buy_price: float,
+        stop_loss: float,
+        take_profit: float,
+        volume_ratio: float,
+        rsi: float,
+        breakout_pct: float,
+        signal_score: float,
+        source_tag: str,
+        catalyst_headline: str = "",
+        ai_summary: str = "",
+        sentiment_score: float | None = None,
+        sim_invested: float = 1000.0,
+        detected_at: str | None = None,
+    ) -> int:
+        """Persist a new early breakout suggestion for live paper-profit tracking."""
+        now_iso = detected_at or utc_now_iso()
+        px = round(float(suggested_buy_price), 4)
+        with self._connect() as conn:
+            cur = conn.execute(
+                """
+                INSERT INTO breakout_signals (
+                    detected_at, symbol, suggested_buy_price, current_price,
+                    peak_price, trough_price, stop_loss, take_profit,
+                    volume_ratio, rsi, breakout_pct, signal_score, source_tag,
+                    catalyst_headline, ai_summary, sentiment_score,
+                    sim_invested, status, resolved_at, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'TRACKING', NULL, ?)
+                """,
+                (
+                    now_iso,
+                    symbol.upper(),
+                    px,
+                    px,
+                    px,
+                    px,
+                    round(float(stop_loss), 4),
+                    round(float(take_profit), 4),
+                    round(float(volume_ratio), 2),
+                    round(float(rsi), 1),
+                    round(float(breakout_pct), 2),
+                    round(float(signal_score), 1),
+                    source_tag,
+                    catalyst_headline[:180],
+                    ai_summary[:240],
+                    round(float(sentiment_score), 3) if sentiment_score is not None else None,
+                    round(float(sim_invested), 2),
+                    now_iso,
+                ),
+            )
+            return int(cur.lastrowid or 0)
+
+    def update_breakout_signal_prices(self, live_prices: dict[str, float]) -> int:
+        """Refresh current_price, peak/trough, and HIT_TARGET/HIT_STOP status on tracked signals."""
+        if not live_prices:
+            return 0
+        norm = {k.upper(): float(v) for k, v in live_prices.items() if v and v > 0}
+        if not norm:
+            return 0
+        now_iso = utc_now_iso()
+        updated = 0
+        with self._connect() as conn:
+            rows = conn.execute(
+                "SELECT * FROM breakout_signals ORDER BY id DESC LIMIT 100"
+            ).fetchall()
+            for r in rows:
+                sym = r["symbol"]
+                px = norm.get(sym)
+                if px is None:
+                    continue
+                new_peak = max(float(r["peak_price"]), px)
+                new_trough = min(float(r["trough_price"]), px)
+                status = r["status"]
+                resolved_at = r["resolved_at"]
+                if status == "TRACKING":
+                    if px >= float(r["take_profit"]):
+                        status = "HIT_TARGET"
+                        resolved_at = now_iso
+                    elif px <= float(r["stop_loss"]):
+                        status = "HIT_STOP"
+                        resolved_at = now_iso
+                conn.execute(
+                    """
+                    UPDATE breakout_signals
+                    SET current_price = ?, peak_price = ?, trough_price = ?,
+                        status = ?, resolved_at = ?, updated_at = ?
+                    WHERE id = ?
+                    """,
+                    (round(px, 4), round(new_peak, 4), round(new_trough, 4), status, resolved_at, now_iso, r["id"]),
+                )
+                updated += 1
+        return updated
+
+    def get_breakout_signals(self, limit: int = 80) -> list[dict[str, object]]:
+        """Return recent breakout suggestions enriched with live simulated profit ($1,000/signal)."""
+        with self._connect() as conn:
+            rows = conn.execute(
+                "SELECT * FROM breakout_signals ORDER BY id DESC LIMIT ?",
+                (limit,),
+            ).fetchall()
+        out: list[dict[str, object]] = []
+        for r in rows:
+            buy_px = float(r["suggested_buy_price"])
+            curr_px = float(r["current_price"])
+            peak_px = float(r["peak_price"])
+            invested = float(r["sim_invested"] or 1000.0)
+            ret_pct = ((curr_px - buy_px) / buy_px * 100.0) if buy_px > 0 else 0.0
+            max_gain_pct = ((peak_px - buy_px) / buy_px * 100.0) if buy_px > 0 else 0.0
+            sim_pnl_usd = (ret_pct / 100.0) * invested
+            out.append(
+                {
+                    "id": int(r["id"]),
+                    "detected_at": r["detected_at"],
+                    "symbol": r["symbol"],
+                    "suggested_buy_price": round(buy_px, 2),
+                    "current_price": round(curr_px, 2),
+                    "peak_price": round(peak_px, 2),
+                    "stop_loss": round(float(r["stop_loss"]), 2),
+                    "take_profit": round(float(r["take_profit"]), 2),
+                    "volume_ratio": round(float(r["volume_ratio"]), 2),
+                    "rsi": round(float(r["rsi"]), 1),
+                    "breakout_pct": round(float(r["breakout_pct"]), 2),
+                    "signal_score": round(float(r["signal_score"]), 1),
+                    "source_tag": r["source_tag"],
+                    "catalyst_headline": r["catalyst_headline"] or "",
+                    "ai_summary": r["ai_summary"] or "",
+                    "sentiment_score": r["sentiment_score"],
+                    "sim_invested": round(invested, 2),
+                    "sim_pnl_usd": round(sim_pnl_usd, 2),
+                    "sim_pnl_pct": round(ret_pct, 2),
+                    "max_gain_pct": round(max_gain_pct, 2),
+                    "status": r["status"],
+                    "updated_at": r["updated_at"],
+                }
+            )
+        return out
+
+    def get_breakout_signal_summary(self, limit: int = 80) -> dict[str, object]:
+        """Aggregate win rate, avg return, best breakout, and total simulated profit."""
+        signals = self.get_breakout_signals(limit=limit)
+        total = len(signals)
+        if total == 0:
+            return {
+                "total_signals": 0,
+                "tracking_count": 0,
+                "hit_target_count": 0,
+                "hit_stop_count": 0,
+                "green_count": 0,
+                "green_rate_pct": 0.0,
+                "avg_return_pct": 0.0,
+                "total_sim_pnl_usd": 0.0,
+                "best_signal": None,
+            }
+        tracking = sum(1 for s in signals if s["status"] == "TRACKING")
+        hit_tp = sum(1 for s in signals if s["status"] == "HIT_TARGET")
+        hit_sl = sum(1 for s in signals if s["status"] == "HIT_STOP")
+        green = sum(1 for s in signals if float(s["sim_pnl_pct"]) > 0)
+        avg_ret = sum(float(s["sim_pnl_pct"]) for s in signals) / total
+        total_pnl = sum(float(s["sim_pnl_usd"]) for s in signals)
+        best = max(signals, key=lambda s: float(s["max_gain_pct"]))
+        return {
+            "total_signals": total,
+            "tracking_count": tracking,
+            "hit_target_count": hit_tp,
+            "hit_stop_count": hit_sl,
+            "green_count": green,
+            "green_rate_pct": round((green / total) * 100.0, 1),
+            "avg_return_pct": round(avg_ret, 2),
+            "total_sim_pnl_usd": round(total_pnl, 2),
+            "best_signal": {
+                "symbol": best["symbol"],
+                "max_gain_pct": best["max_gain_pct"],
+                "sim_pnl_pct": best["sim_pnl_pct"],
+            },
+        }
+

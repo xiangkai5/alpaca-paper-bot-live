@@ -529,6 +529,7 @@ class GitHubPagesPublisher:
         force_push: bool = False,
         state_store: StateStore | None = None,
         ai_status: dict[str, Any] | None = None,
+        breakout_radar: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         """Write sanitized `docs/status.json` and `docs/trades.csv`, then push if enabled."""
         now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -682,7 +683,53 @@ class GitHubPagesPublisher:
             "equity_history": history,
             "audit_events": audit_events,
             "ai_engine": ai_status,
+            "breakout_radar": breakout_radar,
         }
+
+        if breakout_radar and isinstance(breakout_radar.get("signals"), list):
+            sig_csv_path = self.docs_dir / "signals.csv"
+            sig_headers = [
+                "Detected (UTC)",
+                "Symbol",
+                "Source",
+                "Score",
+                "Vol Surge",
+                "Suggested Buy ($)",
+                "Current Price ($)",
+                "Peak Price ($)",
+                "Stop Loss ($)",
+                "Take Profit ($)",
+                "Live Return (%)",
+                "If Bought $1k ($)",
+                "Max Gain (%)",
+                "Status",
+                "Catalyst Headline",
+                "AI Summary",
+            ]
+            tmp_sig = sig_csv_path.with_suffix(".csv.tmp")
+            with tmp_sig.open("w", newline="", encoding="utf-8") as fh:
+                writer = csv.writer(fh)
+                writer.writerow(sig_headers)
+                for s in breakout_radar["signals"]:
+                    writer.writerow([
+                        s.get("detected_at", ""),
+                        s.get("symbol", ""),
+                        s.get("source_tag", ""),
+                        s.get("signal_score", ""),
+                        f"{s.get('volume_ratio', '')}x",
+                        s.get("suggested_buy_price", ""),
+                        s.get("current_price", ""),
+                        s.get("peak_price", ""),
+                        s.get("stop_loss", ""),
+                        s.get("take_profit", ""),
+                        f"{s.get('sim_pnl_pct', 0):+.2f}%",
+                        f"{s.get('sim_pnl_usd', 0):+.2f}",
+                        f"{s.get('max_gain_pct', 0):+.2f}%",
+                        s.get("status", ""),
+                        s.get("catalyst_headline", ""),
+                        s.get("ai_summary", ""),
+                    ])
+            tmp_sig.replace(sig_csv_path)
 
         tmp_json = self.status_json_path.with_suffix(".json.tmp")
         tmp_json.write_text(json.dumps(payload, indent=2), encoding="utf-8")
@@ -694,7 +741,7 @@ class GitHubPagesPublisher:
         return payload
 
     def _maybe_git_push(self, force: bool = False) -> bool:
-        """Commit and push ONLY sanitized `docs/status.json` and `docs/trades.csv` to GitHub."""
+        """Commit and push ONLY sanitized `docs/status.json`, `docs/trades.csv`, and `docs/signals.csv`."""
         now_mono = time.monotonic()
         if not force and (now_mono - self._last_push_mono) < self.push_interval_seconds:
             return False
@@ -704,8 +751,11 @@ class GitHubPagesPublisher:
             return False
 
         try:
+            files_to_add = ["docs/status.json", "docs/trades.csv"]
+            if (self.docs_dir / "signals.csv").exists():
+                files_to_add.append("docs/signals.csv")
             subprocess.run(
-                ["git", "add", "docs/status.json", "docs/trades.csv"],
+                ["git", "add", *files_to_add],
                 cwd=str(repo_root),
                 check=True,
                 capture_output=True,

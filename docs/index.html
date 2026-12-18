@@ -70,6 +70,53 @@
       </article>
     </section>
 
+    <!-- Market-Wide Breaking News & Early High-Volume Breakout Radar ("If I Really Bought It") -->
+    <section class="section-card" id="radar-section" aria-label="Market-Wide News and Early Breakout Radar">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Market-Wide News &amp; Early Volume Breakout Radar</h2>
+          <span class="section-caption" id="radar-caption">Scanning the entire US stock market for breaking news + sudden high-volume breakouts · Tracking live simulated profit vs. Suggested Buy Price</span>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <span class="tag tag-active" id="radar-mode-badge">Signal Radar Active</span>
+          <a href="./signals.csv" download="signals.csv" class="btn" id="download-signals-btn">Export Signals CSV</a>
+        </div>
+      </div>
+
+      <div class="metrics-strip" id="radar-metrics-strip" aria-label="Breakout Radar Performance">
+        <div class="metric-item"><span class="metric-k">Signals Tracked</span><span class="metric-v" id="radar-total">0</span></div>
+        <div class="metric-item"><span class="metric-k">Currently Green</span><span class="metric-v" id="radar-green-rate">—</span></div>
+        <div class="metric-item"><span class="metric-k">Hit Target / Stop</span><span class="metric-v" id="radar-hits">0 / 0</span></div>
+        <div class="metric-item"><span class="metric-k">Avg Return / Signal</span><span class="metric-v" id="radar-avg-ret">—</span></div>
+        <div class="metric-item"><span class="metric-k">If Bought ($1k each)</span><span class="metric-v" id="radar-sim-pnl">—</span></div>
+        <div class="metric-item"><span class="metric-k">Best Breakout Peak</span><span class="metric-v num-pos" id="radar-best">—</span></div>
+        <div class="metric-item"><span class="metric-k">Market Scanned</span><span class="metric-v" id="radar-scanned">—</span></div>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Symbol</th>
+              <th>Source</th>
+              <th class="num">Vol Surge</th>
+              <th class="num">Suggested Buy</th>
+              <th class="num">Current Price</th>
+              <th class="num">Peak (Max %)</th>
+              <th class="num">SL / TP</th>
+              <th class="num">If Bought ($1k)</th>
+              <th>Status</th>
+              <th>News &amp; Catalyst</th>
+            </tr>
+          </thead>
+          <tbody id="radar-signals-body">
+            <tr><td colspan="11" class="empty-row">Scanning entire US stock market for sudden high-volume breakouts &amp; breaking news…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <!-- Profit Breakdown by Day / Month / Year / Week / Symbol -->
     <section class="section-card" aria-label="Profit Breakdown by Timeframe and Ticker">
       <div class="section-head">

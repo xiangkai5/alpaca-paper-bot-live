@@ -1118,10 +1118,119 @@
       : "—";
     els.statVolume.textContent = fmtMoney(ps.total_notional_traded ?? 0);
 
+  function renderBreakoutRadar(radar) {
+    const section = document.getElementById("radar-section");
+    if (!section) return;
+    if (!radar || !radar.enabled) {
+      section.hidden = true;
+      return;
+    }
+    section.hidden = false;
+
+    const badge = document.getElementById("radar-mode-badge");
+    const caption = document.getElementById("radar-caption");
+    const totalEl = document.getElementById("radar-total");
+    const greenEl = document.getElementById("radar-green-rate");
+    const hitsEl = document.getElementById("radar-hits");
+    const avgEl = document.getElementById("radar-avg-ret");
+    const pnlEl = document.getElementById("radar-sim-pnl");
+    const bestEl = document.getElementById("radar-best");
+    const scanEl = document.getElementById("radar-scanned");
+    const tbody = document.getElementById("radar-signals-body");
+
+    const sum = radar.summary || {};
+    const signals = radar.signals || [];
+    const stake = Number(radar.sim_stake || 1000);
+
+    if (badge) {
+      badge.textContent = radar.signal_only_mode
+        ? "Signal-Only Radar (Auto-Buy Paused)"
+        : "Breakout Radar Active";
+      badge.className = "tag tag-active";
+    }
+    if (caption) {
+      caption.textContent = `Market-wide breaking news (${radar.news_tickers_count || 0} tickers) + top movers (${
+        radar.scanned_candidates || 0
+      } scanned) · Live simulated profit on $${stake.toLocaleString()} per suggested buy`;
+    }
+
+    if (totalEl) totalEl.textContent = `${sum.total_signals || 0} (${sum.tracking_count || 0} live)`;
+    if (greenEl) {
+      greenEl.textContent =
+        sum.total_signals > 0
+          ? `${Number(sum.green_rate_pct || 0).toFixed(1)}% (${sum.green_count || 0}/${sum.total_signals})`
+          : "—";
+    }
+    if (hitsEl) hitsEl.textContent = `${sum.hit_target_count || 0} TP / ${sum.hit_stop_count || 0} SL`;
+    if (avgEl) {
+      avgEl.className = `metric-v ${pnlClass(sum.avg_return_pct)}`;
+      avgEl.textContent = sum.total_signals > 0 ? fmtPct(sum.avg_return_pct) : "—";
+    }
+    if (pnlEl) {
+      pnlEl.className = `metric-v ${pnlClass(sum.total_sim_pnl_usd)}`;
+      pnlEl.textContent = sum.total_signals > 0 ? fmtMoney(sum.total_sim_pnl_usd, true) : "—";
+    }
+    if (bestEl) {
+      bestEl.textContent = sum.best_signal
+        ? `${sum.best_signal.symbol} +${Number(sum.best_signal.max_gain_pct || 0).toFixed(2)}%`
+        : "—";
+    }
+    if (scanEl) {
+      scanEl.textContent = `${radar.scanned_candidates || 0} tickers (${radar.news_tickers_count || 0} news)`;
+    }
+
+    if (!tbody) return;
+    if (!signals.length) {
+      tbody.innerHTML =
+        '<tr><td colspan="11" class="empty-row">Radar armed — waiting for the next sudden high-volume early breakout across the US stock market.</td></tr>';
+      return;
+    }
+
+    tbody.innerHTML = signals
+      .map((s) => {
+        const pCls = pnlClass(s.sim_pnl_usd);
+        const statusCls =
+          s.status === "HIT_TARGET"
+            ? "badge-buy"
+            : s.status === "HIT_STOP"
+            ? "badge-sell"
+            : "badge-open";
+        const srcCls = s.source_tag === "NEWS+VOLUME" ? "badge-order" : "badge-neutral";
+        const catalyst = s.catalyst_headline
+          ? `<strong>${escapeHtml(s.catalyst_headline)}</strong>${
+              s.ai_summary ? `<div style="margin-top:2px;color:var(--text-muted)">${escapeHtml(s.ai_summary)}</div>` : ""
+            }`
+          : escapeHtml(s.ai_summary || "High-volume early breakout");
+        return `
+          <tr>
+            <td class="num" style="text-align:left;color:var(--text-secondary)">${escapeHtml(
+              formatTimestamp(s.detected_at)
+            )}</td>
+            <td class="sym-cell">${escapeHtml(s.symbol)}</td>
+            <td><span class="badge ${srcCls}">${escapeHtml(s.source_tag)}</span></td>
+            <td class="num"><strong>${Number(s.volume_ratio || 0).toFixed(1)}x</strong></td>
+            <td class="num"><strong>${fmtMoney(s.suggested_buy_price)}</strong></td>
+            <td class="num">${fmtMoney(s.current_price)}</td>
+            <td class="num num-pos">${fmtMoney(s.peak_price)}<span class="sub-val">+${Number(
+          s.max_gain_pct || 0
+        ).toFixed(2)}%</span></td>
+            <td class="num">${fmtMoney(s.stop_loss)}<span class="sub-val">${fmtMoney(s.take_profit)}</span></td>
+            <td class="num ${pCls}"><strong>${fmtMoney(s.sim_pnl_usd, true)}</strong><span class="sub-val">${fmtPct(
+          s.sim_pnl_pct
+        )}</span></td>
+            <td><span class="badge ${statusCls}">${escapeHtml(s.status)}</span></td>
+            <td style="max-width:340px;white-space:normal;font-size:12px;color:var(--text-secondary)">${catalyst}</td>
+          </tr>
+        `;
+      })
+      .join("");
+  }
+
     renderPeriodBreakdown(bd);
     renderInteractiveChart(data);
     renderPositions(data.open_positions || [], data.open_orders || []);
     renderTrades(data.trades || []);
+    renderBreakoutRadar(data.breakout_radar || null);
     renderAIEngine(data.ai_engine || null);
     renderAuditLog(data.audit_events || []);
   }

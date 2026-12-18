@@ -121,6 +121,12 @@ class BotConfig:
     dynamic_screener_top: int = 12
     dynamic_screener_refresh_seconds: int = 1800
 
+    # Market-Wide Breaking News & Early High-Volume Breakout Radar ("Suggested Buy" Tracker)
+    breakout_radar_enabled: bool = False
+    signal_only_mode: bool = False  # True = suggest & track live profit without placing new Alpaca orders
+    breakout_sim_stake: float = 1000.0
+    breakout_scan_interval_seconds: int = 120
+
     def __post_init__(self) -> None:
         normalized_url = self.alpaca_base_url.strip().rstrip("/")
         object.__setattr__(self, "alpaca_base_url", normalized_url)
@@ -284,5 +290,11 @@ class BotConfig:
             dynamic_screener_top=int(os.getenv("DYNAMIC_SCREENER_TOP", "12")),
             dynamic_screener_refresh_seconds=int(
                 os.getenv("DYNAMIC_SCREENER_REFRESH_SECONDS", "1800")
+            ),
+            breakout_radar_enabled=_parse_bool(os.getenv("BREAKOUT_RADAR_ENABLED"), False),
+            signal_only_mode=_parse_bool(os.getenv("SIGNAL_ONLY_MODE"), False),
+            breakout_sim_stake=float(os.getenv("BREAKOUT_SIM_STAKE", "1000.0")),
+            breakout_scan_interval_seconds=int(
+                os.getenv("BREAKOUT_SCAN_INTERVAL_SECONDS", "120")
             ),
         )

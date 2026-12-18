@@ -13,6 +13,11 @@ from typing import Any, Collection
 import schedule
 
 from ai_engine import HybridAIGatekeeper
+from breakout_radar import (
+    detect_early_volume_breakout,
+    fetch_market_wide_movers,
+    fetch_market_wide_news_candidates,
+)
 from broker import (
     AlpacaPaperBroker,
     BrokerOrder,
@@ -89,7 +94,164 @@ class AutonomousTradingBot:
         self._dynamic_symbols: list[str] = []
         self._last_screener_mono: float = 0.0
         self._recent_exit_mono: dict[str, float] = {}
+        self._last_radar_mono: float = 0.0
+        self._last_radar_scanned_count: int = 0
+        self._last_radar_news_count: int = 0
         self._last_rejection_key: dict[str, tuple[str, str]] = {}
+
+    def _run_breakout_radar(
+        self,
+        session: MarketSession,
+        clock: Any,
+        bars_by_symbol: dict[str, Any],
+        live_price_map: dict[str, float],
+    ) -> tuple[dict[str, Any] | None, bool]:
+        """Scan entire US market for breaking news + early high-volume breakouts and track live profit."""
+        if not self.config.breakout_radar_enabled:
+            return None, False
+
+        existing_signals = self.state.get_breakout_signals(limit=80)
+        tracked_syms = list({str(s["symbol"]) for s in existing_signals if s.get("symbol")})
+
+        # Refresh live prices for all tracked breakout suggestions every cycle
+        radar_prices = dict(live_price_map)
+        missing_tracked = [s for s in tracked_syms if s not in radar_prices]
+        if missing_tracked:
+            try:
+                extra_snaps = self.data_feed.fetch_live_snapshots(
+                    missing_tracked,
+                    use_overnight_feed=(session == MarketSession.OVERNIGHT),
+                    reference_time=clock.timestamp,
+                )
+                for sym, snap in extra_snaps.items():
+                    if snap and snap.price > 0:
+                        radar_prices[sym] = snap.price
+            except Exception as exc:
+                self.audit.log_error(f"Breakout radar tracked-price refresh error: {exc}")
+
+        self.state.update_breakout_signal_prices(radar_prices)
+
+        new_signals_found = False
+        now_mono = time.monotonic()
+        if (now_mono - self._last_radar_mono) >= self.config.breakout_scan_interval_seconds:
+            self._last_radar_mono = now_mono
+            try:
+                news_map = fetch_market_wide_news_candidates(
+                    self.config, limit=50, logger=self.audit.logger
+                )
+                movers = fetch_market_wide_movers(
+                    self.config,
+                    top=20,
+                    min_price=max(5.0, self.config.min_entry_price),
+                    logger=self.audit.logger,
+                )
+                self._last_radar_news_count = len(news_map)
+
+                # Prioritize tickers with breaking news + top market movers (cap 40 for speed)
+                candidates: list[str] = []
+                seen_c: set[str] = set()
+                for sym in (*news_map.keys(), *movers):
+                    if sym not in seen_c:
+                        seen_c.add(sym)
+                        candidates.append(sym)
+                    if len(candidates) >= 40:
+                        break
+                self._last_radar_scanned_count = len(candidates)
+
+                # Fetch 5-min bars for candidates not already in our bar cache
+                need_bars = [s for s in candidates if s not in bars_by_symbol]
+                radar_bars: dict[str, Any] = {
+                    s: bars_by_symbol[s] for s in candidates if s in bars_by_symbol
+                }
+                if need_bars:
+                    fetched = self.data_feed.fetch_hourly_bars(need_bars)
+                    radar_bars.update(fetched)
+
+                radar_snaps = self.data_feed.fetch_live_snapshots(
+                    candidates,
+                    use_overnight_feed=(session == MarketSession.OVERNIGHT),
+                    reference_time=clock.timestamp,
+                )
+                freq = self.data_feed.pandas_freq
+                min_px = max(5.0, self.config.min_entry_price)
+                relax_vol = session.is_extended and self.config.relax_volume_extended_hours
+
+                for sym in candidates:
+                    snap = radar_snaps.get(sym)
+                    if snap and snap.price > 0:
+                        radar_prices[sym] = snap.price
+                    if self.state.has_recent_breakout_signal(sym, cooldown_minutes=120):
+                        continue
+                    df = MarketDataFeed.merge_live_snapshot_into_bars(
+                        radar_bars.get(sym), snap, freq=freq
+                    )
+                    suggestion = detect_early_volume_breakout(
+                        symbol=sym,
+                        df=df,
+                        news_items=news_map.get(sym),
+                        min_price=min_px,
+                        atr_stop_mult=self.config.atr_stop_multiplier,
+                        atr_tp_mult=max(3.0, self.config.atr_tp_multiplier),
+                        relax_volume=relax_vol,
+                    )
+                    if suggestion is None:
+                        continue
+
+                    # Enrich catalyst summary & sentiment via Gemini / lexicon when available
+                    ai_summary = suggestion.ai_summary
+                    sentiment_score: float | None = None
+                    if self.config.ai_enabled and self.config.ai_llm_enabled:
+                        try:
+                            news_res = self.ai_gatekeeper.news_analyzer.analyze(
+                                symbol=sym,
+                                strategy_reason=suggestion.ai_summary,
+                            )
+                            if news_res.provider in {"gemini", "openai", "lexicon_fallback"}:
+                                sentiment_score = news_res.sentiment_score
+                                if news_res.summary:
+                                    ai_summary = news_res.summary
+                        except Exception:
+                            pass
+
+                    self.state.record_breakout_signal(
+                        symbol=suggestion.symbol,
+                        suggested_buy_price=suggestion.suggested_buy_price,
+                        stop_loss=suggestion.stop_loss,
+                        take_profit=suggestion.take_profit,
+                        volume_ratio=suggestion.volume_ratio,
+                        rsi=suggestion.rsi,
+                        breakout_pct=suggestion.breakout_pct,
+                        signal_score=suggestion.signal_score,
+                        source_tag=suggestion.source_tag,
+                        catalyst_headline=suggestion.catalyst_headline,
+                        ai_summary=ai_summary,
+                        sentiment_score=sentiment_score,
+                        sim_invested=self.config.breakout_sim_stake,
+                        detected_at=suggestion.detected_at,
+                    )
+                    new_signals_found = True
+                    self.audit.log_info(
+                        f"BREAKOUT_SIGNAL | symbol={suggestion.symbol} | "
+                        f"suggested_buy=${suggestion.suggested_buy_price:.2f} | "
+                        f"vol={suggestion.volume_ratio:.1f}x | score={suggestion.signal_score:.0f} | "
+                        f"sl=${suggestion.stop_loss:.2f} | tp=${suggestion.take_profit:.2f} | "
+                        f"source={suggestion.source_tag} | summary={ai_summary}"
+                    )
+
+                self.state.update_breakout_signal_prices(radar_prices)
+            except Exception as exc:
+                self.audit.log_error(f"Breakout radar scan error: {exc}")
+
+        payload = {
+            "enabled": True,
+            "signal_only_mode": self.config.signal_only_mode,
+            "sim_stake": self.config.breakout_sim_stake,
+            "scanned_candidates": self._last_radar_scanned_count,
+            "news_tickers_count": self._last_radar_news_count,
+            "summary": self.state.get_breakout_signal_summary(limit=80),
+            "signals": self.state.get_breakout_signals(limit=80),
+        }
+        return payload, new_signals_found
 
     def request_stop(self, *_args: Any) -> None:
         self._stop_requested = True
@@ -727,7 +889,7 @@ class AutonomousTradingBot:
             account = self.broker.get_account()
             open_orders = [o for o in open_orders if o.symbol not in stale_cancelled_buy_syms]
 
-        # Pass 2: Process BUY signals & log rejected signals
+        # Pass 2: Process BUY signals & log rejected signals (skipped in Signal-Only Breakout Radar mode)
         active_open_symbols = set(broker_positions.keys())
         pending_buy_symbols = {
             o.symbol for o in open_orders if o.side == "buy"
@@ -740,7 +902,7 @@ class AutonomousTradingBot:
                 max(0.0, self.config.max_trading_capital - current_open_exposure),
             )
 
-        for dec in decisions:
+        for dec in ([] if self.config.signal_only_mode else decisions):
             if dec.action == SignalAction.HOLD and dec.symbol not in active_open_symbols:
                 self._log_rejection_deduped(
                     symbol=dec.symbol,
@@ -943,6 +1105,13 @@ class AutonomousTradingBot:
             unrealized_pnl=sum(p.unrealized_pl for p in latest_positions.values()),
         )
 
+        breakout_radar_payload, new_breakout_found = self._run_breakout_radar(
+            session=session,
+            clock=clock,
+            bars_by_symbol=bars_by_symbol,
+            live_price_map=live_price_map,
+        )
+
         had_trade_activity = bool(summary.entries_submitted or summary.exits_submitted)
         published_payload: dict[str, Any] | None = None
         if self.publisher is not None:
@@ -956,9 +1125,10 @@ class AutonomousTradingBot:
                     tracked_positions=tracked_positions,
                     open_orders=latest_orders,
                     live_prices=live_price_map,
-                    force_push=had_trade_activity,
+                    force_push=had_trade_activity or new_breakout_found,
                     state_store=self.state,
                     ai_status=self.ai_gatekeeper.get_status_payload(),
+                    breakout_radar=breakout_radar_payload,
                 )
             except Exception as exc:
                 self.audit.log_error(f"Dashboard publish error: {exc}", exc_info=True)
