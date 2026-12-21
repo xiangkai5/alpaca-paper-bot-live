@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-19T00:44:26Z",
+  "updated_at": "2026-12-21T01:59:15Z",
   "mode": "PAPER TRADING (SIMULATED)",
-  "session": "AFTER_HOURS",
+  "session": "OVERNIGHT",
   "strategy": "PureMomentumEMA9_21_5M",
   "timeframe": "5Min",
   "scan_interval_seconds": 15,
   "watchlist_count": 29,
   "account": {
-    "equity": 890.73,
-    "starting_daily_equity": 889.55,
-    "cash": 890.73,
-    "buying_power": 890.73,
-    "daily_pnl": 1.18,
-    "daily_pnl_pct": 0.13,
+    "equity": 890.69,
+    "starting_daily_equity": 890.69,
+    "cash": 890.69,
+    "buying_power": 890.69,
+    "daily_pnl": 0.0,
+    "daily_pnl_pct": 0.0,
     "unrealized_pnl": 0.0,
     "realized_pnl": -65.27,
     "circuit_breaker_triggered": false,
@@ -42,13 +42,13 @@
   },
   "pnl_breakdown": {
     "summary": {
-      "today_date": "2026-12-18",
-      "today_realized_pnl": -18.47,
+      "today_date": "2026-12-20",
+      "today_realized_pnl": 0.0,
       "today_unrealized_pnl": 0,
-      "today_total_pnl": -18.47,
-      "today_trades": 7,
-      "today_wins": 2,
-      "today_losses": 5,
+      "today_total_pnl": 0.0,
+      "today_trades": 0,
+      "today_wins": 0,
+      "today_losses": 0,
       "mtd_key": "2026-12",
       "mtd_label": "Dec 2026",
       "mtd_realized_pnl": -65.27,
@@ -136,16 +136,35 @@
         "losses": 5,
         "win_rate_pct": 28.6,
         "realized_pnl": -18.47,
-        "unrealized_pnl": 0,
+        "unrealized_pnl": 0.0,
         "total_pnl": -18.47,
         "cumulative_realized_pnl": -65.27,
         "notional": 1178.97,
         "best_trade_pnl": 3.06,
         "worst_trade_pnl": -10.17,
-        "is_current": true,
+        "is_current": false,
         "starting_equity": 889.55,
         "ending_equity": 890.73,
         "equity_change": 1.18
+      },
+      {
+        "period": "2026-12-20",
+        "label": "Dec 20, 2026",
+        "trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": 0.0,
+        "realized_pnl": 0.0,
+        "unrealized_pnl": 0,
+        "total_pnl": 0.0,
+        "cumulative_realized_pnl": -65.27,
+        "notional": 0.0,
+        "best_trade_pnl": null,
+        "worst_trade_pnl": null,
+        "is_current": true,
+        "starting_equity": 890.69,
+        "ending_equity": 890.69,
+        "equity_change": 0.0
       }
     ],
     "weekly": [
@@ -1476,7 +1495,7 @@
       "Action": "SELL",
       "Qty": "5",
       "Entry Price": "56.65",
-      "Current Price": "59.94",
+      "Current Price": "59.86",
       "Exit Price": "55.38",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1498,7 +1517,7 @@
       "Action": "SELL",
       "Qty": "9",
       "Entry Price": "33.00",
-      "Current Price": "36.72",
+      "Current Price": "36.56",
       "Exit Price": "31.87",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1542,7 +1561,7 @@
       "Action": "SELL",
       "Qty": "5",
       "Entry Price": "5.18",
-      "Current Price": "4.78",
+      "Current Price": "4.87",
       "Exit Price": "5.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1564,7 +1583,7 @@
       "Action": "SELL",
       "Qty": "6",
       "Entry Price": "42.26",
-      "Current Price": "39.48",
+      "Current Price": "39.77",
       "Exit Price": "42.77",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1586,7 +1605,7 @@
       "Action": "BUY",
       "Qty": "5",
       "Entry Price": "5.18",
-      "Current Price": "4.78",
+      "Current Price": "4.87",
       "Exit Price": "",
       "Stop Loss": "5.10",
       "Take Profit": "5.33",
@@ -1608,7 +1627,7 @@
       "Action": "BUY",
       "Qty": "6",
       "Entry Price": "42.26",
-      "Current Price": "39.48",
+      "Current Price": "39.77",
       "Exit Price": "",
       "Stop Loss": "41.96",
       "Take Profit": "42.76",
@@ -1630,7 +1649,7 @@
       "Action": "SELL",
       "Qty": "3",
       "Entry Price": "92.60",
-      "Current Price": "93.67",
+      "Current Price": "94.39",
       "Exit Price": "90.93",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1674,7 +1693,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "5.06",
-      "Current Price": "4.78",
+      "Current Price": "4.87",
       "Exit Price": "4.99",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1696,7 +1715,7 @@
       "Action": "BUY",
       "Qty": "3",
       "Entry Price": "92.60",
-      "Current Price": "93.67",
+      "Current Price": "94.39",
       "Exit Price": "",
       "Stop Loss": "92.54",
       "Take Profit": "93.86",
@@ -1718,7 +1737,7 @@
       "Action": "SELL",
       "Qty": "7",
       "Entry Price": "44.60",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "43.34",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1740,7 +1759,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "5.06",
-      "Current Price": "4.78",
+      "Current Price": "4.87",
       "Exit Price": "",
       "Stop Loss": "5.00",
       "Take Profit": "5.19",
@@ -1762,7 +1781,7 @@
       "Action": "BUY",
       "Qty": "3",
       "Entry Price": "44.60",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "43.92",
       "Take Profit": "46.49",
@@ -1784,7 +1803,7 @@
       "Action": "SELL",
       "Qty": "4",
       "Entry Price": "58.51",
-      "Current Price": "58.87",
+      "Current Price": "57.88",
       "Exit Price": "58.13",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1806,7 +1825,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "51.48",
-      "Current Price": "53.84",
+      "Current Price": "53.56",
       "Exit Price": "51.48",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1828,7 +1847,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "51.48",
-      "Current Price": "53.84",
+      "Current Price": "53.56",
       "Exit Price": "",
       "Stop Loss": "51.23",
       "Take Profit": "52.09",
@@ -1850,7 +1869,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "71.52",
-      "Current Price": "73.16",
+      "Current Price": "73.81",
       "Exit Price": "71.52",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1872,7 +1891,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "58.51",
-      "Current Price": "58.87",
+      "Current Price": "57.88",
       "Exit Price": "",
       "Stop Loss": "58.22",
       "Take Profit": "59.38",
@@ -1894,7 +1913,7 @@
       "Action": "BUY",
       "Qty": "5",
       "Entry Price": "56.65",
-      "Current Price": "59.94",
+      "Current Price": "59.86",
       "Exit Price": "",
       "Stop Loss": "56.40",
       "Take Profit": "57.60",
@@ -1916,7 +1935,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "33.00",
-      "Current Price": "36.72",
+      "Current Price": "36.56",
       "Exit Price": "",
       "Stop Loss": "32.76",
       "Take Profit": "33.63",
@@ -1938,7 +1957,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "259.50",
-      "Current Price": "264.68",
+      "Current Price": "265.71",
       "Exit Price": "258.98",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1960,7 +1979,7 @@
       "Action": "SELL",
       "Qty": "3",
       "Entry Price": "92.82",
-      "Current Price": "93.67",
+      "Current Price": "94.39",
       "Exit Price": "93.13",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1982,7 +2001,7 @@
       "Action": "SELL",
       "Qty": "11",
       "Entry Price": "25.01",
-      "Current Price": "26.01",
+      "Current Price": "25.98",
       "Exit Price": "25.01",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2004,7 +2023,7 @@
       "Action": "BUY",
       "Qty": "3",
       "Entry Price": "92.82",
-      "Current Price": "93.67",
+      "Current Price": "94.39",
       "Exit Price": "",
       "Stop Loss": "92.51",
       "Take Profit": "93.65",
@@ -2026,7 +2045,7 @@
       "Action": "SELL",
       "Qty": "6",
       "Entry Price": "44.54",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "44.54",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2048,7 +2067,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "259.50",
-      "Current Price": "264.68",
+      "Current Price": "265.71",
       "Exit Price": "",
       "Stop Loss": "259.09",
       "Take Profit": "261.25",
@@ -2070,7 +2089,7 @@
       "Action": "BUY",
       "Qty": "6",
       "Entry Price": "44.54",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "44.17",
       "Take Profit": "45.46",
@@ -2092,7 +2111,7 @@
       "Action": "SELL",
       "Qty": "5",
       "Entry Price": "51.23",
-      "Current Price": "53.84",
+      "Current Price": "53.56",
       "Exit Price": "51.23",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2114,7 +2133,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "12.71",
-      "Current Price": "13.13",
+      "Current Price": "13.10",
       "Exit Price": "12.63",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2136,7 +2155,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "12.71",
-      "Current Price": "13.13",
+      "Current Price": "13.10",
       "Exit Price": "",
       "Stop Loss": "12.67",
       "Take Profit": "12.80",
@@ -2158,7 +2177,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "71.52",
-      "Current Price": "73.16",
+      "Current Price": "73.81",
       "Exit Price": "",
       "Stop Loss": "71.23",
       "Take Profit": "72.37",
@@ -2180,7 +2199,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "92.62",
-      "Current Price": "93.67",
+      "Current Price": "94.39",
       "Exit Price": "",
       "Stop Loss": "92.28",
       "Take Profit": "93.37",
@@ -2202,7 +2221,7 @@
       "Action": "BUY",
       "Qty": "5",
       "Entry Price": "51.23",
-      "Current Price": "53.84",
+      "Current Price": "53.56",
       "Exit Price": "",
       "Stop Loss": "51.04",
       "Take Profit": "51.76",
@@ -2224,7 +2243,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "259.93",
-      "Current Price": "264.68",
+      "Current Price": "265.71",
       "Exit Price": "",
       "Stop Loss": "259.60",
       "Take Profit": "261.55",
@@ -2246,7 +2265,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "44.47",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "44.47",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2268,7 +2287,7 @@
       "Action": "SELL",
       "Qty": "3",
       "Entry Price": "71.36",
-      "Current Price": "73.16",
+      "Current Price": "73.81",
       "Exit Price": "71.22",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2290,7 +2309,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "44.47",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "44.15",
       "Take Profit": "45.37",
@@ -2312,7 +2331,7 @@
       "Action": "BUY",
       "Qty": "3",
       "Entry Price": "71.36",
-      "Current Price": "73.16",
+      "Current Price": "73.81",
       "Exit Price": "",
       "Stop Loss": "71.27",
       "Take Profit": "72.31",
@@ -2334,7 +2353,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "55.70",
-      "Current Price": "59.94",
+      "Current Price": "59.86",
       "Exit Price": "",
       "Stop Loss": "55.43",
       "Take Profit": "56.41",
@@ -2356,7 +2375,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "259.52",
-      "Current Price": "264.68",
+      "Current Price": "265.71",
       "Exit Price": "",
       "Stop Loss": "258.99",
       "Take Profit": "260.85",
@@ -2422,7 +2441,7 @@
       "Action": "BUY",
       "Qty": "11",
       "Entry Price": "25.01",
-      "Current Price": "26.01",
+      "Current Price": "25.98",
       "Exit Price": "",
       "Stop Loss": "24.90",
       "Take Profit": "25.29",
@@ -2444,7 +2463,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "71.22",
-      "Current Price": "73.16",
+      "Current Price": "73.81",
       "Exit Price": "",
       "Stop Loss": "71.18",
       "Take Profit": "72.34",
@@ -2488,7 +2507,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "279.76",
-      "Current Price": "282.69",
+      "Current Price": "286.79",
       "Exit Price": "",
       "Stop Loss": "279.20",
       "Take Profit": "281.48",
@@ -2510,7 +2529,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "31.79",
-      "Current Price": "36.72",
+      "Current Price": "36.56",
       "Exit Price": "",
       "Stop Loss": "31.47",
       "Take Profit": "32.62",
@@ -2532,7 +2551,7 @@
       "Action": "BUY",
       "Qty": "22",
       "Entry Price": "12.64",
-      "Current Price": "13.13",
+      "Current Price": "13.10",
       "Exit Price": "",
       "Stop Loss": "12.55",
       "Take Profit": "12.86",
@@ -2554,7 +2573,7 @@
       "Action": "BUY",
       "Qty": "3",
       "Entry Price": "91.87",
-      "Current Price": "93.67",
+      "Current Price": "94.39",
       "Exit Price": "",
       "Stop Loss": "91.24",
       "Take Profit": "93.69",
@@ -2576,7 +2595,7 @@
       "Action": "BUY",
       "Qty": "5",
       "Entry Price": "57.95",
-      "Current Price": "58.87",
+      "Current Price": "57.88",
       "Exit Price": "",
       "Stop Loss": "57.48",
       "Take Profit": "59.23",
@@ -2598,7 +2617,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "282.69",
+      "Current Price": "286.79",
       "Exit Price": "266.45",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2620,7 +2639,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "29.93",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -2642,7 +2661,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2686,7 +2705,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "282.69",
+      "Current Price": "286.79",
       "Exit Price": "",
       "Stop Loss": "265.69",
       "Take Profit": "268.48",
@@ -2708,7 +2727,7 @@
       "Action": "SELL",
       "Qty": "4",
       "Entry Price": "30.11",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "29.94",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2730,7 +2749,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -2774,7 +2793,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "282.69",
+      "Current Price": "286.79",
       "Exit Price": "266.45",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2818,7 +2837,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2840,7 +2859,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "282.69",
+      "Current Price": "286.79",
       "Exit Price": "",
       "Stop Loss": "265.69",
       "Take Profit": "268.48",
@@ -2884,7 +2903,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -2906,7 +2925,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2928,7 +2947,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -2950,7 +2969,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2972,7 +2991,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "282.69",
+      "Current Price": "286.79",
       "Exit Price": "266.45",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3016,7 +3035,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "123.27",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -3038,7 +3057,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "30.11",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -3060,7 +3079,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "266.45",
-      "Current Price": "282.69",
+      "Current Price": "286.79",
       "Exit Price": "",
       "Stop Loss": "265.69",
       "Take Profit": "268.48",
@@ -3104,7 +3123,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "123.27",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "123.27",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3126,7 +3145,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "30.20",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "30.06",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3170,7 +3189,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "251.98",
-      "Current Price": "264.68",
+      "Current Price": "265.71",
       "Exit Price": "254.00",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3192,7 +3211,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.20",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.47",
       "Take Profit": "30.96",
@@ -3214,7 +3233,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "123.27",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "",
       "Stop Loss": "122.56",
       "Take Profit": "125.17",
@@ -3236,7 +3255,7 @@
       "Action": "SELL",
       "Qty": "5",
       "Entry Price": "30.16",
-      "Current Price": "36.72",
+      "Current Price": "36.56",
       "Exit Price": "30.66",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3258,7 +3277,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "12.11",
-      "Current Price": "13.13",
+      "Current Price": "13.10",
       "Exit Price": "12.11",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3280,7 +3299,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "12.11",
-      "Current Price": "13.13",
+      "Current Price": "13.10",
       "Exit Price": "",
       "Stop Loss": "12.04",
       "Take Profit": "12.28",
@@ -3302,7 +3321,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "12.09",
-      "Current Price": "13.13",
+      "Current Price": "13.10",
       "Exit Price": "12.09",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3324,7 +3343,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "12.09",
-      "Current Price": "13.13",
+      "Current Price": "13.10",
       "Exit Price": "",
       "Stop Loss": "12.03",
       "Take Profit": "12.26",
@@ -3346,7 +3365,7 @@
       "Action": "BUY",
       "Qty": "5",
       "Entry Price": "30.16",
-      "Current Price": "36.72",
+      "Current Price": "36.56",
       "Exit Price": "",
       "Stop Loss": "29.93",
       "Take Profit": "30.69",
@@ -3368,7 +3387,7 @@
       "Action": "BUY",
       "Qty": "18",
       "Entry Price": "17.27",
-      "Current Price": "18.39",
+      "Current Price": "18.28",
       "Exit Price": "",
       "Stop Loss": "16.89",
       "Take Profit": "17.61",
@@ -3390,7 +3409,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "185.16",
-      "Current Price": "205.08",
+      "Current Price": "204.72",
       "Exit Price": "",
       "Stop Loss": "183.98",
       "Take Profit": "187.60",
@@ -3412,7 +3431,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "251.98",
-      "Current Price": "264.68",
+      "Current Price": "265.71",
       "Exit Price": "",
       "Stop Loss": "250.89",
       "Take Profit": "254.16",
@@ -3434,7 +3453,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "44.28",
-      "Current Price": "53.84",
+      "Current Price": "53.56",
       "Exit Price": "44.28",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3522,7 +3541,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "181.80",
-      "Current Price": "205.08",
+      "Current Price": "204.72",
       "Exit Price": "181.80",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3610,7 +3629,7 @@
       "Action": "BUY",
       "Qty": "7",
       "Entry Price": "44.28",
-      "Current Price": "53.84",
+      "Current Price": "53.56",
       "Exit Price": "",
       "Stop Loss": "43.65",
       "Take Profit": "45.53",
@@ -3654,7 +3673,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "181.80",
-      "Current Price": "205.08",
+      "Current Price": "204.72",
       "Exit Price": "",
       "Stop Loss": "179.98",
       "Take Profit": "185.08",
@@ -3676,7 +3695,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.18",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "31.88",
       "Take Profit": "32.77",
@@ -3698,7 +3717,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.79",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.26",
@@ -3720,7 +3739,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.18",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "31.84",
       "Take Profit": "32.73",
@@ -3742,7 +3761,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.79",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.52",
       "Take Profit": "31.24",
@@ -3786,7 +3805,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.18",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "31.87",
       "Take Profit": "32.76",
@@ -3830,7 +3849,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.26",
@@ -3852,7 +3871,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.17",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "31.87",
       "Take Profit": "32.76",
@@ -3874,7 +3893,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.53",
       "Take Profit": "31.23",
@@ -3896,7 +3915,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.52",
       "Take Profit": "31.22",
@@ -3918,7 +3937,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "32.17",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "31.88",
       "Take Profit": "32.74",
@@ -3940,7 +3959,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "30.80",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.50",
       "Take Profit": "31.18",
@@ -3962,7 +3981,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "31.81",
       "Take Profit": "32.66",
@@ -3984,7 +4003,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "31.80",
       "Take Profit": "32.71",
@@ -4006,7 +4025,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "31.79",
       "Take Profit": "32.70",
@@ -4028,7 +4047,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "31.84",
       "Take Profit": "32.75",
@@ -4050,7 +4069,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "32.10",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "31.83",
       "Take Profit": "32.72",
@@ -4072,7 +4091,7 @@
       "Action": "BUY",
       "Qty": "8",
       "Entry Price": "35.85",
-      "Current Price": "34.00",
+      "Current Price": "34.08",
       "Exit Price": "",
       "Stop Loss": "35.74",
       "Take Profit": "36.05",
@@ -4094,7 +4113,7 @@
       "Action": "SELL",
       "Qty": "44",
       "Entry Price": "7.07",
-      "Current Price": "4.78",
+      "Current Price": "4.87",
       "Exit Price": "7.07",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4116,7 +4135,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.55",
       "Take Profit": "31.20",
@@ -4138,7 +4157,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.63",
       "Take Profit": "31.27",
@@ -4160,7 +4179,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.64",
       "Take Profit": "31.26",
@@ -4182,7 +4201,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.59",
       "Take Profit": "31.27",
@@ -4204,7 +4223,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.77",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.56",
       "Take Profit": "31.24",
@@ -4226,7 +4245,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "32.55",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "32.55",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4248,7 +4267,7 @@
       "Action": "BUY",
       "Qty": "44",
       "Entry Price": "7.07",
-      "Current Price": "4.78",
+      "Current Price": "4.87",
       "Exit Price": "",
       "Stop Loss": "6.96",
       "Take Profit": "7.27",
@@ -4270,7 +4289,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "32.55",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "32.26",
       "Take Profit": "33.09",
@@ -4314,7 +4333,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.38",
       "Take Profit": "35.16",
@@ -4336,7 +4355,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.42",
       "Take Profit": "35.20",
@@ -4358,7 +4377,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.39",
       "Take Profit": "35.17",
@@ -4380,7 +4399,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.41",
       "Take Profit": "35.19",
@@ -4402,7 +4421,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.35",
       "Take Profit": "35.08",
@@ -4424,7 +4443,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.28",
       "Take Profit": "35.03",
@@ -4446,7 +4465,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.30",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.40",
       "Take Profit": "35.03",
@@ -4468,7 +4487,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.38",
       "Take Profit": "35.21",
@@ -4490,7 +4509,7 @@
       "Action": "BUY",
       "Qty": "3",
       "Entry Price": "28.91",
-      "Current Price": "26.80",
+      "Current Price": "26.86",
       "Exit Price": "",
       "Stop Loss": "28.78",
       "Take Profit": "29.15",
@@ -4512,7 +4531,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.34",
       "Take Profit": "35.17",
@@ -4534,7 +4553,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.23",
       "Take Profit": "35.03",
@@ -4556,7 +4575,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.11",
       "Take Profit": "34.92",
@@ -4578,7 +4597,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.15",
       "Take Profit": "34.94",
@@ -4600,7 +4619,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.18",
       "Take Profit": "34.96",
@@ -4622,7 +4641,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.37",
       "Take Profit": "35.13",
@@ -4666,7 +4685,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.48",
       "Take Profit": "35.35",
@@ -4688,7 +4707,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.35",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.45",
       "Take Profit": "35.33",
@@ -4710,7 +4729,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "33.42",
-      "Current Price": "45.09",
+      "Current Price": "44.92",
       "Exit Price": "",
       "Stop Loss": "32.55",
       "Take Profit": "35.24",
@@ -4732,7 +4751,7 @@
       "Action": "SELL",
       "Qty": "23",
       "Entry Price": "6.83",
-      "Current Price": "4.78",
+      "Current Price": "4.87",
       "Exit Price": "6.83",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4776,7 +4795,7 @@
       "Action": "BUY",
       "Qty": "4",
       "Entry Price": "49.36",
-      "Current Price": "39.48",
+      "Current Price": "39.77",
       "Exit Price": "",
       "Stop Loss": "48.60",
       "Take Profit": "50.86",
@@ -4798,7 +4817,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "36.02",
-      "Current Price": "34.00",
+      "Current Price": "34.08",
       "Exit Price": "36.02",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4842,7 +4861,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "36.02",
-      "Current Price": "34.00",
+      "Current Price": "34.08",
       "Exit Price": "",
       "Stop Loss": "35.93",
       "Take Profit": "36.19",
@@ -4864,7 +4883,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "44.63",
-      "Current Price": "53.84",
+      "Current Price": "53.56",
       "Exit Price": "44.63",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4908,7 +4927,7 @@
       "Action": "BUY",
       "Qty": "49",
       "Entry Price": "6.83",
-      "Current Price": "4.78",
+      "Current Price": "4.87",
       "Exit Price": "",
       "Stop Loss": "6.71",
       "Take Profit": "7.05",
@@ -4930,7 +4949,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "182.63",
-      "Current Price": "205.08",
+      "Current Price": "204.72",
       "Exit Price": "182.63",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4952,7 +4971,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "182.63",
-      "Current Price": "205.08",
+      "Current Price": "204.72",
       "Exit Price": "",
       "Stop Loss": "180.64",
       "Take Profit": "186.62",
@@ -4974,7 +4993,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "133.67",
-      "Current Price": "155.02",
+      "Current Price": "152.24",
       "Exit Price": "133.67",
       "Stop Loss": "",
       "Take Profit": "",
@@ -4996,7 +5015,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "44.63",
-      "Current Price": "53.84",
+      "Current Price": "53.56",
       "Exit Price": "",
       "Stop Loss": "43.95",
       "Take Profit": "46.03",
@@ -5018,7 +5037,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "121.83",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "",
       "Stop Loss": "120.54",
       "Take Profit": "124.39",
@@ -5040,7 +5059,7 @@
       "Action": "SELL",
       "Qty": "9",
       "Entry Price": "32.63",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "32.71",
       "Stop Loss": "",
       "Take Profit": "",
@@ -5062,7 +5081,7 @@
       "Action": "BUY",
       "Qty": "9",
       "Entry Price": "32.63",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "32.34",
       "Take Profit": "33.20",
@@ -5084,7 +5103,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "4.41",
-      "Current Price": "5.09",
+      "Current Price": "5.01",
       "Exit Price": "4.31",
       "Stop Loss": "",
       "Take Profit": "",
@@ -5106,7 +5125,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "133.67",
-      "Current Price": "155.02",
+      "Current Price": "152.24",
       "Exit Price": "",
       "Stop Loss": "131.63",
       "Take Profit": "138.31",
@@ -5128,7 +5147,7 @@
       "Action": "SELL",
       "Qty": "2",
       "Entry Price": "122.97",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "122.97",
       "Stop Loss": "",
       "Take Profit": "",
@@ -5150,7 +5169,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "4.41",
-      "Current Price": "5.09",
+      "Current Price": "5.01",
       "Exit Price": "",
       "Stop Loss": "4.34",
       "Take Profit": "4.53",
@@ -5194,7 +5213,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "30.46",
-      "Current Price": "36.72",
+      "Current Price": "36.56",
       "Exit Price": "30.17",
       "Stop Loss": "",
       "Take Profit": "",
@@ -5216,7 +5235,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "31.08",
-      "Current Price": "27.54",
+      "Current Price": "27.65",
       "Exit Price": "",
       "Stop Loss": "30.89",
       "Take Profit": "31.51",
@@ -5238,7 +5257,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "180.80",
-      "Current Price": "205.08",
+      "Current Price": "204.72",
       "Exit Price": "180.80",
       "Stop Loss": "",
       "Take Profit": "",
@@ -5260,7 +5279,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "180.80",
-      "Current Price": "205.08",
+      "Current Price": "204.72",
       "Exit Price": "",
       "Stop Loss": "179.63",
       "Take Profit": "183.88",
@@ -5304,7 +5323,7 @@
       "Action": "SELL",
       "Qty": "18",
       "Entry Price": "4.36",
-      "Current Price": "5.09",
+      "Current Price": "5.01",
       "Exit Price": "4.31",
       "Stop Loss": "",
       "Take Profit": "",
@@ -5326,7 +5345,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.46",
-      "Current Price": "36.72",
+      "Current Price": "36.56",
       "Exit Price": "",
       "Stop Loss": "29.75",
       "Take Profit": "31.08",
@@ -5348,7 +5367,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "30.00",
-      "Current Price": "36.72",
+      "Current Price": "36.56",
       "Exit Price": "30.17",
       "Stop Loss": "",
       "Take Profit": "",
@@ -5414,7 +5433,7 @@
       "Action": "BUY",
       "Qty": "2",
       "Entry Price": "122.97",
-      "Current Price": "141.03",
+      "Current Price": "139.80",
       "Exit Price": "",
       "Stop Loss": "121.51",
       "Take Profit": "124.53",
@@ -5436,7 +5455,7 @@
       "Action": "BUY",
       "Qty": "18",
       "Entry Price": "4.36",
-      "Current Price": "5.09",
+      "Current Price": "5.01",
       "Exit Price": "",
       "Stop Loss": "4.31",
       "Take Profit": "4.40",
@@ -5480,7 +5499,7 @@
       "Action": "BUY",
       "Qty": "10",
       "Entry Price": "32.20",
-      "Current Price": "27.29",
+      "Current Price": "27.39",
       "Exit Price": "",
       "Stop Loss": "31.94",
       "Take Profit": "32.70",
@@ -5502,7 +5521,7 @@
       "Action": "SELL",
       "Qty": "79",
       "Entry Price": "4.35",
-      "Current Price": "5.09",
+      "Current Price": "5.01",
       "Exit Price": "4.32",
       "Stop Loss": "",
       "Take Profit": "",
@@ -5590,7 +5609,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "30.46",
-      "Current Price": "36.72",
+      "Current Price": "36.56",
       "Exit Price": "",
       "Stop Loss": "29.59",
       "Take Profit": "30.67",
@@ -5612,7 +5631,7 @@
       "Action": "BUY",
       "Qty": "79",
       "Entry Price": "4.35",
-      "Current Price": "5.09",
+      "Current Price": "5.01",
       "Exit Price": "",
       "Stop Loss": "4.32",
       "Take Profit": "4.42",
@@ -5718,10 +5737,6 @@
     }
   ],
   "equity_history": [
-    {
-      "t": "2026-12-18T01:23:21Z",
-      "equity": 891.49
-    },
     {
       "t": "2026-12-18T01:23:37Z",
       "equity": 891.55
@@ -7717,1070 +7732,582 @@
     {
       "t": "2026-12-18T11:48:34Z",
       "equity": 890.73
+    },
+    {
+      "t": "2026-12-21T01:58:07Z",
+      "equity": 890.69
     }
   ],
   "audit_events": [
     {
-      "timestamp": "2026-12-19T00:42:20Z",
+      "timestamp": "2026-12-21T01:59:15Z",
       "level": "INFO",
       "category": "SYSTEM",
       "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:41:06Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (ANT,SPCX,NVDA,NIVF,OMSW,TE,SOXL,INTC,AAPL,ROIV,SNDK,SOXS)",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:40:13Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:39:36Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "symbol": "CVS",
+      "summary": "BREAKOUT_SIGNAL | symbol=CVS | suggested_buy=$79.03 | vol=7.2x | score=93 | sl=$78.79 | tp=$79.66 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.08): CVS Health Celebrates Passage of Legislation Expanding Pharmacist-Prov",
       "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:39:35Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=980 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "980",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:38:10Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:36:02Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:33:54Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:33:33Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:33:33Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=960 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "960",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:31:45Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:29:42Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:27:32Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:27:32Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:27:26Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=940 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "940",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:25:23Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:23:14Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:21:27Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:21:26Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=920 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "920",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:21:11Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:19:03Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:16:54Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:15:23Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:15:22Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=900 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "900",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:14:45Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:12:41Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:11:04Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (ANT,SPCX,NVDA,NIVF,OMSW,TE,SOXL,INTC,AAPL,ROIV,SNDK,SOXS)",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:10:32Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:09:17Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:09:17Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=880 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "880",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:08:24Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:06:16Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:04:13Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-19T00:03:15Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:03:14Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=860 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "860",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T00:02:06Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:59:54Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:57:45Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:57:07Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:57:00Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=840 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "840",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:55:35Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:53:32Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:51:21Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:51:00Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:50:54Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=820 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "820",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:49:12Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:47:02Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:44:59Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:44:59Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:44:48Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=800 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "800",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:42:51Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:40:58Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (ANT,SPCX,NVDA,NIVF,OMSW,TE,SOXL,INTC,AAPL,ROIV,SNDK,SOXS)",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:40:43Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:38:54Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:38:49Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=780 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "780",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:38:34Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:36:30Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:34:22Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:32:52Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:32:46Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=760 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "760",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:32:15Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:30:05Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:28:02Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:26:48Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:26:42Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=740 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "740",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:25:54Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:23:46Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:21:38Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:20:45Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:20:39Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=720 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "720",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:19:35Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:17:27Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:15:19Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:14:42Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:14:37Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=700 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "700",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:13:12Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:11:09Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:10:42Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (ANT,SPCX,NVDA,NIVF,OMSW,TE,SOXL,INTC,AAPL,ROIV,SNDK,SOXS)",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:09:01Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:08:40Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.73",
-        "day_pnl": "-18.47",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:08:35Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=680 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "680",
-        "date": "2026-12-18",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:06:54Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:04:47Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:04:46Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "AUGO",
-      "summary": "BREAKOUT_SIGNAL | symbol=AUGO | suggested_buy=$66.52 | vol=7.0x | score=95 | sl=$66.28 | tp=$67.15 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): Aura Minerals Insider Sold Shares Worth $946,144",
-      "fields": {
-        "symbol": "AUGO",
-        "suggested_buy": "$66.52",
-        "vol": "7.0x",
-        "score": "95",
-        "sl": "$66.28",
-        "tp": "$67.15",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Aura Minerals Insider Sold Shares Worth $946,144"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:04:46Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "VKTX",
-      "summary": "BREAKOUT_SIGNAL | symbol=VKTX | suggested_buy=$38.78 | vol=7.0x | score=100 | sl=$38.54 | tp=$39.41 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.13): Oppenheimer Maintains Bullish Rating on Viking Therapeutics",
-      "fields": {
-        "symbol": "VKTX",
-        "suggested_buy": "$38.78",
-        "vol": "7.0x",
-        "score": "100",
-        "sl": "$38.54",
-        "tp": "$39.41",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, neutral +0.13): Oppenheimer Maintains Bullish Rating on Viking Therapeutics"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:04:46Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "HP",
-      "summary": "BREAKOUT_SIGNAL | symbol=HP | suggested_buy=$34.44 | vol=6.9x | score=93 | sl=$34.34 | tp=$34.71 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bearish -0.60): TD Cowen Maintains Hold Rating on Helmerich & Payne",
-      "fields": {
-        "symbol": "HP",
-        "suggested_buy": "$34.44",
-        "vol": "6.9x",
+        "symbol": "CVS",
+        "suggested_buy": "$79.03",
+        "vol": "7.2x",
         "score": "93",
-        "sl": "$34.34",
-        "tp": "$34.71",
+        "sl": "$78.79",
+        "tp": "$79.66",
         "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, bearish -0.60): TD Cowen Maintains Hold Rating on Helmerich & Payne"
+        "summary": "Local news lexicon (5 headlines, neutral +0.08): CVS Health Celebrates Passage of Legislation Expanding Pharmacist-Prov"
       }
     },
     {
-      "timestamp": "2026-12-18T23:04:46Z",
+      "timestamp": "2026-12-21T01:59:15Z",
       "level": "INFO",
       "category": "SYSTEM",
       "event_type": "SYSTEM",
-      "symbol": "KBR",
-      "summary": "BREAKOUT_SIGNAL | symbol=KBR | suggested_buy=$35.77 | vol=6.4x | score=93 | sl=$35.66 | tp=$36.09 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bearish -0.55): Truist Securities Maintains Buy Rating on KBR, Inc. and Adjusts Price",
+      "symbol": "FRA",
+      "summary": "BREAKOUT_SIGNAL | symbol=FRA | suggested_buy=$10.00 | vol=3.3x | score=80 | sl=$9.98 | tp=$10.06 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bearish -0.25): Flight Disruptions at Thessaloniki Airport Due to Fog",
       "fields": {
-        "symbol": "KBR",
-        "suggested_buy": "$35.77",
-        "vol": "6.4x",
-        "score": "93",
-        "sl": "$35.66",
-        "tp": "$36.09",
+        "symbol": "FRA",
+        "suggested_buy": "$10.00",
+        "vol": "3.3x",
+        "score": "80",
+        "sl": "$9.98",
+        "tp": "$10.06",
         "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, bearish -0.55): Truist Securities Maintains Buy Rating on KBR, Inc. and Adjusts Price"
+        "summary": "Local news lexicon (5 headlines, bearish -0.25): Flight Disruptions at Thessaloniki Airport Due to Fog"
       }
     },
     {
-      "timestamp": "2026-12-18T23:02:45Z",
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for UMG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for HPL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for ONGC",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MTLN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SGSN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for HEIO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for UCG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for HEIA",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for BKS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for DNR",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for BVB",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for NK",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for GSP",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LHA",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for ENEL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for CVC",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:59:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SVS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:58:07Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=OVERNIGHT \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "OVERNIGHT",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T01:58:06Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Local ML ensemble trained (LGBM+HGB+LogReg Calibrated Ensemble) | samples=64360 across 36 symbols | val_acc=54.8% | val_auc=0.515",
+      "fields": {
+        "samples": "64360 across 36 symbols",
+        "val_acc": "54.8%",
+        "val_auc": "0.515"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T01:57:58Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (ANT,SPCX,NVDA,NIVF,OMSW,TE,SOXL,INTC,AAPL,ROIV,SNDK,SOXS)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-21T01:57:58Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=1 \u00b7 date=2026-12-20 \u00b7 session=OVERNIGHT",
+      "fields": {
+        "cycle": "1",
+        "date": "2026-12-20",
+        "session": "OVERNIGHT"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T01:57:58Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Starting Alpaca Autonomous Paper-Trading Bot | mode=24/5 (Overnight + Pre/After + Regular) | strategy=PureMomentumEMA9_21_5M | watchlist=NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY | scan_interval=15s | bar_refresh=60s | max_runtime=305m | endpoint=https://paper-api.alpaca.markets",
+      "fields": {
+        "mode": "24/5 (Overnight + Pre/After + Regular)",
+        "strategy": "PureMomentumEMA9_21_5M",
+        "watchlist": "NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY",
+        "scan_interval": "15s",
+        "bar_refresh": "60s",
+        "max_runtime": "305m",
+        "endpoint": "https://paper-api.alpaca.markets"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T01:57:58Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Loaded cached Local ML ensemble (61593 samples, val_acc=55.5%, val_auc=0.523).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T05:50:11Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Bot stopped cleanly.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T05:50:11Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Reached max runtime (305m); exiting cleanly for next scheduled handoff.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T05:45:02Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 5.1m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T05:30:02Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T05:15:02Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T05:00:02Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T04:45:02Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T04:30:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T04:15:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T04:00:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T03:45:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T03:30:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T03:15:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T03:00:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T02:45:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T02:30:00Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T02:15:00Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T02:00:00Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T01:45:00Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T01:30:00Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T01:15:00Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T01:00:00Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session WEEKEND_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-21T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:59:49Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:59:32Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:59:16Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:58:54Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:58:37Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:58:21Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:58:05Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:57:45Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:57:29Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:57:13Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:56:57Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:56:34Z",
       "level": "INFO",
       "category": "PNL",
       "event_type": "PNL_SUMMARY",
@@ -8800,133 +8327,402 @@
       }
     },
     {
-      "timestamp": "2026-12-18T23:02:45Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:02:43Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "LUMN",
-      "summary": "BREAKOUT_SIGNAL | symbol=LUMN | suggested_buy=$5.31 | vol=10.2x | score=93 | sl=$5.27 | tp=$5.42 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.10): Lumen Technologies Directed by Task Force to Mitigate Illegal Robocall",
-      "fields": {
-        "symbol": "LUMN",
-        "suggested_buy": "$5.31",
-        "vol": "10.2x",
-        "score": "93",
-        "sl": "$5.27",
-        "tp": "$5.42",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, neutral +0.10): Lumen Technologies Directed by Task Force to Mitigate Illegal Robocall"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:02:43Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "MTDR",
-      "summary": "BREAKOUT_SIGNAL | symbol=MTDR | suggested_buy=$43.34 | vol=18.8x | score=95 | sl=$43.24 | tp=$43.63 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bearish -0.30): Mizuho Securities Adjusts Matador Resources Price Target",
-      "fields": {
-        "symbol": "MTDR",
-        "suggested_buy": "$43.34",
-        "vol": "18.8x",
-        "score": "95",
-        "sl": "$43.24",
-        "tp": "$43.63",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, bearish -0.30): Mizuho Securities Adjusts Matador Resources Price Target"
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:02:43Z",
+      "timestamp": "2026-12-19T00:56:34Z",
       "level": "WARNING",
       "category": "SYSTEM",
       "event_type": "SYSTEM",
       "symbol": "",
-      "summary": "No 1H bars returned for AATD",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
       "fields": {}
     },
     {
-      "timestamp": "2026-12-18T23:02:43Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FNMA",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:02:34Z",
+      "timestamp": "2026-12-19T00:56:33Z",
       "level": "INFO",
       "category": "CYCLE",
       "event_type": "SCAN_CYCLE",
       "symbol": "",
-      "summary": "cycle=660 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
+      "summary": "cycle=40 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
       "fields": {
-        "cycle": "660",
+        "cycle": "40",
         "date": "2026-12-18",
         "session": "AFTER_HOURS"
       }
     },
     {
-      "timestamp": "2026-12-18T23:00:38Z",
+      "timestamp": "2026-12-19T00:56:18Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:56:02Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:55:46Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:55:26Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:55:10Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:54:53Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:54:37Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:54:15Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:53:59Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:53:42Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:53:26Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:53:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:52:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:52:34Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:52:14Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:51:54Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:51:38Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:51:22Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:51:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:50:46Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$890.73",
+        "day_pnl": "-18.47",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T00:50:46Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:50:45Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=20 \u00b7 date=2026-12-18 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "20",
+        "date": "2026-12-18",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T00:50:29Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:50:11Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:49:55Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:49:35Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:49:19Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:49:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:48:46Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:48:26Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:48:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:47:51Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:47:35Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:47:14Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:46:58Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:46:42Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:46:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "GitHub Pages auto-push skipped/failed: Command '['git', 'push', 'origin', 'HEAD']' returned non-zero exit status 1.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-19T00:45:15Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$890.73 \u00b7 day_pnl=-18.47 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$890.73",
+        "day_pnl": "-18.47",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T00:45:11Z",
       "level": "INFO",
       "category": "SYSTEM",
       "event_type": "SYSTEM",
       "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:00:36Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for ENGH",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:00:36Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PXT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:00:36Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BYN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:00:36Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for EIGQ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-18T23:00:36Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for MRC",
+      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (ANT,SPCX,NVDA,NIVF,OMSW,TE,SOXL,INTC,AAPL,ROIV,SNDK,SOXS)",
       "fields": {}
     }
   ],
@@ -8937,12 +8733,12 @@
       "enabled": true,
       "ready": true,
       "model_type": "LGBM+HGB+LogReg Calibrated Ensemble",
-      "trained_at": "2026-12-18T19:39:42.053245+00:00",
-      "samples_total": 61593,
-      "symbols_used": 38,
+      "trained_at": "2026-12-21T01:58:06.402075+00:00",
+      "samples_total": 64360,
+      "symbols_used": 36,
       "feature_count": 22,
-      "val_accuracy_pct": 55.5,
-      "val_auc": 0.523,
+      "val_accuracy_pct": 54.8,
+      "val_auc": 0.515,
       "min_confidence_pct": 38.0
     },
     "llm": {
@@ -8969,23 +8765,71 @@
     "signal_only_mode": true,
     "sim_stake": 1000.0,
     "scanned_candidates": 40,
-    "news_tickers_count": 45,
+    "news_tickers_count": 39,
     "summary": {
-      "total_signals": 68,
+      "total_signals": 70,
       "tracking_count": 20,
-      "hit_target_count": 22,
-      "hit_stop_count": 26,
-      "green_count": 42,
-      "green_rate_pct": 61.8,
+      "hit_target_count": 23,
+      "hit_stop_count": 27,
+      "green_count": 43,
+      "green_rate_pct": 61.4,
       "avg_return_pct": 0.84,
-      "total_sim_pnl_usd": 572.64,
+      "total_sim_pnl_usd": 588.09,
       "best_signal": {
         "symbol": "APP",
         "max_gain_pct": 10.59,
-        "sim_pnl_pct": 9.24
+        "sim_pnl_pct": 9.12
       }
     },
     "signals": [
+      {
+        "id": 70,
+        "detected_at": "2026-12-21T01:59:15.280516+00:00",
+        "symbol": "CVS",
+        "suggested_buy_price": 79.03,
+        "current_price": 79.03,
+        "peak_price": 79.03,
+        "stop_loss": 78.79,
+        "take_profit": 79.66,
+        "volume_ratio": 7.24,
+        "rsi": 72.0,
+        "breakout_pct": 0.18,
+        "signal_score": 93.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "CVS Health Celebrates Passage of Legislation Expanding Pharmacist-Provided Care",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.08): CVS Health Celebrates Passage of Legislation Expanding Pharmacist-Prov",
+        "sentiment_score": 0.083,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-21T01:59:15.280516+00:00"
+      },
+      {
+        "id": 69,
+        "detected_at": "2026-12-21T01:59:15.212473+00:00",
+        "symbol": "FRA",
+        "suggested_buy_price": 10.0,
+        "current_price": 10.0,
+        "peak_price": 10.0,
+        "stop_loss": 9.98,
+        "take_profit": 10.06,
+        "volume_ratio": 3.29,
+        "rsi": 62.0,
+        "breakout_pct": 0.0,
+        "signal_score": 79.6,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Flight Disruptions at Thessaloniki Airport Due to Fog",
+        "ai_summary": "Local news lexicon (5 headlines, bearish -0.25): Flight Disruptions at Thessaloniki Airport Due to Fog",
+        "sentiment_score": -0.25,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-21T01:59:15.212473+00:00"
+      },
       {
         "id": 68,
         "detected_at": "2026-12-18T23:04:46.248686+00:00",
@@ -9008,15 +8852,15 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 67,
         "detected_at": "2026-12-18T23:04:46.193969+00:00",
         "symbol": "VKTX",
         "suggested_buy_price": 38.78,
-        "current_price": 38.78,
-        "peak_price": 38.78,
+        "current_price": 38.82,
+        "peak_price": 38.82,
         "stop_loss": 38.54,
         "take_profit": 39.41,
         "volume_ratio": 7.01,
@@ -9028,11 +8872,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral +0.13): Oppenheimer Maintains Bullish Rating on Viking Therapeutics",
         "sentiment_score": 0.133,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 0.0,
-        "sim_pnl_pct": 0.0,
-        "max_gain_pct": 0.0,
+        "sim_pnl_usd": 1.03,
+        "sim_pnl_pct": 0.1,
+        "max_gain_pct": 0.1,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 66,
@@ -9056,7 +8900,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 65,
@@ -9080,14 +8924,14 @@
         "sim_pnl_pct": 0.01,
         "max_gain_pct": 0.01,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 64,
         "detected_at": "2026-12-18T23:02:43.571971+00:00",
         "symbol": "LUMN",
         "suggested_buy_price": 5.31,
-        "current_price": 5.31,
+        "current_price": 5.27,
         "peak_price": 5.31,
         "stop_loss": 5.27,
         "take_profit": 5.42,
@@ -9100,11 +8944,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral +0.10): Lumen Technologies Directed by Task Force to Mitigate Illegal Robocall",
         "sentiment_score": 0.1,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 0.0,
-        "sim_pnl_pct": 0.0,
+        "sim_pnl_usd": -7.53,
+        "sim_pnl_pct": -0.75,
         "max_gain_pct": 0.0,
-        "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "status": "HIT_STOP",
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 63,
@@ -9128,7 +8972,7 @@
         "sim_pnl_pct": 0.01,
         "max_gain_pct": 0.01,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 62,
@@ -9152,7 +8996,7 @@
         "sim_pnl_pct": -0.06,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 61,
@@ -9176,7 +9020,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 60,
@@ -9200,7 +9044,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 59,
@@ -9224,14 +9068,14 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:32.471699+00:00"
       },
       {
         "id": 58,
         "detected_at": "2026-12-18T20:57:26.747610+00:00",
         "symbol": "APLD",
         "suggested_buy_price": 12.3,
-        "current_price": 12.27,
+        "current_price": 12.26,
         "peak_price": 12.3,
         "stop_loss": 12.2,
         "take_profit": 12.58,
@@ -9244,19 +9088,19 @@
         "ai_summary": "Local news lexicon (5 headlines, bearish -0.40): Morgan Stanley Adjusts Price Target on Applied Digital to $22 From $25",
         "sentiment_score": -0.4,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": -2.44,
-        "sim_pnl_pct": -0.24,
+        "sim_pnl_usd": -3.25,
+        "sim_pnl_pct": -0.33,
         "max_gain_pct": 0.04,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 57,
         "detected_at": "2026-12-18T20:57:26.693625+00:00",
         "symbol": "COIN",
         "suggested_buy_price": 93.69,
-        "current_price": 93.67,
-        "peak_price": 93.73,
+        "current_price": 94.39,
+        "peak_price": 94.44,
         "stop_loss": 93.31,
         "take_profit": 94.72,
         "volume_ratio": 2.45,
@@ -9268,19 +9112,19 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral -0.13): Coinbase Discloses Security Incident at Third-Party Identity Provider",
         "sentiment_score": -0.133,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": -0.21,
-        "sim_pnl_pct": -0.02,
-        "max_gain_pct": 0.05,
+        "sim_pnl_usd": 7.42,
+        "sim_pnl_pct": 0.74,
+        "max_gain_pct": 0.81,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 56,
         "detected_at": "2026-12-18T20:57:26.523470+00:00",
         "symbol": "GOOG",
         "suggested_buy_price": 279.01,
-        "current_price": 278.68,
-        "peak_price": 279.01,
+        "current_price": 282.99,
+        "peak_price": 283.23,
         "stop_loss": 278.42,
         "take_profit": 280.61,
         "volume_ratio": 2.8,
@@ -9292,11 +9136,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral +0.08): Google Launches Gemini Helium AI Model",
         "sentiment_score": 0.083,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": -1.2,
-        "sim_pnl_pct": -0.12,
-        "max_gain_pct": 0.0,
-        "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "sim_pnl_usd": 14.26,
+        "sim_pnl_pct": 1.43,
+        "max_gain_pct": 1.51,
+        "status": "HIT_TARGET",
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 55,
@@ -9320,7 +9164,7 @@
         "sim_pnl_pct": 0.37,
         "max_gain_pct": 0.48,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 54,
@@ -9344,7 +9188,7 @@
         "sim_pnl_pct": 0.08,
         "max_gain_pct": 0.13,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 53,
@@ -9368,7 +9212,7 @@
         "sim_pnl_pct": 0.07,
         "max_gain_pct": 0.21,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 52,
@@ -9392,7 +9236,7 @@
         "sim_pnl_pct": -0.98,
         "max_gain_pct": 0.04,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 51,
@@ -9416,14 +9260,14 @@
         "sim_pnl_pct": 0.2,
         "max_gain_pct": 0.44,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:32.471699+00:00"
       },
       {
         "id": 50,
         "detected_at": "2026-12-18T20:39:54.752381+00:00",
         "symbol": "SPCX",
         "suggested_buy_price": 152.3,
-        "current_price": 153.97,
+        "current_price": 155.03,
         "peak_price": 155.24,
         "stop_loss": 151.75,
         "take_profit": 153.76,
@@ -9436,18 +9280,18 @@
         "ai_summary": "Local news lexicon (5 headlines, bearish -0.20): SpaceX Prepares for Starship Launch and Double-Catch Attempt",
         "sentiment_score": -0.2,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 10.97,
-        "sim_pnl_pct": 1.1,
+        "sim_pnl_usd": 17.93,
+        "sim_pnl_pct": 1.79,
         "max_gain_pct": 1.93,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 49,
         "detected_at": "2026-12-18T20:33:20.361886+00:00",
         "symbol": "BAC",
         "suggested_buy_price": 46.8,
-        "current_price": 46.57,
+        "current_price": 46.55,
         "peak_price": 46.8,
         "stop_loss": 46.72,
         "take_profit": 46.99,
@@ -9460,11 +9304,11 @@
         "ai_summary": "Local news lexicon (5 headlines, bearish -0.95): BofA Securities Analysts Comment on Post-Quantum Cryptography Transiti",
         "sentiment_score": -0.95,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": -4.91,
-        "sim_pnl_pct": -0.49,
+        "sim_pnl_usd": -5.34,
+        "sim_pnl_pct": -0.53,
         "max_gain_pct": 0.01,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 48,
@@ -9488,7 +9332,7 @@
         "sim_pnl_pct": 0.11,
         "max_gain_pct": 0.79,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 47,
@@ -9512,7 +9356,7 @@
         "sim_pnl_pct": 0.43,
         "max_gain_pct": 0.55,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 46,
@@ -9536,7 +9380,7 @@
         "sim_pnl_pct": -0.7,
         "max_gain_pct": 0.15,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 45,
@@ -9560,7 +9404,7 @@
         "sim_pnl_pct": -0.41,
         "max_gain_pct": 0.16,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 44,
@@ -9584,7 +9428,7 @@
         "sim_pnl_pct": -1.23,
         "max_gain_pct": 0.21,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 43,
@@ -9608,14 +9452,14 @@
         "sim_pnl_pct": 0.82,
         "max_gain_pct": 0.85,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 42,
         "detected_at": "2026-12-18T16:09:46.801859+00:00",
         "symbol": "AMZN",
         "suggested_buy_price": 266.36,
-        "current_price": 264.68,
+        "current_price": 265.71,
         "peak_price": 266.92,
         "stop_loss": 265.21,
         "take_profit": 269.42,
@@ -9628,19 +9472,19 @@
         "ai_summary": "Local news lexicon (5 headlines, bearish -0.28): Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Lig",
         "sentiment_score": -0.283,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": -6.31,
-        "sim_pnl_pct": -0.63,
+        "sim_pnl_usd": -2.44,
+        "sim_pnl_pct": -0.24,
         "max_gain_pct": 0.21,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 41,
         "detected_at": "2026-12-18T16:03:31.313387+00:00",
         "symbol": "MSFT",
         "suggested_buy_price": 450.58,
-        "current_price": 452.37,
-        "peak_price": 454.31,
+        "current_price": 454.92,
+        "peak_price": 455.15,
         "stop_loss": 448.64,
         "take_profit": 455.78,
         "volume_ratio": 3.55,
@@ -9652,11 +9496,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral +0.17): Microsoft Identified as Key Contributor to Cloud-Native Application Pr",
         "sentiment_score": 0.167,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 3.96,
-        "sim_pnl_pct": 0.4,
-        "max_gain_pct": 0.83,
+        "sim_pnl_usd": 9.63,
+        "sim_pnl_pct": 0.96,
+        "max_gain_pct": 1.01,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 40,
@@ -9680,14 +9524,14 @@
         "sim_pnl_pct": 0.1,
         "max_gain_pct": 0.63,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 39,
         "detected_at": "2026-12-18T14:02:23.640104+00:00",
         "symbol": "ARM",
         "suggested_buy_price": 192.62,
-        "current_price": 195.0,
+        "current_price": 192.3,
         "peak_price": 195.16,
         "stop_loss": 191.49,
         "take_profit": 195.65,
@@ -9700,11 +9544,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral -0.05): Arm Contributes 'Device Connect' Technology to Model Hardware Standard",
         "sentiment_score": -0.05,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 12.38,
-        "sim_pnl_pct": 1.24,
+        "sim_pnl_usd": -1.66,
+        "sim_pnl_pct": -0.17,
         "max_gain_pct": 1.32,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 38,
@@ -9728,7 +9572,7 @@
         "sim_pnl_pct": 0.52,
         "max_gain_pct": 0.89,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:32.471699+00:00"
       },
       {
         "id": 37,
@@ -9752,7 +9596,7 @@
         "sim_pnl_pct": -0.36,
         "max_gain_pct": 2.81,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 36,
@@ -9776,14 +9620,14 @@
         "sim_pnl_pct": -0.09,
         "max_gain_pct": 0.74,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 35,
         "detected_at": "2026-12-18T14:02:23.514612+00:00",
         "symbol": "SHAZ",
         "suggested_buy_price": 31.27,
-        "current_price": 31.31,
+        "current_price": 31.32,
         "peak_price": 34.12,
         "stop_loss": 30.93,
         "take_profit": 32.19,
@@ -9796,18 +9640,18 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral +0.08): Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfi",
         "sentiment_score": 0.083,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 1.28,
-        "sim_pnl_pct": 0.13,
+        "sim_pnl_usd": 1.6,
+        "sim_pnl_pct": 0.16,
         "max_gain_pct": 9.1,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 34,
         "detected_at": "2026-12-18T13:05:55.102205+00:00",
         "symbol": "SLB",
         "suggested_buy_price": 43.42,
-        "current_price": 44.83,
+        "current_price": 44.75,
         "peak_price": 44.84,
         "stop_loss": 43.31,
         "take_profit": 43.72,
@@ -9820,11 +9664,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral +0.13): RBC Capital Markets Adjusts SLB Price Target to $59",
         "sentiment_score": 0.133,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 32.47,
-        "sim_pnl_pct": 3.25,
+        "sim_pnl_usd": 30.63,
+        "sim_pnl_pct": 3.06,
         "max_gain_pct": 3.26,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 33,
@@ -9848,15 +9692,15 @@
         "sim_pnl_pct": 2.07,
         "max_gain_pct": 3.02,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 32,
         "detected_at": "2026-12-18T13:03:39.210676+00:00",
         "symbol": "NOW",
         "suggested_buy_price": 79.14,
-        "current_price": 79.49,
-        "peak_price": 80.66,
+        "current_price": 80.89,
+        "peak_price": 80.91,
         "stop_loss": 78.85,
         "take_profit": 79.91,
         "volume_ratio": 7.88,
@@ -9868,11 +9712,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Wells Fargo Adjusts ServiceNow Price Target",
         "sentiment_score": 0.0,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 4.42,
-        "sim_pnl_pct": 0.44,
-        "max_gain_pct": 1.92,
+        "sim_pnl_usd": 22.05,
+        "sim_pnl_pct": 2.2,
+        "max_gain_pct": 2.23,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 31,
@@ -9896,7 +9740,7 @@
         "sim_pnl_pct": 1.04,
         "max_gain_pct": 2.02,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 30,
@@ -9920,7 +9764,7 @@
         "sim_pnl_pct": -0.65,
         "max_gain_pct": 0.71,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 29,
@@ -9944,7 +9788,7 @@
         "sim_pnl_pct": -0.23,
         "max_gain_pct": 2.64,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 28,
@@ -9968,7 +9812,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 2.35,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 27,
@@ -9992,7 +9836,7 @@
         "sim_pnl_pct": 1.79,
         "max_gain_pct": 2.55,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:32.471699+00:00"
       },
       {
         "id": 26,
@@ -10016,7 +9860,7 @@
         "sim_pnl_pct": 2.94,
         "max_gain_pct": 5.67,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 25,
@@ -10040,7 +9884,7 @@
         "sim_pnl_pct": 0.86,
         "max_gain_pct": 2.01,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 24,
@@ -10064,14 +9908,14 @@
         "sim_pnl_pct": 2.82,
         "max_gain_pct": 4.52,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 23,
         "detected_at": "2026-12-18T12:34:06.695261+00:00",
         "symbol": "AAL",
         "suggested_buy_price": 12.02,
-        "current_price": 12.34,
+        "current_price": 12.36,
         "peak_price": 12.52,
         "stop_loss": 11.98,
         "take_profit": 12.12,
@@ -10084,11 +9928,11 @@
         "ai_summary": "Local news lexicon (5 headlines, bullish +0.52): Raymond James Upgrades American Airlines to Outperform",
         "sentiment_score": 0.517,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 26.62,
-        "sim_pnl_pct": 2.66,
+        "sim_pnl_usd": 28.29,
+        "sim_pnl_pct": 2.83,
         "max_gain_pct": 4.16,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 22,
@@ -10112,7 +9956,7 @@
         "sim_pnl_pct": -0.17,
         "max_gain_pct": 1.74,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 21,
@@ -10136,7 +9980,7 @@
         "sim_pnl_pct": 2.26,
         "max_gain_pct": 2.3,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:16.252123+00:00"
       },
       {
         "id": 20,
@@ -10160,7 +10004,7 @@
         "sim_pnl_pct": 3.66,
         "max_gain_pct": 3.73,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 19,
@@ -10184,14 +10028,14 @@
         "sim_pnl_pct": 0.99,
         "max_gain_pct": 1.83,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 18,
         "detected_at": "2026-12-18T11:33:12.068302+00:00",
         "symbol": "ANET",
         "suggested_buy_price": 219.66,
-        "current_price": 226.23,
+        "current_price": 224.03,
         "peak_price": 227.44,
         "stop_loss": 218.87,
         "take_profit": 221.77,
@@ -10204,11 +10048,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Arista Networks Insider Sells Shares Worth $57.4 Million",
         "sentiment_score": 0.0,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 29.91,
-        "sim_pnl_pct": 2.99,
+        "sim_pnl_usd": 19.89,
+        "sim_pnl_pct": 1.99,
         "max_gain_pct": 3.54,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 17,
@@ -10232,7 +10076,7 @@
         "sim_pnl_pct": 1.47,
         "max_gain_pct": 2.61,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 16,
@@ -10256,14 +10100,14 @@
         "sim_pnl_pct": 1.36,
         "max_gain_pct": 1.86,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 15,
         "detected_at": "2026-12-18T11:33:11.994025+00:00",
         "symbol": "QCOM",
         "suggested_buy_price": 168.08,
-        "current_price": 168.84,
+        "current_price": 167.19,
         "peak_price": 170.44,
         "stop_loss": 167.3,
         "take_profit": 170.17,
@@ -10276,11 +10120,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Qualcomm to Reduce Alphawave Workforce by About 5%",
         "sentiment_score": 0.0,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 4.52,
-        "sim_pnl_pct": 0.45,
+        "sim_pnl_usd": -5.3,
+        "sim_pnl_pct": -0.53,
         "max_gain_pct": 1.4,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 14,
@@ -10304,7 +10148,7 @@
         "sim_pnl_pct": 2.01,
         "max_gain_pct": 2.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 13,
@@ -10328,14 +10172,14 @@
         "sim_pnl_pct": 0.91,
         "max_gain_pct": 1.64,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 12,
         "detected_at": "2026-12-18T09:04:32.606410+00:00",
         "symbol": "CMPS",
         "suggested_buy_price": 11.21,
-        "current_price": 11.2,
+        "current_price": 11.21,
         "peak_price": 11.23,
         "stop_loss": 11.1,
         "take_profit": 11.5,
@@ -10348,11 +10192,11 @@
         "ai_summary": "Local news lexicon (5 headlines, bearish -0.43): BTIG Maintains $25.00 Price Target on COMPASS Pathways",
         "sentiment_score": -0.433,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": -0.89,
-        "sim_pnl_pct": -0.09,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.22,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:59:15.294481+00:00"
       },
       {
         "id": 11,
@@ -10376,7 +10220,7 @@
         "sim_pnl_pct": 1.33,
         "max_gain_pct": 4.05,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 10,
@@ -10400,7 +10244,7 @@
         "sim_pnl_pct": 0.59,
         "max_gain_pct": 1.15,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:32.471699+00:00"
       },
       {
         "id": 9,
@@ -10424,7 +10268,7 @@
         "sim_pnl_pct": 9.48,
         "max_gain_pct": 9.98,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 8,
@@ -10448,7 +10292,7 @@
         "sim_pnl_pct": -0.34,
         "max_gain_pct": 0.39,
         "status": "TRACKING",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:57:29.200893+00:00"
       },
       {
         "id": 7,
@@ -10472,7 +10316,7 @@
         "sim_pnl_pct": 0.32,
         "max_gain_pct": 0.67,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 6,
@@ -10496,7 +10340,7 @@
         "sim_pnl_pct": 1.36,
         "max_gain_pct": 2.18,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 5,
@@ -10520,7 +10364,7 @@
         "sim_pnl_pct": 1.11,
         "max_gain_pct": 2.13,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 4,
@@ -10544,7 +10388,7 @@
         "sim_pnl_pct": 1.03,
         "max_gain_pct": 2.03,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 3,
@@ -10568,14 +10412,14 @@
         "sim_pnl_pct": -0.04,
         "max_gain_pct": 2.04,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       },
       {
         "id": 2,
         "detected_at": "2026-12-18T01:38:57.328852+00:00",
         "symbol": "APP",
         "suggested_buy_price": 450.17,
-        "current_price": 491.78,
+        "current_price": 491.25,
         "peak_price": 497.87,
         "stop_loss": 448.02,
         "take_profit": 455.91,
@@ -10588,11 +10432,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral -0.13): Analysts Adjust Price Targets for AppLovin",
         "sentiment_score": -0.133,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": 92.43,
-        "sim_pnl_pct": 9.24,
+        "sim_pnl_usd": 91.24,
+        "sim_pnl_pct": 9.12,
         "max_gain_pct": 10.59,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-21T01:58:54.357379+00:00"
       },
       {
         "id": 1,
@@ -10616,7 +10460,7 @@
         "sim_pnl_pct": 0.08,
         "max_gain_pct": 0.8,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-19T00:44:26.089540+00:00"
+        "updated_at": "2026-12-19T00:59:48.661811+00:00"
       }
     ]
   }
