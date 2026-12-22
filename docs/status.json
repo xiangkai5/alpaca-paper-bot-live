@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:51:35Z",
+  "updated_at": "2026-12-22T12:53:52Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,57 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-22T12:53:52Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for INDV",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-22T12:52:32Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T12:52:26Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=60 \u00b7 date=2026-12-22 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "60",
+        "date": "2026-12-22",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T12:51:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-22T12:51:35Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8786,42 +8837,6 @@
       "symbol": "",
       "summary": "No 1H bars returned for JSE",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-22T06:33:43Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (AMOD,OMSW,NVDA,ANT,NIVF,SOXL,DOGZ,TE,FLD,FBLG,MYND,SPCX)",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-22T06:32:33Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-22T06:32:31Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PRLG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-22T06:32:31Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for JSE",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -9646,7 +9661,7 @@
         "sim_pnl_pct": 0.04,
         "max_gain_pct": 0.81,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-22T12:51:35.234569+00:00"
+        "updated_at": "2026-12-22T12:53:52.612281+00:00"
       },
       {
         "id": 85,
@@ -10342,7 +10357,7 @@
         "sim_pnl_pct": 3.34,
         "max_gain_pct": 5.34,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-22T12:51:35.234569+00:00"
+        "updated_at": "2026-12-22T12:53:52.612281+00:00"
       },
       {
         "id": 56,
@@ -10510,7 +10525,7 @@
         "sim_pnl_pct": 0.57,
         "max_gain_pct": 2.64,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-22T12:51:35.234569+00:00"
+        "updated_at": "2026-12-22T12:53:52.612281+00:00"
       },
       {
         "id": 49,
@@ -10702,7 +10717,7 @@
         "sim_pnl_pct": 1.18,
         "max_gain_pct": 1.54,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-22T12:51:35.234569+00:00"
+        "updated_at": "2026-12-22T12:53:52.612281+00:00"
       },
       {
         "id": 41,
