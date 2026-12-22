@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:37:55Z",
+  "updated_at": "2026-12-22T12:40:14Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,57 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-22T12:40:14Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for INDV",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-22T12:39:29Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T12:39:28Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=20 \u00b7 date=2026-12-22 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "20",
+        "date": "2026-12-22",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T12:37:57Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-22T12:37:55Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8782,46 +8833,6 @@
         "win_rate": "10.8%",
         "open_positions": "none"
       }
-    },
-    {
-      "timestamp": "2026-12-22T06:25:47Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=880 \u00b7 date=2026-12-22 \u00b7 session=OVERNIGHT",
-      "fields": {
-        "cycle": "880",
-        "date": "2026-12-22",
-        "session": "OVERNIGHT"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T06:24:04Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-22T06:24:03Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PRLG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-22T06:24:03Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for JSE",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -9646,7 +9657,7 @@
         "sim_pnl_pct": 0.04,
         "max_gain_pct": 0.81,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-22T12:37:55.776800+00:00"
+        "updated_at": "2026-12-22T12:40:14.595744+00:00"
       },
       {
         "id": 85,
@@ -10342,7 +10353,7 @@
         "sim_pnl_pct": 3.34,
         "max_gain_pct": 5.34,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-22T12:37:55.776800+00:00"
+        "updated_at": "2026-12-22T12:40:14.595744+00:00"
       },
       {
         "id": 56,
@@ -10510,7 +10521,7 @@
         "sim_pnl_pct": 0.57,
         "max_gain_pct": 2.64,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-22T12:37:55.776800+00:00"
+        "updated_at": "2026-12-22T12:40:14.595744+00:00"
       },
       {
         "id": 49,
@@ -10702,7 +10713,7 @@
         "sim_pnl_pct": 1.18,
         "max_gain_pct": 1.54,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-22T12:37:55.776800+00:00"
+        "updated_at": "2026-12-22T12:40:14.595744+00:00"
       },
       {
         "id": 41,
