@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:00:13Z",
+  "updated_at": "2026-12-23T09:02:26Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,273 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-23T09:02:26Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "HMC",
+      "summary": "BREAKOUT_SIGNAL | symbol=HMC | suggested_buy=$35.72 | vol=4.2x | score=87 | sl=$35.68 | tp=$35.83 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.10): Honda Motor Consolidates Astemo Subsidiaries",
+      "fields": {
+        "symbol": "HMC",
+        "suggested_buy": "$35.72",
+        "vol": "4.2x",
+        "score": "87",
+        "sl": "$35.68",
+        "tp": "$35.83",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.10): Honda Motor Consolidates Astemo Subsidiaries"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for VH",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for NFO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for EAM",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for AINO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for JDT",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for VIRO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for ISAB",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for GPX",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for BAYN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for OBS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for DKSH",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MTRS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for AIXA",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for CBA",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for PTSB",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FOXT",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IRES",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FSJ",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MHA",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for GCM",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for NXQ",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LIO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:02:25Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for PTRK",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T09:00:37Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T09:00:31Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=620 \u00b7 date=2026-12-23 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "620",
+        "date": "2026-12-23",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T09:00:14Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-23T09:00:13Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8426,249 +8693,6 @@
       "symbol": "",
       "summary": "No 1H bars returned for VH",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for NFO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for EAM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for AINO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for JDT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VIRO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for ISAB",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for GPX",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BAYN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for OBS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for DKSH",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for MTRS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:53:45Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for AIXA",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:36Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SAXG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for HPUR",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for DGA",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for MWT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SONE",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for DADC",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FINE",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VH",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for NFO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for EAM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for AINO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for JDT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VIRO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T08:51:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for ISAB",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -8710,16 +8734,16 @@
     "signal_only_mode": true,
     "sim_stake": 1000.0,
     "scanned_candidates": 40,
-    "news_tickers_count": 24,
+    "news_tickers_count": 32,
     "summary": {
       "total_signals": 80,
-      "tracking_count": 23,
-      "hit_target_count": 17,
+      "tracking_count": 24,
+      "hit_target_count": 16,
       "hit_stop_count": 40,
-      "green_count": 29,
-      "green_rate_pct": 36.2,
-      "avg_return_pct": -0.2,
-      "total_sim_pnl_usd": -162.86,
+      "green_count": 28,
+      "green_rate_pct": 35.0,
+      "avg_return_pct": -0.28,
+      "total_sim_pnl_usd": -224.79,
       "best_signal": {
         "symbol": "SECZ",
         "max_gain_pct": 9.93,
@@ -8727,6 +8751,30 @@
       }
     },
     "signals": [
+      {
+        "id": 155,
+        "detected_at": "2026-12-23T09:02:25.827451+00:00",
+        "symbol": "HMC",
+        "suggested_buy_price": 35.72,
+        "current_price": 35.72,
+        "peak_price": 35.72,
+        "stop_loss": 35.68,
+        "take_profit": 35.83,
+        "volume_ratio": 4.16,
+        "rsi": 62.7,
+        "breakout_pct": -0.01,
+        "signal_score": 87.4,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Honda Motor Consolidates Astemo Subsidiaries",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.10): Honda Motor Consolidates Astemo Subsidiaries",
+        "sentiment_score": 0.1,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-23T09:02:25.827451+00:00"
+      },
       {
         "id": 154,
         "detected_at": "2026-12-23T06:36:38.359180+00:00",
@@ -8893,7 +8941,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.98,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T09:00:13.600958+00:00"
+        "updated_at": "2026-12-23T09:02:26.046764+00:00"
       },
       {
         "id": 147,
@@ -10381,7 +10429,7 @@
         "sim_pnl_pct": -0.05,
         "max_gain_pct": 1.08,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T09:00:13.600958+00:00"
+        "updated_at": "2026-12-23T09:02:26.046764+00:00"
       },
       {
         "id": 85,
@@ -10622,30 +10670,6 @@
         "max_gain_pct": 0.55,
         "status": "HIT_STOP",
         "updated_at": "2026-12-23T08:59:55.470151+00:00"
-      },
-      {
-        "id": 75,
-        "detected_at": "2026-12-21T11:33:10.374832+00:00",
-        "symbol": "VST",
-        "suggested_buy_price": 139.84,
-        "current_price": 148.5,
-        "peak_price": 149.76,
-        "stop_loss": 139.42,
-        "take_profit": 140.95,
-        "volume_ratio": 8.98,
-        "rsi": 62.0,
-        "breakout_pct": 0.02,
-        "signal_score": 95.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Vistra, Amazon, and X-energy Announce Advanced Nuclear Development Project",
-        "ai_summary": "Local news lexicon (5 headlines, neutral -0.15): Vistra, Amazon, and X-energy Announce Advanced Nuclear Development Pro",
-        "sentiment_score": -0.15,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 61.93,
-        "sim_pnl_pct": 6.19,
-        "max_gain_pct": 7.09,
-        "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T01:51:29.970915+00:00"
       }
     ]
   }
