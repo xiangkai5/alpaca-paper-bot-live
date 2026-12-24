@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:09:50Z",
+  "updated_at": "2026-12-24T22:12:09Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -1841,7 +1841,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "51.48",
-      "Current Price": "54.23",
+      "Current Price": "54.52",
       "Exit Price": "51.48",
       "Stop Loss": "",
       "Take Profit": "",
@@ -1863,7 +1863,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "51.48",
-      "Current Price": "54.23",
+      "Current Price": "54.52",
       "Exit Price": "",
       "Stop Loss": "51.23",
       "Take Profit": "52.09",
@@ -2127,7 +2127,7 @@
       "Action": "SELL",
       "Qty": "5",
       "Entry Price": "51.23",
-      "Current Price": "54.23",
+      "Current Price": "54.52",
       "Exit Price": "51.23",
       "Stop Loss": "",
       "Take Profit": "",
@@ -2237,7 +2237,7 @@
       "Action": "BUY",
       "Qty": "5",
       "Entry Price": "51.23",
-      "Current Price": "54.23",
+      "Current Price": "54.52",
       "Exit Price": "",
       "Stop Loss": "51.04",
       "Take Profit": "51.76",
@@ -3469,7 +3469,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "44.28",
-      "Current Price": "54.23",
+      "Current Price": "54.52",
       "Exit Price": "44.28",
       "Stop Loss": "",
       "Take Profit": "",
@@ -3645,7 +3645,7 @@
       "Action": "BUY",
       "Qty": "7",
       "Entry Price": "44.28",
-      "Current Price": "54.23",
+      "Current Price": "54.52",
       "Exit Price": "",
       "Stop Loss": "43.65",
       "Take Profit": "45.53",
@@ -4899,7 +4899,7 @@
       "Action": "SELL",
       "Qty": "1",
       "Entry Price": "44.63",
-      "Current Price": "54.23",
+      "Current Price": "54.52",
       "Exit Price": "44.63",
       "Stop Loss": "",
       "Take Profit": "",
@@ -5031,7 +5031,7 @@
       "Action": "BUY",
       "Qty": "1",
       "Entry Price": "44.63",
-      "Current Price": "54.23",
+      "Current Price": "54.52",
       "Exit Price": "",
       "Stop Loss": "43.95",
       "Take Profit": "46.03",
@@ -7756,6 +7756,84 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-24T22:12:09Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for CS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-24T22:12:09Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FMCC",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-24T22:12:09Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for THL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-24T22:12:09Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for CTTT",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-24T22:11:30Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T22:11:29Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=240 \u00b7 date=2026-12-24 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "240",
+        "date": "2026-12-24",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T22:09:51Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-24T22:09:50Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8666,69 +8744,6 @@
         "date": "2026-12-24",
         "session": "AFTER_HOURS"
       }
-    },
-    {
-      "timestamp": "2026-12-24T21:40:51Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:40:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TATE",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:40:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for MTO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:40:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BOY",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:40:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:40:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FMCC",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:40:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for THL",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -9049,7 +9064,7 @@
         "sim_pnl_pct": -3.02,
         "max_gain_pct": 0.07,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T22:09:50.144625+00:00"
+        "updated_at": "2026-12-24T22:12:09.299376+00:00"
       },
       {
         "id": 211,
@@ -9073,7 +9088,7 @@
         "sim_pnl_pct": -0.71,
         "max_gain_pct": 1.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T22:09:50.144625+00:00"
+        "updated_at": "2026-12-24T22:12:09.299376+00:00"
       },
       {
         "id": 210,
@@ -9313,7 +9328,7 @@
         "sim_pnl_pct": -2.58,
         "max_gain_pct": 0.02,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T22:09:50.144625+00:00"
+        "updated_at": "2026-12-24T22:12:09.299376+00:00"
       },
       {
         "id": 200,
@@ -9793,7 +9808,7 @@
         "sim_pnl_pct": -0.82,
         "max_gain_pct": 0.97,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T22:09:50.144625+00:00"
+        "updated_at": "2026-12-24T22:12:09.299376+00:00"
       },
       {
         "id": 180,
@@ -10321,7 +10336,7 @@
         "sim_pnl_pct": 2.79,
         "max_gain_pct": 5.01,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T22:09:50.144625+00:00"
+        "updated_at": "2026-12-24T22:12:09.299376+00:00"
       },
       {
         "id": 158,
@@ -10585,7 +10600,7 @@
         "sim_pnl_pct": 2.14,
         "max_gain_pct": 4.08,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-24T22:09:50.144625+00:00"
+        "updated_at": "2026-12-24T22:12:09.299376+00:00"
       },
       {
         "id": 147,
