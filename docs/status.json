@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:43:06Z",
+  "updated_at": "2026-12-24T12:45:22Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,48 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-24T12:45:00Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T12:44:59Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=100 \u00b7 date=2026-12-24 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "100",
+        "date": "2026-12-24",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T12:43:07Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-24T12:40:52Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -8741,42 +8783,6 @@
         "source": "NEWS+VOLUME",
         "summary": "Local news lexicon (5 headlines, neutral +0.00): SK Hynix Extends Long-Term Memory Chip Supply Agreements to Seven Year"
       }
-    },
-    {
-      "timestamp": "2026-12-24T12:18:20Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "NET",
-      "summary": "BREAKOUT_SIGNAL | symbol=NET | suggested_buy=$395.32 | vol=14.6x | score=100 | sl=$394.25 | tp=$398.17 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bullish +0.22): Cloudflare Reports 3,000% Surge in Cyberattack Response Requests",
-      "fields": {
-        "symbol": "NET",
-        "suggested_buy": "$395.32",
-        "vol": "14.6x",
-        "score": "100",
-        "sl": "$394.25",
-        "tp": "$398.17",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, bullish +0.22): Cloudflare Reports 3,000% Surge in Cyberattack Response Requests"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T12:18:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TMKR",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T12:18:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SHI",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -9457,7 +9463,7 @@
         "sim_pnl_pct": 0.15,
         "max_gain_pct": 0.26,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T12:43:06.183462+00:00"
+        "updated_at": "2026-12-24T12:45:22.683392+00:00"
       },
       {
         "id": 180,
@@ -9985,7 +9991,7 @@
         "sim_pnl_pct": 0.22,
         "max_gain_pct": 0.8,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T12:43:06.183462+00:00"
+        "updated_at": "2026-12-24T12:45:22.683392+00:00"
       },
       {
         "id": 158,
@@ -10249,7 +10255,7 @@
         "sim_pnl_pct": 3.19,
         "max_gain_pct": 3.39,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-24T12:43:06.183462+00:00"
+        "updated_at": "2026-12-24T12:45:22.683392+00:00"
       },
       {
         "id": 147,
