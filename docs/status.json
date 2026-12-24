@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:30:39Z",
+  "updated_at": "2026-12-24T22:32:57Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,60 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-24T22:32:53Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (FBLG,TEAD,FOFO,AMOD,HCAI,OMSW,TE,CLRB,NIVF,NVDA,SOXL,GPUS)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-24T22:32:38Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for CS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-24T22:32:38Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FMCC",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-24T22:32:38Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for THL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-24T22:32:38Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for CTTT",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-24T22:30:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-24T22:30:38Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8690,71 +8744,6 @@
       "symbol": "",
       "summary": "No 1H bars returned for MTO",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:55:55Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BOY",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:55:55Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:55:55Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FMCC",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:55:55Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for THL",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:54:45Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:54:09Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
     }
   ],
   "ai_engine": {
@@ -8796,7 +8785,7 @@
     "signal_only_mode": true,
     "sim_stake": 1000.0,
     "scanned_candidates": 40,
-    "news_tickers_count": 46,
+    "news_tickers_count": 44,
     "summary": {
       "total_signals": 80,
       "tracking_count": 9,
@@ -9075,7 +9064,7 @@
         "sim_pnl_pct": -3.02,
         "max_gain_pct": 0.07,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T22:30:38.982439+00:00"
+        "updated_at": "2026-12-24T22:32:57.860592+00:00"
       },
       {
         "id": 211,
@@ -9099,7 +9088,7 @@
         "sim_pnl_pct": -0.71,
         "max_gain_pct": 1.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T22:30:38.982439+00:00"
+        "updated_at": "2026-12-24T22:32:57.860592+00:00"
       },
       {
         "id": 210,
@@ -9819,7 +9808,7 @@
         "sim_pnl_pct": -0.82,
         "max_gain_pct": 0.97,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T22:30:38.982439+00:00"
+        "updated_at": "2026-12-24T22:32:57.860592+00:00"
       },
       {
         "id": 180,
@@ -10347,7 +10336,7 @@
         "sim_pnl_pct": 2.79,
         "max_gain_pct": 5.01,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T22:30:38.982439+00:00"
+        "updated_at": "2026-12-24T22:32:57.860592+00:00"
       },
       {
         "id": 158,
@@ -10611,7 +10600,7 @@
         "sim_pnl_pct": 2.14,
         "max_gain_pct": 4.08,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-24T22:30:38.982439+00:00"
+        "updated_at": "2026-12-24T22:32:57.860592+00:00"
       },
       {
         "id": 147,
