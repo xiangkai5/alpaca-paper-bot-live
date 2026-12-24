@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:14:01Z",
+  "updated_at": "2026-12-24T00:10:36Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,341 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "RKT",
+      "summary": "BREAKOUT_SIGNAL | symbol=RKT | suggested_buy=$15.38 | vol=7.4x | score=93 | sl=$15.34 | tp=$15.47 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral -0.17): Piper Sandler Initiates Coverage on Rocket Companies with Overweight R",
+      "fields": {
+        "symbol": "RKT",
+        "suggested_buy": "$15.38",
+        "vol": "7.4x",
+        "score": "93",
+        "sl": "$15.34",
+        "tp": "$15.47",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral -0.17): Piper Sandler Initiates Coverage on Rocket Companies with Overweight R"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "SNEX",
+      "summary": "BREAKOUT_SIGNAL | symbol=SNEX | suggested_buy=$37.30 | vol=10.2x | score=100 | sl=$37.21 | tp=$37.57 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bullish +0.23): StoneX Analyst Lowers DraftKings Estimates",
+      "fields": {
+        "symbol": "SNEX",
+        "suggested_buy": "$37.30",
+        "vol": "10.2x",
+        "score": "100",
+        "sl": "$37.21",
+        "tp": "$37.57",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, bullish +0.23): StoneX Analyst Lowers DraftKings Estimates"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "UCB",
+      "summary": "BREAKOUT_SIGNAL | symbol=UCB | suggested_buy=$30.49 | vol=13.0x | score=95 | sl=$30.45 | tp=$30.60 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bearish -0.27): United Community Banks, Inc. Announces Date for Fourth Quarter 2026 Ea",
+      "fields": {
+        "symbol": "UCB",
+        "suggested_buy": "$30.49",
+        "vol": "13.0x",
+        "score": "95",
+        "sl": "$30.45",
+        "tp": "$30.60",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, bearish -0.27): United Community Banks, Inc. Announces Date for Fourth Quarter 2026 Ea"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "LSCC",
+      "summary": "BREAKOUT_SIGNAL | symbol=LSCC | suggested_buy=$183.88 | vol=8.8x | score=100 | sl=$182.81 | tp=$186.73 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bullish +0.30): Insider Share Sale by Lattice Semiconductor Senior Vice President",
+      "fields": {
+        "symbol": "LSCC",
+        "suggested_buy": "$183.88",
+        "vol": "8.8x",
+        "score": "100",
+        "sl": "$182.81",
+        "tp": "$186.73",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, bullish +0.30): Insider Share Sale by Lattice Semiconductor Senior Vice President"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "BKU",
+      "summary": "BREAKOUT_SIGNAL | symbol=BKU | suggested_buy=$37.58 | vol=4.5x | score=90 | sl=$37.53 | tp=$37.70 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bearish -0.57): BankUnited, Inc. Declares Quarterly Cash Dividend",
+      "fields": {
+        "symbol": "BKU",
+        "suggested_buy": "$37.58",
+        "vol": "4.5x",
+        "score": "90",
+        "sl": "$37.53",
+        "tp": "$37.70",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, bearish -0.57): BankUnited, Inc. Declares Quarterly Cash Dividend"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "SHAK",
+      "summary": "BREAKOUT_SIGNAL | symbol=SHAK | suggested_buy=$66.02 | vol=15.0x | score=100 | sl=$65.77 | tp=$66.68 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.08): Shake Shack Reports 2025 Financial Performance and Store Expansion",
+      "fields": {
+        "symbol": "SHAK",
+        "suggested_buy": "$66.02",
+        "vol": "15.0x",
+        "score": "100",
+        "sl": "$65.77",
+        "tp": "$66.68",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.08): Shake Shack Reports 2025 Financial Performance and Store Expansion"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "ELF",
+      "summary": "BREAKOUT_SIGNAL | symbol=ELF | suggested_buy=$97.29 | vol=20.0x | score=100 | sl=$97.01 | tp=$98.03 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.18): e.l.f. Beauty Discloses First Earnout Milestone Payment for rhode Acqu",
+      "fields": {
+        "symbol": "ELF",
+        "suggested_buy": "$97.29",
+        "vol": "20.0x",
+        "score": "100",
+        "sl": "$97.01",
+        "tp": "$98.03",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.18): e.l.f. Beauty Discloses First Earnout Milestone Payment for rhode Acqu"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "AIT",
+      "summary": "BREAKOUT_SIGNAL | symbol=AIT | suggested_buy=$295.04 | vol=7.2x | score=93 | sl=$294.52 | tp=$296.43 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.13): Applied Industrial Technologies Insider Sells Shares",
+      "fields": {
+        "symbol": "AIT",
+        "suggested_buy": "$295.04",
+        "vol": "7.2x",
+        "score": "93",
+        "sl": "$294.52",
+        "tp": "$296.43",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.13): Applied Industrial Technologies Insider Sells Shares"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "SGRY",
+      "summary": "BREAKOUT_SIGNAL | symbol=SGRY | suggested_buy=$27.82 | vol=6.2x | score=100 | sl=$27.78 | tp=$27.92 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bullish +0.75): Surgery Partners Files Definitive Proxy Statement and Reports New Prop",
+      "fields": {
+        "symbol": "SGRY",
+        "suggested_buy": "$27.82",
+        "vol": "6.2x",
+        "score": "100",
+        "sl": "$27.78",
+        "tp": "$27.92",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, bullish +0.75): Surgery Partners Files Definitive Proxy Statement and Reports New Prop"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "TD",
+      "summary": "BREAKOUT_SIGNAL | symbol=TD | suggested_buy=$109.15 | vol=14.5x | score=88 | sl=$109.04 | tp=$109.43 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bearish -0.40): TD Asset Management Inc. Announces Final Annual Reinvested Distributio",
+      "fields": {
+        "symbol": "TD",
+        "suggested_buy": "$109.15",
+        "vol": "14.5x",
+        "score": "88",
+        "sl": "$109.04",
+        "tp": "$109.43",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, bearish -0.40): TD Asset Management Inc. Announces Final Annual Reinvested Distributio"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "C",
+      "summary": "BREAKOUT_SIGNAL | symbol=C | suggested_buy=$111.48 | vol=16.7x | score=93 | sl=$111.35 | tp=$111.85 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral -0.13): Citigroup Adjusts Price Target on State Street",
+      "fields": {
+        "symbol": "C",
+        "suggested_buy": "$111.48",
+        "vol": "16.7x",
+        "score": "93",
+        "sl": "$111.35",
+        "tp": "$111.85",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral -0.13): Citigroup Adjusts Price Target on State Street"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:10:36Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for INDV",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-24T00:09:38Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:09:37Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Local ML ensemble trained (LGBM+HGB+LogReg Calibrated Ensemble) | samples=64026 across 39 symbols | val_acc=54.0% | val_auc=0.513",
+      "fields": {
+        "samples": "64026 across 39 symbols",
+        "val_acc": "54.0%",
+        "val_auc": "0.513"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:09:21Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (FBLG,AMOD,NVDA,GPRO,OMSW,SOXL,USAR,TE,ANT,HIHO,SPCX,CJMB)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-24T00:09:21Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=1 \u00b7 date=2026-12-23 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "1",
+        "date": "2026-12-23",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:09:21Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Starting Alpaca Autonomous Paper-Trading Bot | mode=24/5 (Overnight + Pre/After + Regular) | strategy=PureMomentumEMA9_21_5M | watchlist=NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY | scan_interval=15s | bar_refresh=60s | max_runtime=305m | endpoint=https://paper-api.alpaca.markets",
+      "fields": {
+        "mode": "24/5 (Overnight + Pre/After + Regular)",
+        "strategy": "PureMomentumEMA9_21_5M",
+        "watchlist": "NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY",
+        "scan_interval": "15s",
+        "bar_refresh": "60s",
+        "max_runtime": "305m",
+        "endpoint": "https://paper-api.alpaca.markets"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:09:21Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Loaded cached Local ML ensemble (62863 samples, val_acc=54.5%, val_auc=0.500).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T22:15:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Bot stopped cleanly.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T22:15:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Reached max runtime (305m); exiting cleanly for next scheduled handoff.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-23T22:14:02Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T22:14:02Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-23T22:14:01Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8538,219 +8873,6 @@
       "symbol": "",
       "summary": "Published live dashboard update to GitHub Pages.",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:47:53Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TA",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:47:53Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for NZ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:47:53Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CDI",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:47:53Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CABK",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:45:42Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:45:40Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TA",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:45:40Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for NZ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:45:40Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CDI",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:45:40Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CABK",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:43:39Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:43:37Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TA",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:43:37Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for NZ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:43:37Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CDI",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:43:37Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CABK",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:42:56Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T21:42:55Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=860 \u00b7 date=2026-12-23 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "860",
-        "date": "2026-12-23",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T21:41:32Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:41:30Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TA",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:41:30Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for NZ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:41:30Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CDI",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:41:30Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CABK",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-23T21:41:18Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (AMOD,NVDA,FBLG,GPRO,OMSW,SOXL,TE,USAR,HIHO,ANT,SPCX,CJMB)",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -8760,12 +8882,12 @@
       "enabled": true,
       "ready": true,
       "model_type": "LGBM+HGB+LogReg Calibrated Ensemble",
-      "trained_at": "2026-12-23T17:10:13.505047+00:00",
-      "samples_total": 62863,
-      "symbols_used": 38,
+      "trained_at": "2026-12-24T00:09:37.740760+00:00",
+      "samples_total": 64026,
+      "symbols_used": 39,
       "feature_count": 22,
-      "val_accuracy_pct": 54.5,
-      "val_auc": 0.5,
+      "val_accuracy_pct": 54.0,
+      "val_auc": 0.513,
       "min_confidence_pct": 38.0
     },
     "llm": {
@@ -8792,23 +8914,287 @@
     "signal_only_mode": true,
     "sim_stake": 1000.0,
     "scanned_candidates": 40,
-    "news_tickers_count": 48,
+    "news_tickers_count": 50,
     "summary": {
       "total_signals": 80,
-      "tracking_count": 13,
-      "hit_target_count": 28,
-      "hit_stop_count": 39,
-      "green_count": 52,
-      "green_rate_pct": 65.0,
-      "avg_return_pct": 0.33,
-      "total_sim_pnl_usd": 260.24,
+      "tracking_count": 24,
+      "hit_target_count": 24,
+      "hit_stop_count": 32,
+      "green_count": 46,
+      "green_rate_pct": 57.5,
+      "avg_return_pct": 0.25,
+      "total_sim_pnl_usd": 197.05,
       "best_signal": {
-        "symbol": "AMRX",
-        "max_gain_pct": 5.38,
-        "sim_pnl_pct": 5.1
+        "symbol": "MRP",
+        "max_gain_pct": 4.25,
+        "sim_pnl_pct": 3.59
       }
     },
     "signals": [
+      {
+        "id": 196,
+        "detected_at": "2026-12-24T00:10:36.592638+00:00",
+        "symbol": "RKT",
+        "suggested_buy_price": 15.38,
+        "current_price": 15.38,
+        "peak_price": 15.38,
+        "stop_loss": 15.34,
+        "take_profit": 15.47,
+        "volume_ratio": 7.42,
+        "rsi": 68.6,
+        "breakout_pct": 0.0,
+        "signal_score": 93.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Piper Sandler Initiates Coverage on Rocket Companies with Overweight Rating",
+        "ai_summary": "Local news lexicon (5 headlines, neutral -0.17): Piper Sandler Initiates Coverage on Rocket Companies with Overweight R",
+        "sentiment_score": -0.167,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": -0.33,
+        "sim_pnl_pct": -0.03,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
+      },
+      {
+        "id": 195,
+        "detected_at": "2026-12-24T00:10:36.569132+00:00",
+        "symbol": "SNEX",
+        "suggested_buy_price": 37.3,
+        "current_price": 37.3,
+        "peak_price": 37.3,
+        "stop_loss": 37.21,
+        "take_profit": 37.57,
+        "volume_ratio": 10.15,
+        "rsi": 58.8,
+        "breakout_pct": 0.16,
+        "signal_score": 100.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "StoneX Analyst Lowers DraftKings Estimates",
+        "ai_summary": "Local news lexicon (5 headlines, bullish +0.23): StoneX Analyst Lowers DraftKings Estimates",
+        "sentiment_score": 0.233,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.13,
+        "sim_pnl_pct": 0.01,
+        "max_gain_pct": 0.01,
+        "status": "TRACKING",
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
+      },
+      {
+        "id": 194,
+        "detected_at": "2026-12-24T00:10:36.540076+00:00",
+        "symbol": "UCB",
+        "suggested_buy_price": 30.49,
+        "current_price": 30.49,
+        "peak_price": 30.49,
+        "stop_loss": 30.45,
+        "take_profit": 30.6,
+        "volume_ratio": 12.96,
+        "rsi": 60.2,
+        "breakout_pct": -0.07,
+        "signal_score": 95.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "United Community Banks, Inc. Announces Date for Fourth Quarter 2026 Earnings Release and Conference Call",
+        "ai_summary": "Local news lexicon (5 headlines, bearish -0.27): United Community Banks, Inc. Announces Date for Fourth Quarter 2026 Ea",
+        "sentiment_score": -0.267,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
+      },
+      {
+        "id": 193,
+        "detected_at": "2026-12-24T00:10:36.517696+00:00",
+        "symbol": "LSCC",
+        "suggested_buy_price": 183.88,
+        "current_price": 183.88,
+        "peak_price": 183.88,
+        "stop_loss": 182.81,
+        "take_profit": 186.73,
+        "volume_ratio": 8.82,
+        "rsi": 61.4,
+        "breakout_pct": 0.17,
+        "signal_score": 100.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Insider Share Sale by Lattice Semiconductor Senior Vice President",
+        "ai_summary": "Local news lexicon (5 headlines, bullish +0.30): Insider Share Sale by Lattice Semiconductor Senior Vice President",
+        "sentiment_score": 0.3,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
+      },
+      {
+        "id": 192,
+        "detected_at": "2026-12-24T00:10:36.474523+00:00",
+        "symbol": "BKU",
+        "suggested_buy_price": 37.58,
+        "current_price": 37.58,
+        "peak_price": 37.58,
+        "stop_loss": 37.53,
+        "take_profit": 37.7,
+        "volume_ratio": 4.48,
+        "rsi": 58.5,
+        "breakout_pct": -0.01,
+        "signal_score": 90.4,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "BankUnited, Inc. Declares Quarterly Cash Dividend",
+        "ai_summary": "Local news lexicon (5 headlines, bearish -0.57): BankUnited, Inc. Declares Quarterly Cash Dividend",
+        "sentiment_score": -0.567,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": -0.13,
+        "sim_pnl_pct": -0.01,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
+      },
+      {
+        "id": 191,
+        "detected_at": "2026-12-24T00:10:36.451465+00:00",
+        "symbol": "SHAK",
+        "suggested_buy_price": 66.02,
+        "current_price": 66.02,
+        "peak_price": 66.02,
+        "stop_loss": 65.77,
+        "take_profit": 66.68,
+        "volume_ratio": 15.04,
+        "rsi": 66.6,
+        "breakout_pct": 0.23,
+        "signal_score": 100.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Shake Shack Reports 2025 Financial Performance and Store Expansion",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.08): Shake Shack Reports 2025 Financial Performance and Store Expansion",
+        "sentiment_score": 0.083,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
+      },
+      {
+        "id": 190,
+        "detected_at": "2026-12-24T00:10:36.398864+00:00",
+        "symbol": "ELF",
+        "suggested_buy_price": 97.29,
+        "current_price": 97.29,
+        "peak_price": 97.29,
+        "stop_loss": 97.01,
+        "take_profit": 98.03,
+        "volume_ratio": 19.98,
+        "rsi": 66.5,
+        "breakout_pct": 0.23,
+        "signal_score": 100.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "e.l.f. Beauty Discloses First Earnout Milestone Payment for rhode Acquisition",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.18): e.l.f. Beauty Discloses First Earnout Milestone Payment for rhode Acqu",
+        "sentiment_score": 0.183,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
+      },
+      {
+        "id": 189,
+        "detected_at": "2026-12-24T00:10:36.351207+00:00",
+        "symbol": "AIT",
+        "suggested_buy_price": 295.04,
+        "current_price": 295.04,
+        "peak_price": 295.04,
+        "stop_loss": 294.52,
+        "take_profit": 296.43,
+        "volume_ratio": 7.23,
+        "rsi": 76.6,
+        "breakout_pct": 0.11,
+        "signal_score": 93.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Applied Industrial Technologies Insider Sells Shares",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.13): Applied Industrial Technologies Insider Sells Shares",
+        "sentiment_score": 0.133,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
+      },
+      {
+        "id": 188,
+        "detected_at": "2026-12-24T00:10:36.328452+00:00",
+        "symbol": "SGRY",
+        "suggested_buy_price": 27.82,
+        "current_price": 27.82,
+        "peak_price": 27.82,
+        "stop_loss": 27.78,
+        "take_profit": 27.92,
+        "volume_ratio": 6.16,
+        "rsi": 67.5,
+        "breakout_pct": 0.11,
+        "signal_score": 100.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Surgery Partners Files Definitive Proxy Statement and Reports New Proposal from Unnamed Bidder",
+        "ai_summary": "Local news lexicon (5 headlines, bullish +0.75): Surgery Partners Files Definitive Proxy Statement and Reports New Prop",
+        "sentiment_score": 0.75,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
+      },
+      {
+        "id": 187,
+        "detected_at": "2026-12-24T00:10:36.281535+00:00",
+        "symbol": "TD",
+        "suggested_buy_price": 109.15,
+        "current_price": 109.15,
+        "peak_price": 109.15,
+        "stop_loss": 109.04,
+        "take_profit": 109.43,
+        "volume_ratio": 14.46,
+        "rsi": 70.6,
+        "breakout_pct": 0.0,
+        "signal_score": 88.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "TD Asset Management Inc. Announces Final Annual Reinvested Distributions for TD ETFs",
+        "ai_summary": "Local news lexicon (5 headlines, bearish -0.40): TD Asset Management Inc. Announces Final Annual Reinvested Distributio",
+        "sentiment_score": -0.4,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
+      },
+      {
+        "id": 186,
+        "detected_at": "2026-12-24T00:10:36.195698+00:00",
+        "symbol": "C",
+        "suggested_buy_price": 111.48,
+        "current_price": 111.48,
+        "peak_price": 111.48,
+        "stop_loss": 111.35,
+        "take_profit": 111.85,
+        "volume_ratio": 16.68,
+        "rsi": 74.3,
+        "breakout_pct": 0.0,
+        "signal_score": 93.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Citigroup Adjusts Price Target on State Street",
+        "ai_summary": "Local news lexicon (5 headlines, neutral -0.13): Citigroup Adjusts Price Target on State Street",
+        "sentiment_score": -0.133,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.04,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
+      },
       {
         "id": 185,
         "detected_at": "2026-12-23T22:03:22.159816+00:00",
@@ -8831,7 +9217,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 184,
@@ -8855,7 +9241,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 183,
@@ -8879,7 +9265,7 @@
         "sim_pnl_pct": 0.55,
         "max_gain_pct": 0.55,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 182,
@@ -8903,7 +9289,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 181,
@@ -8927,7 +9313,7 @@
         "sim_pnl_pct": 0.15,
         "max_gain_pct": 0.15,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 180,
@@ -8951,7 +9337,7 @@
         "sim_pnl_pct": 0.02,
         "max_gain_pct": 0.04,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 179,
@@ -8975,7 +9361,7 @@
         "sim_pnl_pct": -0.1,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 178,
@@ -8999,7 +9385,7 @@
         "sim_pnl_pct": -0.11,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 177,
@@ -9023,7 +9409,7 @@
         "sim_pnl_pct": -0.07,
         "max_gain_pct": 0.01,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 176,
@@ -9047,7 +9433,7 @@
         "sim_pnl_pct": -0.17,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 175,
@@ -9071,7 +9457,7 @@
         "sim_pnl_pct": 0.1,
         "max_gain_pct": 0.1,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 174,
@@ -9095,7 +9481,7 @@
         "sim_pnl_pct": 0.07,
         "max_gain_pct": 0.07,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 173,
@@ -9119,7 +9505,7 @@
         "sim_pnl_pct": 0.09,
         "max_gain_pct": 0.13,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 172,
@@ -9143,7 +9529,7 @@
         "sim_pnl_pct": -0.14,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 171,
@@ -9167,7 +9553,7 @@
         "sim_pnl_pct": 0.16,
         "max_gain_pct": 0.18,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 170,
@@ -9191,7 +9577,7 @@
         "sim_pnl_pct": 0.36,
         "max_gain_pct": 0.46,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 169,
@@ -9215,7 +9601,7 @@
         "sim_pnl_pct": -0.04,
         "max_gain_pct": 0.55,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 168,
@@ -9239,7 +9625,7 @@
         "sim_pnl_pct": 0.07,
         "max_gain_pct": 0.2,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 167,
@@ -9263,7 +9649,7 @@
         "sim_pnl_pct": 0.12,
         "max_gain_pct": 0.12,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 166,
@@ -9287,7 +9673,7 @@
         "sim_pnl_pct": 0.18,
         "max_gain_pct": 0.18,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 165,
@@ -9311,7 +9697,7 @@
         "sim_pnl_pct": -0.03,
         "max_gain_pct": 0.05,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 164,
@@ -9335,7 +9721,7 @@
         "sim_pnl_pct": 0.25,
         "max_gain_pct": 0.64,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 163,
@@ -9359,7 +9745,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.11,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 162,
@@ -9383,7 +9769,7 @@
         "sim_pnl_pct": 0.89,
         "max_gain_pct": 0.89,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 161,
@@ -9407,7 +9793,7 @@
         "sim_pnl_pct": -0.38,
         "max_gain_pct": 0.18,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 160,
@@ -9431,7 +9817,7 @@
         "sim_pnl_pct": 0.41,
         "max_gain_pct": 0.5,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 159,
@@ -9455,7 +9841,7 @@
         "sim_pnl_pct": 0.22,
         "max_gain_pct": 0.61,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 158,
@@ -9479,7 +9865,7 @@
         "sim_pnl_pct": -0.11,
         "max_gain_pct": 0.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 157,
@@ -9503,7 +9889,7 @@
         "sim_pnl_pct": 0.57,
         "max_gain_pct": 0.6,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 156,
@@ -9527,7 +9913,7 @@
         "sim_pnl_pct": 0.43,
         "max_gain_pct": 0.43,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 155,
@@ -9551,7 +9937,7 @@
         "sim_pnl_pct": 0.88,
         "max_gain_pct": 1.6,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 154,
@@ -9575,7 +9961,7 @@
         "sim_pnl_pct": 1.74,
         "max_gain_pct": 2.1,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 153,
@@ -9599,7 +9985,7 @@
         "sim_pnl_pct": -0.26,
         "max_gain_pct": 0.93,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 152,
@@ -9623,7 +10009,7 @@
         "sim_pnl_pct": 1.76,
         "max_gain_pct": 1.98,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 151,
@@ -9647,7 +10033,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 150,
@@ -9671,7 +10057,7 @@
         "sim_pnl_pct": 0.26,
         "max_gain_pct": 0.3,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 149,
@@ -9695,7 +10081,7 @@
         "sim_pnl_pct": -2.47,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 148,
@@ -9719,7 +10105,7 @@
         "sim_pnl_pct": 3.19,
         "max_gain_pct": 3.39,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 147,
@@ -9743,7 +10129,7 @@
         "sim_pnl_pct": 0.12,
         "max_gain_pct": 0.87,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 146,
@@ -9767,7 +10153,7 @@
         "sim_pnl_pct": 1.78,
         "max_gain_pct": 2.45,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 145,
@@ -9791,7 +10177,7 @@
         "sim_pnl_pct": 0.72,
         "max_gain_pct": 1.14,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 144,
@@ -9815,7 +10201,7 @@
         "sim_pnl_pct": -0.08,
         "max_gain_pct": 0.3,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 143,
@@ -9839,7 +10225,7 @@
         "sim_pnl_pct": 1.26,
         "max_gain_pct": 1.54,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 142,
@@ -9863,7 +10249,7 @@
         "sim_pnl_pct": 3.59,
         "max_gain_pct": 4.25,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 141,
@@ -9887,7 +10273,7 @@
         "sim_pnl_pct": -0.42,
         "max_gain_pct": 0.05,
         "status": "TRACKING",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 140,
@@ -9911,7 +10297,7 @@
         "sim_pnl_pct": -1.77,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 139,
@@ -9935,7 +10321,7 @@
         "sim_pnl_pct": 1.03,
         "max_gain_pct": 2.33,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 138,
@@ -9959,7 +10345,7 @@
         "sim_pnl_pct": 0.45,
         "max_gain_pct": 0.47,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 137,
@@ -9983,7 +10369,7 @@
         "sim_pnl_pct": 0.53,
         "max_gain_pct": 0.65,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 136,
@@ -10007,7 +10393,7 @@
         "sim_pnl_pct": 0.1,
         "max_gain_pct": 0.43,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 135,
@@ -10031,7 +10417,7 @@
         "sim_pnl_pct": -0.51,
         "max_gain_pct": 0.43,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 134,
@@ -10055,7 +10441,7 @@
         "sim_pnl_pct": 0.04,
         "max_gain_pct": 0.91,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 133,
@@ -10079,7 +10465,7 @@
         "sim_pnl_pct": 0.13,
         "max_gain_pct": 0.92,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 132,
@@ -10103,7 +10489,7 @@
         "sim_pnl_pct": -0.72,
         "max_gain_pct": 0.05,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 131,
@@ -10127,7 +10513,7 @@
         "sim_pnl_pct": 1.25,
         "max_gain_pct": 1.26,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 130,
@@ -10151,7 +10537,7 @@
         "sim_pnl_pct": 0.38,
         "max_gain_pct": 0.55,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 129,
@@ -10175,7 +10561,7 @@
         "sim_pnl_pct": 0.39,
         "max_gain_pct": 0.62,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 128,
@@ -10199,7 +10585,7 @@
         "sim_pnl_pct": 0.73,
         "max_gain_pct": 0.82,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 127,
@@ -10223,7 +10609,7 @@
         "sim_pnl_pct": -0.52,
         "max_gain_pct": 0.44,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 126,
@@ -10247,7 +10633,7 @@
         "sim_pnl_pct": 0.24,
         "max_gain_pct": 0.43,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 125,
@@ -10271,7 +10657,7 @@
         "sim_pnl_pct": 0.06,
         "max_gain_pct": 0.2,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 124,
@@ -10295,7 +10681,7 @@
         "sim_pnl_pct": 0.89,
         "max_gain_pct": 0.89,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 123,
@@ -10319,7 +10705,7 @@
         "sim_pnl_pct": 1.1,
         "max_gain_pct": 1.23,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 122,
@@ -10343,7 +10729,7 @@
         "sim_pnl_pct": 0.34,
         "max_gain_pct": 0.34,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 121,
@@ -10367,7 +10753,7 @@
         "sim_pnl_pct": 2.58,
         "max_gain_pct": 2.88,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 120,
@@ -10391,7 +10777,7 @@
         "sim_pnl_pct": -4.41,
         "max_gain_pct": 0.21,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 119,
@@ -10415,7 +10801,7 @@
         "sim_pnl_pct": 0.83,
         "max_gain_pct": 1.1,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 118,
@@ -10439,7 +10825,7 @@
         "sim_pnl_pct": -0.11,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       },
       {
         "id": 117,
@@ -10463,271 +10849,7 @@
         "sim_pnl_pct": 1.16,
         "max_gain_pct": 1.2,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
-      },
-      {
-        "id": 116,
-        "detected_at": "2026-12-22T12:33:22.707640+00:00",
-        "symbol": "COAG",
-        "suggested_buy_price": 50.46,
-        "current_price": 49.05,
-        "peak_price": 51.11,
-        "stop_loss": 50.07,
-        "take_profit": 51.5,
-        "volume_ratio": 3.64,
-        "rsi": 64.9,
-        "breakout_pct": 0.32,
-        "signal_score": 87.7,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Hemab Therapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-        "ai_summary": "Local news lexicon (5 headlines, neutral +0.13): Hemab Therapeutics to Present at the 45th Annual J.P. Morgan Healthcar",
-        "sentiment_score": 0.133,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -27.94,
-        "sim_pnl_pct": -2.79,
-        "max_gain_pct": 1.29,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
-      },
-      {
-        "id": 115,
-        "detected_at": "2026-12-22T12:33:22.624482+00:00",
-        "symbol": "AMRX",
-        "suggested_buy_price": 21.86,
-        "current_price": 22.98,
-        "peak_price": 23.04,
-        "stop_loss": 21.78,
-        "take_profit": 22.06,
-        "volume_ratio": 5.59,
-        "rsi": 56.6,
-        "breakout_pct": 0.0,
-        "signal_score": 95.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Oppenheimer Raises Price Target on Amneal Pharmaceuticals to $30 From $27",
-        "ai_summary": "Local news lexicon (5 headlines, bearish -0.30): Oppenheimer Raises Price Target on Amneal Pharmaceuticals to $30 From ",
-        "sentiment_score": -0.3,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 51.01,
-        "sim_pnl_pct": 5.1,
-        "max_gain_pct": 5.38,
-        "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
-      },
-      {
-        "id": 114,
-        "detected_at": "2026-12-22T12:33:22.404950+00:00",
-        "symbol": "PRAX",
-        "suggested_buy_price": 339.6,
-        "current_price": 338.06,
-        "peak_price": 339.6,
-        "stop_loss": 337.65,
-        "take_profit": 344.81,
-        "volume_ratio": 7.28,
-        "rsi": 70.4,
-        "breakout_pct": 1.26,
-        "signal_score": 93.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Wedbush Adjusts Price Target on Praxis Precision Medicines to $178 From $189",
-        "ai_summary": "Local news lexicon (5 headlines, bearish -0.28): Wedbush Adjusts Price Target on Praxis Precision Medicines to $178 Fro",
-        "sentiment_score": -0.283,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -4.52,
-        "sim_pnl_pct": -0.45,
-        "max_gain_pct": 0.0,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
-      },
-      {
-        "id": 113,
-        "detected_at": "2026-12-22T03:02:55.857114+00:00",
-        "symbol": "BMO",
-        "suggested_buy_price": 146.15,
-        "current_price": 147.98,
-        "peak_price": 148.14,
-        "stop_loss": 145.94,
-        "take_profit": 146.7,
-        "volume_ratio": 11.67,
-        "rsi": 66.2,
-        "breakout_pct": 0.19,
-        "signal_score": 100.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "BMO Announces Annual Reinvested Distributions for BMO ETFs",
-        "ai_summary": "Local news lexicon (5 headlines, bearish -0.53): BMO Announces Annual Reinvested Distributions for BMO ETFs",
-        "sentiment_score": -0.533,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 12.52,
-        "sim_pnl_pct": 1.25,
-        "max_gain_pct": 1.36,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
-      },
-      {
-        "id": 112,
-        "detected_at": "2026-12-22T02:04:12.053542+00:00",
-        "symbol": "HIMX",
-        "suggested_buy_price": 7.87,
-        "current_price": 7.81,
-        "peak_price": 7.87,
-        "stop_loss": 7.84,
-        "take_profit": 7.95,
-        "volume_ratio": 6.08,
-        "rsi": 64.7,
-        "breakout_pct": 0.64,
-        "signal_score": 100.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Himax to Showcase AI and Display Innovations at CES 2027",
-        "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Himax to Showcase AI and Display Innovations at CES 2027",
-        "sentiment_score": 0.0,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -7.62,
-        "sim_pnl_pct": -0.76,
-        "max_gain_pct": 0.0,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
-      },
-      {
-        "id": 111,
-        "detected_at": "2026-12-22T00:04:08.672378+00:00",
-        "symbol": "RY",
-        "suggested_buy_price": 180.05,
-        "current_price": 182.4,
-        "peak_price": 182.6,
-        "stop_loss": 179.87,
-        "take_profit": 180.53,
-        "volume_ratio": 27.56,
-        "rsi": 67.6,
-        "breakout_pct": 0.02,
-        "signal_score": 100.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "RBC Global Asset Management Announces Estimated December 2026 Cash Distributions",
-        "ai_summary": "Local news lexicon (5 headlines, bearish -1.00): RBC Global Asset Management Announces Estimated December 2026 Cash Dis",
-        "sentiment_score": -1.0,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 13.05,
-        "sim_pnl_pct": 1.31,
-        "max_gain_pct": 1.42,
-        "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
-      },
-      {
-        "id": 110,
-        "detected_at": "2026-12-22T00:04:08.596607+00:00",
-        "symbol": "ASR",
-        "suggested_buy_price": 254.97,
-        "current_price": 252.07,
-        "peak_price": 254.97,
-        "stop_loss": 253.64,
-        "take_profit": 258.53,
-        "volume_ratio": 1.69,
-        "rsi": 57.1,
-        "breakout_pct": 0.04,
-        "signal_score": 65.2,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Grupo Aeroportuario del Sureste, S.A.B. de C.V. Declares Dividend",
-        "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Grupo Aeroportuario del Sureste, S.A.B. de C.V. Declares Dividend",
-        "sentiment_score": 0.0,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -11.37,
-        "sim_pnl_pct": -1.14,
-        "max_gain_pct": 0.0,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
-      },
-      {
-        "id": 109,
-        "detected_at": "2026-12-21T23:03:50.484181+00:00",
-        "symbol": "TEX",
-        "suggested_buy_price": 58.59,
-        "current_price": 59.65,
-        "peak_price": 59.95,
-        "stop_loss": 58.45,
-        "take_profit": 58.98,
-        "volume_ratio": 5.96,
-        "rsi": 67.7,
-        "breakout_pct": 0.06,
-        "signal_score": 95.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Terex Corporation Names David Young President of Environmental Solutions Segment",
-        "ai_summary": "Local news lexicon (5 headlines, neutral -0.13): Terex Corporation Names David Young President of Environmental Solutio",
-        "sentiment_score": -0.133,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 18.09,
-        "sim_pnl_pct": 1.81,
-        "max_gain_pct": 2.33,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
-      },
-      {
-        "id": 108,
-        "detected_at": "2026-12-21T23:03:50.463998+00:00",
-        "symbol": "RJF",
-        "suggested_buy_price": 152.86,
-        "current_price": 153.63,
-        "peak_price": 153.81,
-        "stop_loss": 152.66,
-        "take_profit": 153.4,
-        "volume_ratio": 12.41,
-        "rsi": 59.8,
-        "breakout_pct": -0.02,
-        "signal_score": 95.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Raymond James Adjusts Price Target on Cummins",
-        "ai_summary": "Local news lexicon (5 headlines, bullish +0.50): Raymond James Adjusts Price Target on Cummins",
-        "sentiment_score": 0.5,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 5.07,
-        "sim_pnl_pct": 0.51,
-        "max_gain_pct": 0.62,
-        "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
-      },
-      {
-        "id": 107,
-        "detected_at": "2026-12-21T23:03:50.435437+00:00",
-        "symbol": "OLED",
-        "suggested_buy_price": 74.84,
-        "current_price": 75.07,
-        "peak_price": 75.15,
-        "stop_loss": 74.64,
-        "take_profit": 75.38,
-        "volume_ratio": 3.83,
-        "rsi": 63.8,
-        "breakout_pct": 0.31,
-        "signal_score": 89.5,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Universal Display Corporation Announces Professor Matthew J. Fuchter as Recipient of the 2026 Sherwin I. Seligsohn Innovation Award",
-        "ai_summary": "Local news lexicon (5 headlines, neutral +0.08): Universal Display Corporation Announces Professor Matthew J. Fuchter a",
-        "sentiment_score": 0.083,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 3.07,
-        "sim_pnl_pct": 0.31,
-        "max_gain_pct": 0.41,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
-      },
-      {
-        "id": 106,
-        "detected_at": "2026-12-21T23:03:50.404893+00:00",
-        "symbol": "AXTA",
-        "suggested_buy_price": 37.26,
-        "current_price": 37.69,
-        "peak_price": 37.81,
-        "stop_loss": 37.19,
-        "take_profit": 37.44,
-        "volume_ratio": 4.77,
-        "rsi": 65.2,
-        "breakout_pct": 0.13,
-        "signal_score": 97.9,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Wells Fargo Raises Axalta Coating Systems Price Target to $37.00",
-        "ai_summary": "Local news lexicon (5 headlines, bullish +0.30): Wells Fargo Raises Axalta Coating Systems Price Target to $37.00",
-        "sentiment_score": 0.3,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 11.54,
-        "sim_pnl_pct": 1.15,
-        "max_gain_pct": 1.48,
-        "status": "HIT_TARGET",
-        "updated_at": "2026-12-23T22:14:01.191284+00:00"
+        "updated_at": "2026-12-24T00:10:36.612826+00:00"
       }
     ]
   }
