@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T08:58:34Z",
+  "updated_at": "2026-12-25T21:11:27Z",
   "mode": "PAPER TRADING (SIMULATED)",
-  "session": "OVERNIGHT",
+  "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
   "timeframe": "5Min",
   "scan_interval_seconds": 15,
@@ -7756,6 +7756,526 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "NOW",
+      "summary": "BREAKOUT_SIGNAL | symbol=NOW | suggested_buy=$80.21 | vol=3.6x | score=82 | sl=$79.97 | tp=$80.84 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral -0.18): Mizuho Names ServiceNow as a Top Software Sector Pick for 2027",
+      "fields": {
+        "symbol": "NOW",
+        "suggested_buy": "$80.21",
+        "vol": "3.6x",
+        "score": "82",
+        "sl": "$79.97",
+        "tp": "$80.84",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral -0.18): Mizuho Names ServiceNow as a Top Software Sector Pick for 2027"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "SHEL",
+      "summary": "BREAKOUT_SIGNAL | symbol=SHEL | suggested_buy=$98.07 | vol=4.2x | score=88 | sl=$97.98 | tp=$98.32 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bullish +0.20): Shell Secures Offshore Oil and Gas Leases in Gulf of Mexico",
+      "fields": {
+        "symbol": "SHEL",
+        "suggested_buy": "$98.07",
+        "vol": "4.2x",
+        "score": "88",
+        "sl": "$97.98",
+        "tp": "$98.32",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, bullish +0.20): Shell Secures Offshore Oil and Gas Leases in Gulf of Mexico"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "PM",
+      "summary": "BREAKOUT_SIGNAL | symbol=PM | suggested_buy=$184.37 | vol=4.2x | score=88 | sl=$184.11 | tp=$185.05 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): Kia Philippines Completes Fleet Handover to PMFTC Inc.",
+      "fields": {
+        "symbol": "PM",
+        "suggested_buy": "$184.37",
+        "vol": "4.2x",
+        "score": "88",
+        "sl": "$184.11",
+        "tp": "$185.05",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Kia Philippines Completes Fleet Handover to PMFTC Inc."
+      }
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "DTE",
+      "summary": "BREAKOUT_SIGNAL | symbol=DTE | suggested_buy=$137.79 | vol=5.7x | score=88 | sl=$137.60 | tp=$138.31 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.02): Deutsche Telekom Leads German Companies in Operating Profit",
+      "fields": {
+        "symbol": "DTE",
+        "suggested_buy": "$137.79",
+        "vol": "5.7x",
+        "score": "88",
+        "sl": "$137.60",
+        "tp": "$138.31",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.02): Deutsche Telekom Leads German Companies in Operating Profit"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for RHIM",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for HO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SIVE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SUS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for NEXI",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TEF",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TKA",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for REP",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for ENG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for WBD",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FCT",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for VSVS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IRES",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MTRO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T21:11:23Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Local ML ensemble trained (LGBM+HGB+LogReg Calibrated Ensemble) | samples=55791 across 39 symbols | val_acc=55.3% | val_auc=0.507",
+      "fields": {
+        "samples": "55791 across 39 symbols",
+        "val_acc": "55.3%",
+        "val_auc": "0.507"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T21:11:13Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (FBLG,TEAD,FOFO,AMOD,HCAI,OMSW,TE,CLRB,NIVF,NVDA,SOXL,GPUS)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T20:56:13Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T20:41:12Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T20:26:12Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T20:11:12Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T19:56:12Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T19:41:11Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T19:26:11Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T19:11:11Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T18:56:11Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T18:41:10Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T18:26:10Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T18:11:10Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T17:56:09Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T17:41:09Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T17:26:09Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T17:11:09Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T17:11:09Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED is non-tradable (allow_extended_hours=True). Next regular open: 2026-12-28T14:30:00+00:00. Sleeping cleanly.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T17:11:09Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=1 \u00b7 date=2026-12-25 \u00b7 session=HOLIDAY_CLOSED",
+      "fields": {
+        "cycle": "1",
+        "date": "2026-12-25",
+        "session": "HOLIDAY_CLOSED"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T17:11:08Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Starting Alpaca Autonomous Paper-Trading Bot | mode=24/5 (Overnight + Pre/After + Regular) | strategy=PureMomentumEMA9_21_5M | watchlist=NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY | scan_interval=15s | bar_refresh=60s | max_runtime=305m | endpoint=https://paper-api.alpaca.markets",
+      "fields": {
+        "mode": "24/5 (Overnight + Pre/After + Regular)",
+        "strategy": "PureMomentumEMA9_21_5M",
+        "watchlist": "NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY",
+        "scan_interval": "15s",
+        "bar_refresh": "60s",
+        "max_runtime": "305m",
+        "endpoint": "https://paper-api.alpaca.markets"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T17:11:08Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Loaded cached Local ML ensemble (58514 samples, val_acc=54.5%, val_auc=0.517).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T10:45:29Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Bot stopped cleanly.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T10:45:29Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Reached max runtime (305m); exiting cleanly for next scheduled handoff.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T10:45:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 0.5m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T10:30:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T10:15:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T10:00:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T09:45:00Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T09:30:00Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T09:15:00Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T09:00:00Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2026-12-28T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T08:58:35Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-25T08:58:34Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8201,474 +8721,6 @@
       "symbol": "",
       "summary": "No 1H bars returned for ATM",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KRPZ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PREM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LXS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KUD",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BKHT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TIW",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BFF",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KLIN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for DOM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VOW",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for GOD",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for HYQ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TISG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for HZY",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for DSRT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for STW",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PILA",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:54:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for GLEN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:18Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CASP",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for ATM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KRPZ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PREM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LXS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KUD",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BKHT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TIW",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BFF",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KLIN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for DOM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VOW",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for GOD",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for HYQ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TISG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for HZY",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for DSRT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for STW",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PILA",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:52:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for GLEN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:50:11Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:50:09Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CASP",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:50:09Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for ATM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:50:09Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KRPZ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:50:09Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PREM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:50:09Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LXS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:50:09Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KUD",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:50:09Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BKHT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:50:09Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TIW",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:50:09Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BFF",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T08:50:09Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KLIN",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -8678,12 +8730,12 @@
       "enabled": true,
       "ready": true,
       "model_type": "LGBM+HGB+LogReg Calibrated Ensemble",
-      "trained_at": "2026-12-25T05:40:38.713222+00:00",
-      "samples_total": 58514,
+      "trained_at": "2026-12-25T21:11:23.006686+00:00",
+      "samples_total": 55791,
       "symbols_used": 39,
       "feature_count": 22,
-      "val_accuracy_pct": 54.5,
-      "val_auc": 0.517,
+      "val_accuracy_pct": 55.3,
+      "val_auc": 0.507,
       "min_confidence_pct": 38.0
     },
     "llm": {
@@ -8710,16 +8762,16 @@
     "signal_only_mode": true,
     "sim_stake": 1000.0,
     "scanned_candidates": 40,
-    "news_tickers_count": 40,
+    "news_tickers_count": 45,
     "summary": {
       "total_signals": 80,
-      "tracking_count": 15,
-      "hit_target_count": 30,
-      "hit_stop_count": 35,
-      "green_count": 45,
-      "green_rate_pct": 56.2,
-      "avg_return_pct": 0.41,
-      "total_sim_pnl_usd": 324.01,
+      "tracking_count": 19,
+      "hit_target_count": 29,
+      "hit_stop_count": 32,
+      "green_count": 42,
+      "green_rate_pct": 52.5,
+      "avg_return_pct": 0.37,
+      "total_sim_pnl_usd": 296.51,
       "best_signal": {
         "symbol": "GNRC",
         "max_gain_pct": 7.39,
@@ -8727,6 +8779,102 @@
       }
     },
     "signals": [
+      {
+        "id": 232,
+        "detected_at": "2026-12-25T21:11:27.778130+00:00",
+        "symbol": "NOW",
+        "suggested_buy_price": 80.21,
+        "current_price": 80.21,
+        "peak_price": 80.21,
+        "stop_loss": 79.97,
+        "take_profit": 80.84,
+        "volume_ratio": 3.6,
+        "rsi": 61.3,
+        "breakout_pct": 0.0,
+        "signal_score": 82.4,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Mizuho Names ServiceNow as a Top Software Sector Pick for 2027",
+        "ai_summary": "Local news lexicon (5 headlines, neutral -0.18): Mizuho Names ServiceNow as a Top Software Sector Pick for 2027",
+        "sentiment_score": -0.183,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-25T21:11:27.778130+00:00"
+      },
+      {
+        "id": 231,
+        "detected_at": "2026-12-25T21:11:27.688124+00:00",
+        "symbol": "SHEL",
+        "suggested_buy_price": 98.07,
+        "current_price": 98.07,
+        "peak_price": 98.07,
+        "stop_loss": 97.98,
+        "take_profit": 98.32,
+        "volume_ratio": 4.22,
+        "rsi": 59.4,
+        "breakout_pct": -0.01,
+        "signal_score": 88.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Shell Secures Offshore Oil and Gas Leases in Gulf of Mexico",
+        "ai_summary": "Local news lexicon (5 headlines, bullish +0.20): Shell Secures Offshore Oil and Gas Leases in Gulf of Mexico",
+        "sentiment_score": 0.2,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-25T21:11:27.688124+00:00"
+      },
+      {
+        "id": 230,
+        "detected_at": "2026-12-25T21:11:27.598815+00:00",
+        "symbol": "PM",
+        "suggested_buy_price": 184.37,
+        "current_price": 184.37,
+        "peak_price": 184.37,
+        "stop_loss": 184.11,
+        "take_profit": 185.05,
+        "volume_ratio": 4.16,
+        "rsi": 67.0,
+        "breakout_pct": 0.04,
+        "signal_score": 87.5,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Kia Philippines Completes Fleet Handover to PMFTC Inc.",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Kia Philippines Completes Fleet Handover to PMFTC Inc.",
+        "sentiment_score": 0.0,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-25T21:11:27.598815+00:00"
+      },
+      {
+        "id": 229,
+        "detected_at": "2026-12-25T21:11:27.336279+00:00",
+        "symbol": "DTE",
+        "suggested_buy_price": 137.79,
+        "current_price": 137.79,
+        "peak_price": 137.79,
+        "stop_loss": 137.6,
+        "take_profit": 138.31,
+        "volume_ratio": 5.71,
+        "rsi": 75.5,
+        "breakout_pct": -0.01,
+        "signal_score": 88.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Deutsche Telekom Leads German Companies in Operating Profit",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.02): Deutsche Telekom Leads German Companies in Operating Profit",
+        "sentiment_score": 0.017,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-25T21:11:27.336279+00:00"
+      },
       {
         "id": 228,
         "detected_at": "2026-12-25T01:02:41.064463+00:00",
@@ -9133,7 +9281,7 @@
         "sim_pnl_pct": -3.02,
         "max_gain_pct": 0.07,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T08:58:34.239705+00:00"
+        "updated_at": "2026-12-25T21:11:27.850846+00:00"
       },
       {
         "id": 211,
@@ -9157,7 +9305,7 @@
         "sim_pnl_pct": -0.71,
         "max_gain_pct": 1.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T08:58:34.239705+00:00"
+        "updated_at": "2026-12-25T21:11:27.850846+00:00"
       },
       {
         "id": 210,
@@ -9877,7 +10025,7 @@
         "sim_pnl_pct": -0.82,
         "max_gain_pct": 0.97,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T08:58:34.239705+00:00"
+        "updated_at": "2026-12-25T21:11:27.850846+00:00"
       },
       {
         "id": 180,
@@ -10405,7 +10553,7 @@
         "sim_pnl_pct": 2.79,
         "max_gain_pct": 5.01,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T08:58:34.239705+00:00"
+        "updated_at": "2026-12-25T21:11:27.850846+00:00"
       },
       {
         "id": 158,
@@ -10550,102 +10698,6 @@
         "max_gain_pct": 1.08,
         "status": "HIT_TARGET",
         "updated_at": "2026-12-24T21:59:53.521690+00:00"
-      },
-      {
-        "id": 152,
-        "detected_at": "2026-12-23T05:47:36.614088+00:00",
-        "symbol": "NSC",
-        "suggested_buy_price": 324.3,
-        "current_price": 332.01,
-        "peak_price": 332.23,
-        "stop_loss": 323.9,
-        "take_profit": 325.35,
-        "volume_ratio": 7.06,
-        "rsi": 63.8,
-        "breakout_pct": 0.0,
-        "signal_score": 100.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Evercore Raises Norfolk Southern Price Target",
-        "ai_summary": "Local news lexicon (5 headlines, neutral -0.15): Evercore Raises Norfolk Southern Price Target",
-        "sentiment_score": -0.15,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 23.77,
-        "sim_pnl_pct": 2.38,
-        "max_gain_pct": 2.45,
-        "status": "HIT_TARGET",
-        "updated_at": "2026-12-24T21:59:01.254515+00:00"
-      },
-      {
-        "id": 151,
-        "detected_at": "2026-12-23T01:04:19.427725+00:00",
-        "symbol": "EGG",
-        "suggested_buy_price": 12.88,
-        "current_price": 12.98,
-        "peak_price": 12.98,
-        "stop_loss": 12.76,
-        "take_profit": 13.19,
-        "volume_ratio": 5.07,
-        "rsi": 76.5,
-        "breakout_pct": 1.18,
-        "signal_score": 93.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Enigmatig Limited Launches Singapore x Thailand Internship Exchange Program",
-        "ai_summary": "Local news lexicon (5 headlines, neutral -0.13): Enigmatig Limited Launches Singapore x Thailand Internship Exchange Pr",
-        "sentiment_score": -0.133,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 7.76,
-        "sim_pnl_pct": 0.78,
-        "max_gain_pct": 0.78,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-24T21:59:01.254515+00:00"
-      },
-      {
-        "id": 150,
-        "detected_at": "2026-12-22T23:04:06.562290+00:00",
-        "symbol": "BEN",
-        "suggested_buy_price": 31.16,
-        "current_price": 31.42,
-        "peak_price": 31.55,
-        "stop_loss": 31.09,
-        "take_profit": 31.32,
-        "volume_ratio": 11.33,
-        "rsi": 70.3,
-        "breakout_pct": 0.11,
-        "signal_score": 93.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Templeton Emerging Markets Investment Trust Announces Share Buyback",
-        "ai_summary": "Local news lexicon (5 headlines, neutral +0.10): Templeton Emerging Markets Investment Trust Announces Share Buyback",
-        "sentiment_score": 0.1,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 8.34,
-        "sim_pnl_pct": 0.83,
-        "max_gain_pct": 1.25,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-24T21:59:53.521690+00:00"
-      },
-      {
-        "id": 149,
-        "detected_at": "2026-12-22T23:04:06.531128+00:00",
-        "symbol": "AMPL",
-        "suggested_buy_price": 19.4,
-        "current_price": 19.16,
-        "peak_price": 19.4,
-        "stop_loss": 19.34,
-        "take_profit": 19.55,
-        "volume_ratio": 6.88,
-        "rsi": 61.8,
-        "breakout_pct": 0.03,
-        "signal_score": 100.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "D.A. Davidson Maintains Buy Rating and Raises Price Target for Amplitude, Inc.",
-        "ai_summary": "Local news lexicon (5 headlines, neutral +0.08): D.A. Davidson Maintains Buy Rating and Raises Price Target for Amplitu",
-        "sentiment_score": 0.083,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -12.37,
-        "sim_pnl_pct": -1.24,
-        "max_gain_pct": 0.0,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-24T21:59:37.793075+00:00"
       }
     ]
   }
