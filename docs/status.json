@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:20:08Z",
+  "updated_at": "2026-12-25T00:22:27Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,33 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-25T00:22:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for CADY",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T00:22:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for PAIN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T00:20:10Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-25T00:20:08Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8777,33 +8804,6 @@
       "symbol": "",
       "summary": "Published live dashboard update to GitHub Pages.",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T23:24:40Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CADY",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T23:24:40Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PAIN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-24T23:22:24Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -9244,7 +9244,7 @@
         "sim_pnl_pct": -3.02,
         "max_gain_pct": 0.07,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T00:20:08.531258+00:00"
+        "updated_at": "2026-12-25T00:22:27.437778+00:00"
       },
       {
         "id": 211,
@@ -9268,7 +9268,7 @@
         "sim_pnl_pct": -0.71,
         "max_gain_pct": 1.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T00:20:08.531258+00:00"
+        "updated_at": "2026-12-25T00:22:27.437778+00:00"
       },
       {
         "id": 210,
@@ -9988,7 +9988,7 @@
         "sim_pnl_pct": -0.82,
         "max_gain_pct": 0.97,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T00:20:08.531258+00:00"
+        "updated_at": "2026-12-25T00:22:27.437778+00:00"
       },
       {
         "id": 180,
@@ -10516,7 +10516,7 @@
         "sim_pnl_pct": 2.79,
         "max_gain_pct": 5.01,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T00:20:08.531258+00:00"
+        "updated_at": "2026-12-25T00:22:27.437778+00:00"
       },
       {
         "id": 158,
@@ -10780,7 +10780,7 @@
         "sim_pnl_pct": 2.14,
         "max_gain_pct": 4.08,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-25T00:20:08.531258+00:00"
+        "updated_at": "2026-12-25T00:22:27.437778+00:00"
       }
     ]
   }
