@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:00:17Z",
+  "updated_at": "2026-12-25T06:02:27Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "OVERNIGHT",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,24 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-25T06:02:27Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for CASP",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T06:00:18Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-25T06:00:17Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8863,28 +8881,6 @@
         "win_rate": "10.8%",
         "open_positions": "none"
       }
-    },
-    {
-      "timestamp": "2026-12-25T00:41:19Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=760 \u00b7 date=2026-12-24 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "760",
-        "date": "2026-12-24",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T00:40:48Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -9349,7 +9345,7 @@
         "sim_pnl_pct": -3.02,
         "max_gain_pct": 0.07,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T06:00:17.347675+00:00"
+        "updated_at": "2026-12-25T06:02:27.763174+00:00"
       },
       {
         "id": 211,
@@ -9373,7 +9369,7 @@
         "sim_pnl_pct": -0.71,
         "max_gain_pct": 1.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T06:00:17.347675+00:00"
+        "updated_at": "2026-12-25T06:02:27.763174+00:00"
       },
       {
         "id": 210,
@@ -10093,7 +10089,7 @@
         "sim_pnl_pct": -0.82,
         "max_gain_pct": 0.97,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T06:00:17.347675+00:00"
+        "updated_at": "2026-12-25T06:02:27.763174+00:00"
       },
       {
         "id": 180,
@@ -10621,7 +10617,7 @@
         "sim_pnl_pct": 2.79,
         "max_gain_pct": 5.01,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T06:00:17.347675+00:00"
+        "updated_at": "2026-12-25T06:02:27.763174+00:00"
       },
       {
         "id": 158,
