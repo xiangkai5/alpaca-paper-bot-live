@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:01:14Z",
+  "updated_at": "2026-12-25T22:03:30Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,183 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "HSBC",
+      "summary": "BREAKOUT_SIGNAL | symbol=HSBC | suggested_buy=$78.48 | vol=3.7x | score=76 | sl=$78.41 | tp=$78.68 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bearish -0.27): Lloyds Banking Group Appoints Former HSBC UK Lending Chief Karl Reid",
+      "fields": {
+        "symbol": "HSBC",
+        "suggested_buy": "$78.48",
+        "vol": "3.7x",
+        "score": "76",
+        "sl": "$78.41",
+        "tp": "$78.68",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, bearish -0.27): Lloyds Banking Group Appoints Former HSBC UK Lending Chief Karl Reid"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SIVE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SUS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for NEXI",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TEF",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TKA",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for REP",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for ENG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for WBD",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FCT",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for VSVS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IRES",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:03:30Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MTRO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:02:30Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T22:02:28Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=160 \u00b7 date=2026-12-25 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "160",
+        "date": "2026-12-25",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T22:01:15Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-25T22:01:14Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8516,174 +8693,6 @@
       "symbol": "",
       "summary": "No 1H bars returned for RHIM",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for HO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SIVE",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SUS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SL",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for NEXI",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TEF",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TKA",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for REP",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for ENG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for WBD",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FCT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VSVS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IRES",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for MTRO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T21:49:30Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T21:49:29Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=120 \u00b7 date=2026-12-25 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "120",
-        "date": "2026-12-25",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T21:47:42Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -8728,13 +8737,13 @@
     "news_tickers_count": 45,
     "summary": {
       "total_signals": 80,
-      "tracking_count": 19,
-      "hit_target_count": 29,
+      "tracking_count": 20,
+      "hit_target_count": 28,
       "hit_stop_count": 32,
-      "green_count": 42,
-      "green_rate_pct": 52.5,
+      "green_count": 41,
+      "green_rate_pct": 51.2,
       "avg_return_pct": 0.37,
-      "total_sim_pnl_usd": 296.51,
+      "total_sim_pnl_usd": 292.73,
       "best_signal": {
         "symbol": "GNRC",
         "max_gain_pct": 7.39,
@@ -8742,6 +8751,30 @@
       }
     },
     "signals": [
+      {
+        "id": 233,
+        "detected_at": "2026-12-25T22:03:30.607838+00:00",
+        "symbol": "HSBC",
+        "suggested_buy_price": 78.48,
+        "current_price": 78.48,
+        "peak_price": 78.48,
+        "stop_loss": 78.41,
+        "take_profit": 78.68,
+        "volume_ratio": 3.73,
+        "rsi": 55.7,
+        "breakout_pct": -0.1,
+        "signal_score": 76.5,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Lloyds Banking Group Appoints Former HSBC UK Lending Chief Karl Reid",
+        "ai_summary": "Local news lexicon (5 headlines, bearish -0.27): Lloyds Banking Group Appoints Former HSBC UK Lending Chief Karl Reid",
+        "sentiment_score": -0.267,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-25T22:03:30.607838+00:00"
+      },
       {
         "id": 232,
         "detected_at": "2026-12-25T21:11:27.778130+00:00",
@@ -9244,7 +9277,7 @@
         "sim_pnl_pct": -3.02,
         "max_gain_pct": 0.07,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T22:01:14.261395+00:00"
+        "updated_at": "2026-12-25T22:03:30.860399+00:00"
       },
       {
         "id": 211,
@@ -9268,7 +9301,7 @@
         "sim_pnl_pct": -0.71,
         "max_gain_pct": 1.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T22:01:14.261395+00:00"
+        "updated_at": "2026-12-25T22:03:30.860399+00:00"
       },
       {
         "id": 210,
@@ -9988,7 +10021,7 @@
         "sim_pnl_pct": -0.82,
         "max_gain_pct": 0.97,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T22:01:14.261395+00:00"
+        "updated_at": "2026-12-25T22:03:30.860399+00:00"
       },
       {
         "id": 180,
@@ -10516,7 +10549,7 @@
         "sim_pnl_pct": 2.79,
         "max_gain_pct": 5.01,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T22:01:14.261395+00:00"
+        "updated_at": "2026-12-25T22:03:30.860399+00:00"
       },
       {
         "id": 158,
@@ -10636,30 +10669,6 @@
         "sim_pnl_pct": -0.12,
         "max_gain_pct": 2.22,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-24T21:59:53.521690+00:00"
-      },
-      {
-        "id": 153,
-        "detected_at": "2026-12-23T05:47:36.824021+00:00",
-        "symbol": "VST",
-        "suggested_buy_price": 148.3,
-        "current_price": 148.86,
-        "peak_price": 149.91,
-        "stop_loss": 147.89,
-        "take_profit": 149.39,
-        "volume_ratio": 20.42,
-        "rsi": 64.0,
-        "breakout_pct": 0.11,
-        "signal_score": 100.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Wall Street Analysts Update Ratings and Price Targets for Vistra Corp.",
-        "ai_summary": "Local news lexicon (5 headlines, neutral -0.07): Wall Street Analysts Update Ratings and Price Targets for Vistra Corp.",
-        "sentiment_score": -0.067,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 3.78,
-        "sim_pnl_pct": 0.38,
-        "max_gain_pct": 1.08,
-        "status": "HIT_TARGET",
         "updated_at": "2026-12-24T21:59:53.521690+00:00"
       }
     ]
