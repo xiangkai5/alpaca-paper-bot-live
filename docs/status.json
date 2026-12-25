@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:00:21Z",
+  "updated_at": "2026-12-25T00:02:23Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,66 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-25T00:02:23Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for CADY",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T00:02:23Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for PAIN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-25T00:00:55Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T00:00:54Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=620 \u00b7 date=2026-12-24 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "620",
+        "date": "2026-12-24",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T00:00:23Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-25T00:00:21Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8753,87 +8813,6 @@
         "source": "NEWS+VOLUME",
         "summary": "Local news lexicon (5 headlines, bullish +0.45): Raymond James Wealth Management Increases Stake in Billington Holdings"
       }
-    },
-    {
-      "timestamp": "2026-12-24T23:04:00Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "CPT",
-      "summary": "BREAKOUT_SIGNAL | symbol=CPT | suggested_buy=$101.75 | vol=7.7x | score=88 | sl=$101.58 | tp=$102.20 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): Camden Property Trust Leads S&P 500 Gainers in Pre-Market Trading",
-      "fields": {
-        "symbol": "CPT",
-        "suggested_buy": "$101.75",
-        "vol": "7.7x",
-        "score": "88",
-        "sl": "$101.58",
-        "tp": "$102.20",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Camden Property Trust Leads S&P 500 Gainers in Pre-Market Trading"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T23:04:00Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "OTEX",
-      "summary": "BREAKOUT_SIGNAL | symbol=OTEX | suggested_buy=$21.46 | vol=1.5x | score=68 | sl=$21.42 | tp=$21.60 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): Citi Maintains Hold Rating on Open Text Corporation, Lowers Price Targ",
-      "fields": {
-        "symbol": "OTEX",
-        "suggested_buy": "$21.46",
-        "vol": "1.5x",
-        "score": "68",
-        "sl": "$21.42",
-        "tp": "$21.60",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, neutral +0.00): Citi Maintains Hold Rating on Open Text Corporation, Lowers Price Targ"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T23:04:00Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "PAYX",
-      "summary": "BREAKOUT_SIGNAL | symbol=PAYX | suggested_buy=$112.91 | vol=7.8x | score=95 | sl=$112.71 | tp=$113.44 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.08): Paychex Price Target Raised by Analysts",
-      "fields": {
-        "symbol": "PAYX",
-        "suggested_buy": "$112.91",
-        "vol": "7.8x",
-        "score": "95",
-        "sl": "$112.71",
-        "tp": "$113.44",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, neutral +0.08): Paychex Price Target Raised by Analysts"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T23:04:00Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "AIZ",
-      "summary": "BREAKOUT_SIGNAL | symbol=AIZ | suggested_buy=$305.38 | vol=4.5x | score=90 | sl=$304.99 | tp=$306.43 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral -0.03): Assurant, Inc. Files Trademark Application for 'POSSIBILITIES BEYOND P",
-      "fields": {
-        "symbol": "AIZ",
-        "suggested_buy": "$305.38",
-        "vol": "4.5x",
-        "score": "90",
-        "sl": "$304.99",
-        "tp": "$306.43",
-        "source": "NEWS+VOLUME",
-        "summary": "Local news lexicon (5 headlines, neutral -0.03): Assurant, Inc. Files Trademark Application for 'POSSIBILITIES BEYOND P"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T23:04:00Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CADY",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -9274,7 +9253,7 @@
         "sim_pnl_pct": -3.02,
         "max_gain_pct": 0.07,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T00:00:21.840170+00:00"
+        "updated_at": "2026-12-25T00:02:23.489820+00:00"
       },
       {
         "id": 211,
@@ -9298,7 +9277,7 @@
         "sim_pnl_pct": -0.71,
         "max_gain_pct": 1.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T00:00:21.840170+00:00"
+        "updated_at": "2026-12-25T00:02:23.489820+00:00"
       },
       {
         "id": 210,
@@ -10018,7 +9997,7 @@
         "sim_pnl_pct": -0.82,
         "max_gain_pct": 0.97,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T00:00:21.840170+00:00"
+        "updated_at": "2026-12-25T00:02:23.489820+00:00"
       },
       {
         "id": 180,
@@ -10546,7 +10525,7 @@
         "sim_pnl_pct": 2.79,
         "max_gain_pct": 5.01,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-25T00:00:21.840170+00:00"
+        "updated_at": "2026-12-25T00:02:23.489820+00:00"
       },
       {
         "id": 158,
@@ -10810,7 +10789,7 @@
         "sim_pnl_pct": 2.14,
         "max_gain_pct": 4.08,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-25T00:00:21.840170+00:00"
+        "updated_at": "2026-12-25T00:02:23.489820+00:00"
       }
     ]
   }
