@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:33:47Z",
+  "updated_at": "2026-12-26T00:36:00Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,66 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-26T00:36:00Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MTRO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-26T00:36:00Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for OTCM",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-26T00:35:34Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T00:35:33Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=140 \u00b7 date=2026-12-25 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "140",
+        "date": "2026-12-25",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T00:33:48Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-26T00:33:46Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8737,51 +8797,6 @@
       "symbol": "",
       "summary": "No 1H bars returned for ENG",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T22:14:48Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for WBD",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T22:14:48Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FCT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T22:14:48Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VSVS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T22:14:48Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IRES",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-25T22:14:48Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for MTRO",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -9366,7 +9381,7 @@
         "sim_pnl_pct": -3.02,
         "max_gain_pct": 0.07,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-26T00:33:47.098611+00:00"
+        "updated_at": "2026-12-26T00:36:00.361034+00:00"
       },
       {
         "id": 211,
@@ -9390,7 +9405,7 @@
         "sim_pnl_pct": -0.71,
         "max_gain_pct": 1.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-26T00:33:47.098611+00:00"
+        "updated_at": "2026-12-26T00:36:00.361034+00:00"
       },
       {
         "id": 210,
@@ -10110,7 +10125,7 @@
         "sim_pnl_pct": -0.82,
         "max_gain_pct": 0.97,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-26T00:33:47.098611+00:00"
+        "updated_at": "2026-12-26T00:36:00.361034+00:00"
       },
       {
         "id": 180,
@@ -10638,7 +10653,7 @@
         "sim_pnl_pct": 2.79,
         "max_gain_pct": 5.01,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-26T00:33:47.098611+00:00"
+        "updated_at": "2026-12-26T00:36:00.361034+00:00"
       },
       {
         "id": 158,
