@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:26:09Z",
+  "updated_at": "2026-12-28T21:28:24Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,51 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-28T21:28:24Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for UCG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-28T21:28:24Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SHL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-28T21:28:24Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IFX",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-28T21:28:24Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for DHL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-28T21:26:10Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-28T21:26:08Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8836,55 +8881,6 @@
       "symbol": "",
       "summary": "Published live dashboard update to GitHub Pages.",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-28T20:49:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for UCG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-28T20:49:11Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=20 \u00b7 date=2026-12-28 \u00b7 session=REGULAR",
-      "fields": {
-        "cycle": "20",
-        "date": "2026-12-28",
-        "session": "REGULAR"
-      }
-    },
-    {
-      "timestamp": "2026-12-28T20:47:17Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-28T20:47:16Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for UCG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-28T20:45:13Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -8935,7 +8931,7 @@
       "green_count": 40,
       "green_rate_pct": 50.0,
       "avg_return_pct": 0.02,
-      "total_sim_pnl_usd": 17.41,
+      "total_sim_pnl_usd": 15.06,
       "best_signal": {
         "symbol": "GNRC",
         "max_gain_pct": 7.57,
@@ -8965,7 +8961,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 251,
@@ -8989,7 +8985,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 250,
@@ -9013,7 +9009,7 @@
         "sim_pnl_pct": -0.08,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 249,
@@ -9037,14 +9033,14 @@
         "sim_pnl_pct": -0.37,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 248,
         "detected_at": "2026-12-28T20:57:28.532791+00:00",
         "symbol": "MU",
         "suggested_buy_price": 750.59,
-        "current_price": 745.45,
+        "current_price": 744.55,
         "peak_price": 750.65,
         "stop_loss": 747.67,
         "take_profit": 758.38,
@@ -9057,11 +9053,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Pentagon Removes Chinese Competitor CXMT from Military-Support List",
         "sentiment_score": 0.0,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": -6.85,
-        "sim_pnl_pct": -0.68,
+        "sim_pnl_usd": -8.05,
+        "sim_pnl_pct": -0.8,
         "max_gain_pct": 0.01,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 247,
@@ -9085,7 +9081,7 @@
         "sim_pnl_pct": 0.03,
         "max_gain_pct": 0.03,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 246,
@@ -9109,7 +9105,7 @@
         "sim_pnl_pct": -0.16,
         "max_gain_pct": 0.17,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 245,
@@ -9133,7 +9129,7 @@
         "sim_pnl_pct": 0.37,
         "max_gain_pct": 0.37,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 244,
@@ -9157,7 +9153,7 @@
         "sim_pnl_pct": -0.09,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 243,
@@ -9181,7 +9177,7 @@
         "sim_pnl_pct": -0.15,
         "max_gain_pct": 0.04,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 242,
@@ -9205,7 +9201,7 @@
         "sim_pnl_pct": 0.72,
         "max_gain_pct": 0.72,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 241,
@@ -9229,7 +9225,7 @@
         "sim_pnl_pct": 0.05,
         "max_gain_pct": 0.05,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 240,
@@ -9253,7 +9249,7 @@
         "sim_pnl_pct": -0.04,
         "max_gain_pct": 0.16,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 239,
@@ -9277,7 +9273,7 @@
         "sim_pnl_pct": 0.07,
         "max_gain_pct": 0.15,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 238,
@@ -9301,7 +9297,7 @@
         "sim_pnl_pct": -0.2,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 237,
@@ -9325,7 +9321,7 @@
         "sim_pnl_pct": -0.36,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 236,
@@ -9349,7 +9345,7 @@
         "sim_pnl_pct": -0.64,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 235,
@@ -9373,7 +9369,7 @@
         "sim_pnl_pct": 0.09,
         "max_gain_pct": 0.09,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 234,
@@ -9397,7 +9393,7 @@
         "sim_pnl_pct": 2.68,
         "max_gain_pct": 3.69,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 233,
@@ -9421,7 +9417,7 @@
         "sim_pnl_pct": -0.36,
         "max_gain_pct": 0.42,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 232,
@@ -9445,7 +9441,7 @@
         "sim_pnl_pct": -0.76,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 231,
@@ -9469,7 +9465,7 @@
         "sim_pnl_pct": 0.44,
         "max_gain_pct": 0.59,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 230,
@@ -9493,7 +9489,7 @@
         "sim_pnl_pct": 0.72,
         "max_gain_pct": 0.88,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 229,
@@ -9517,7 +9513,7 @@
         "sim_pnl_pct": -0.26,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 228,
@@ -9541,7 +9537,7 @@
         "sim_pnl_pct": 0.73,
         "max_gain_pct": 1.13,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 227,
@@ -9565,7 +9561,7 @@
         "sim_pnl_pct": -0.42,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 226,
@@ -9589,7 +9585,7 @@
         "sim_pnl_pct": 0.21,
         "max_gain_pct": 0.3,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 225,
@@ -9613,7 +9609,7 @@
         "sim_pnl_pct": -1.21,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 224,
@@ -9637,7 +9633,7 @@
         "sim_pnl_pct": 0.9,
         "max_gain_pct": 1.08,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 223,
@@ -9661,7 +9657,7 @@
         "sim_pnl_pct": 0.06,
         "max_gain_pct": 0.06,
         "status": "TRACKING",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 222,
@@ -9685,7 +9681,7 @@
         "sim_pnl_pct": -0.58,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 221,
@@ -9709,7 +9705,7 @@
         "sim_pnl_pct": -1.33,
         "max_gain_pct": 0.04,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 220,
@@ -9733,7 +9729,7 @@
         "sim_pnl_pct": 0.32,
         "max_gain_pct": 0.35,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 219,
@@ -9757,7 +9753,7 @@
         "sim_pnl_pct": 0.47,
         "max_gain_pct": 0.65,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 218,
@@ -9781,7 +9777,7 @@
         "sim_pnl_pct": 0.44,
         "max_gain_pct": 0.44,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 217,
@@ -9805,7 +9801,7 @@
         "sim_pnl_pct": 0.96,
         "max_gain_pct": 0.97,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 216,
@@ -9829,7 +9825,7 @@
         "sim_pnl_pct": -0.14,
         "max_gain_pct": 2.72,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 215,
@@ -9853,7 +9849,7 @@
         "sim_pnl_pct": -1.84,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 214,
@@ -9877,7 +9873,7 @@
         "sim_pnl_pct": -0.57,
         "max_gain_pct": 0.43,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 213,
@@ -9901,14 +9897,14 @@
         "sim_pnl_pct": -0.28,
         "max_gain_pct": 0.31,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 212,
         "detected_at": "2026-12-24T14:37:38.378212+00:00",
         "symbol": "MU",
         "suggested_buy_price": 781.91,
-        "current_price": 745.45,
+        "current_price": 744.55,
         "peak_price": 782.42,
         "stop_loss": 778.03,
         "take_profit": 792.27,
@@ -9921,11 +9917,11 @@
         "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Micron Technology Completes $200 Million Equity Investment in Wolfspee",
         "sentiment_score": 0.0,
         "sim_invested": 1000.0,
-        "sim_pnl_usd": -46.63,
-        "sim_pnl_pct": -4.66,
+        "sim_pnl_usd": -47.78,
+        "sim_pnl_pct": -4.78,
         "max_gain_pct": 0.07,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 211,
@@ -9949,7 +9945,7 @@
         "sim_pnl_pct": -0.21,
         "max_gain_pct": 1.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 210,
@@ -9973,7 +9969,7 @@
         "sim_pnl_pct": 1.5,
         "max_gain_pct": 1.88,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 209,
@@ -9997,7 +9993,7 @@
         "sim_pnl_pct": -1.24,
         "max_gain_pct": 0.49,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 208,
@@ -10021,7 +10017,7 @@
         "sim_pnl_pct": 1.06,
         "max_gain_pct": 1.97,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 207,
@@ -10045,7 +10041,7 @@
         "sim_pnl_pct": -0.33,
         "max_gain_pct": 0.36,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 206,
@@ -10069,7 +10065,7 @@
         "sim_pnl_pct": 2.14,
         "max_gain_pct": 2.53,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 205,
@@ -10093,7 +10089,7 @@
         "sim_pnl_pct": 3.53,
         "max_gain_pct": 3.62,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 204,
@@ -10117,7 +10113,7 @@
         "sim_pnl_pct": 0.36,
         "max_gain_pct": 1.41,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 203,
@@ -10141,7 +10137,7 @@
         "sim_pnl_pct": 7.48,
         "max_gain_pct": 7.57,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 202,
@@ -10165,7 +10161,7 @@
         "sim_pnl_pct": 1.45,
         "max_gain_pct": 2.24,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 201,
@@ -10189,7 +10185,7 @@
         "sim_pnl_pct": -4.82,
         "max_gain_pct": 0.02,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 200,
@@ -10213,7 +10209,7 @@
         "sim_pnl_pct": -0.32,
         "max_gain_pct": 1.28,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 199,
@@ -10237,7 +10233,7 @@
         "sim_pnl_pct": 0.94,
         "max_gain_pct": 1.45,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 198,
@@ -10261,7 +10257,7 @@
         "sim_pnl_pct": 2.1,
         "max_gain_pct": 2.1,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 197,
@@ -10285,7 +10281,7 @@
         "sim_pnl_pct": 1.24,
         "max_gain_pct": 1.27,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 196,
@@ -10309,7 +10305,7 @@
         "sim_pnl_pct": 1.56,
         "max_gain_pct": 2.73,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 195,
@@ -10333,7 +10329,7 @@
         "sim_pnl_pct": -1.21,
         "max_gain_pct": 0.21,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 194,
@@ -10357,7 +10353,7 @@
         "sim_pnl_pct": -0.1,
         "max_gain_pct": 0.25,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 193,
@@ -10381,7 +10377,7 @@
         "sim_pnl_pct": -2.08,
         "max_gain_pct": 2.35,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 192,
@@ -10405,7 +10401,7 @@
         "sim_pnl_pct": 0.35,
         "max_gain_pct": 0.67,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 191,
@@ -10429,7 +10425,7 @@
         "sim_pnl_pct": -3.91,
         "max_gain_pct": 0.83,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 190,
@@ -10453,7 +10449,7 @@
         "sim_pnl_pct": -0.83,
         "max_gain_pct": 0.99,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 189,
@@ -10477,7 +10473,7 @@
         "sim_pnl_pct": -0.74,
         "max_gain_pct": 0.11,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 188,
@@ -10501,7 +10497,7 @@
         "sim_pnl_pct": -1.04,
         "max_gain_pct": 0.32,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 187,
@@ -10525,7 +10521,7 @@
         "sim_pnl_pct": 0.32,
         "max_gain_pct": 0.98,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 186,
@@ -10549,7 +10545,7 @@
         "sim_pnl_pct": 0.52,
         "max_gain_pct": 0.89,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 185,
@@ -10573,7 +10569,7 @@
         "sim_pnl_pct": -0.31,
         "max_gain_pct": 0.55,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 184,
@@ -10597,7 +10593,7 @@
         "sim_pnl_pct": 1.4,
         "max_gain_pct": 1.65,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 183,
@@ -10621,7 +10617,7 @@
         "sim_pnl_pct": -3.74,
         "max_gain_pct": 0.55,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 182,
@@ -10645,7 +10641,7 @@
         "sim_pnl_pct": 1.06,
         "max_gain_pct": 2.54,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 181,
@@ -10669,7 +10665,7 @@
         "sim_pnl_pct": -4.0,
         "max_gain_pct": 0.97,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 180,
@@ -10693,7 +10689,7 @@
         "sim_pnl_pct": 1.19,
         "max_gain_pct": 1.26,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 179,
@@ -10717,7 +10713,7 @@
         "sim_pnl_pct": 0.59,
         "max_gain_pct": 0.7,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 178,
@@ -10741,7 +10737,7 @@
         "sim_pnl_pct": 0.89,
         "max_gain_pct": 1.23,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 177,
@@ -10765,7 +10761,7 @@
         "sim_pnl_pct": 1.14,
         "max_gain_pct": 1.27,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 176,
@@ -10789,7 +10785,7 @@
         "sim_pnl_pct": 0.49,
         "max_gain_pct": 1.11,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 175,
@@ -10813,7 +10809,7 @@
         "sim_pnl_pct": 1.16,
         "max_gain_pct": 1.63,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 174,
@@ -10837,7 +10833,7 @@
         "sim_pnl_pct": 0.47,
         "max_gain_pct": 1.68,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       },
       {
         "id": 173,
@@ -10861,7 +10857,7 @@
         "sim_pnl_pct": -0.36,
         "max_gain_pct": 1.25,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-28T21:26:09.080056+00:00"
+        "updated_at": "2026-12-28T21:28:24.555787+00:00"
       }
     ]
   }
