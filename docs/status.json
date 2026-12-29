@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:30:42Z",
+  "updated_at": "2026-12-29T22:32:48Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,125 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-29T22:32:48Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "MAR",
+      "summary": "BREAKOUT_SIGNAL | symbol=MAR | suggested_buy=$408.63 | vol=9.6x | score=93 | sl=$408.15 | tp=$409.90 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral -0.07): Le M\u00e9ridien Khao Lak Resort & Spa Launches New Family Zone",
+      "fields": {
+        "symbol": "MAR",
+        "suggested_buy": "$408.63",
+        "vol": "9.6x",
+        "score": "93",
+        "sl": "$408.15",
+        "tp": "$409.90",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral -0.07): Le M\u00e9ridien Khao Lak Resort & Spa Launches New Family Zone"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T22:32:48Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "HLT",
+      "summary": "BREAKOUT_SIGNAL | symbol=HLT | suggested_buy=$358.15 | vol=7.3x | score=95 | sl=$357.70 | tp=$359.34 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.08): Hilton Signs Partnership with PRE Group for 10 Developments in Egypt",
+      "fields": {
+        "symbol": "HLT",
+        "suggested_buy": "$358.15",
+        "vol": "7.3x",
+        "score": "95",
+        "sl": "$357.70",
+        "tp": "$359.34",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.08): Hilton Signs Partnership with PRE Group for 10 Developments in Egypt"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T22:32:48Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "PLTR",
+      "summary": "BREAKOUT_SIGNAL | symbol=PLTR | suggested_buy=$208.53 | vol=12.0x | score=100 | sl=$208.10 | tp=$209.69 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): Surf Air Mobility to Acquire Tuvoli, Expanding SurfOS Capabilities Pow",
+      "fields": {
+        "symbol": "PLTR",
+        "suggested_buy": "$208.53",
+        "vol": "12.0x",
+        "score": "100",
+        "sl": "$208.10",
+        "tp": "$209.69",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Surf Air Mobility to Acquire Tuvoli, Expanding SurfOS Capabilities Pow"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T22:32:48Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IBE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T22:32:48Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LSEG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T22:32:48Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SEE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T22:32:48Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for PNG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T22:30:43Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T22:30:43Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-29T22:30:42Z",
       "level": "INFO",
       "category": "SYSTEM",
@@ -8700,102 +8819,6 @@
       "symbol": "",
       "summary": "Published live dashboard update to GitHub Pages.",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T21:45:04Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IBE",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T21:43:20Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-29T21:43:19Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=780 \u00b7 date=2026-12-29 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "780",
-        "date": "2026-12-29",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-29T21:43:04Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T21:43:02Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IBE",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T21:40:58Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T21:40:56Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IBE",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T21:38:52Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T21:38:51Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IBE",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -8840,13 +8863,13 @@
     "news_tickers_count": 43,
     "summary": {
       "total_signals": 80,
-      "tracking_count": 14,
-      "hit_target_count": 24,
-      "hit_stop_count": 42,
-      "green_count": 30,
-      "green_rate_pct": 37.5,
+      "tracking_count": 17,
+      "hit_target_count": 22,
+      "hit_stop_count": 41,
+      "green_count": 28,
+      "green_rate_pct": 35.0,
       "avg_return_pct": -0.34,
-      "total_sim_pnl_usd": -268.53,
+      "total_sim_pnl_usd": -271.57,
       "best_signal": {
         "symbol": "SBMT",
         "max_gain_pct": 7.38,
@@ -8854,6 +8877,78 @@
       }
     },
     "signals": [
+      {
+        "id": 313,
+        "detected_at": "2026-12-29T22:32:48.865132+00:00",
+        "symbol": "MAR",
+        "suggested_buy_price": 408.63,
+        "current_price": 408.63,
+        "peak_price": 408.63,
+        "stop_loss": 408.15,
+        "take_profit": 409.9,
+        "volume_ratio": 9.62,
+        "rsi": 75.5,
+        "breakout_pct": 0.13,
+        "signal_score": 93.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Le M\u00e9ridien Khao Lak Resort & Spa Launches New Family Zone",
+        "ai_summary": "Local news lexicon (5 headlines, neutral -0.07): Le M\u00e9ridien Khao Lak Resort & Spa Launches New Family Zone",
+        "sentiment_score": -0.067,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
+      },
+      {
+        "id": 312,
+        "detected_at": "2026-12-29T22:32:48.822716+00:00",
+        "symbol": "HLT",
+        "suggested_buy_price": 358.15,
+        "current_price": 358.15,
+        "peak_price": 358.15,
+        "stop_loss": 357.7,
+        "take_profit": 359.34,
+        "volume_ratio": 7.31,
+        "rsi": 66.2,
+        "breakout_pct": -0.06,
+        "signal_score": 95.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Hilton Signs Partnership with PRE Group for 10 Developments in Egypt",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.08): Hilton Signs Partnership with PRE Group for 10 Developments in Egypt",
+        "sentiment_score": 0.083,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
+      },
+      {
+        "id": 311,
+        "detected_at": "2026-12-29T22:32:48.725563+00:00",
+        "symbol": "PLTR",
+        "suggested_buy_price": 208.53,
+        "current_price": 208.53,
+        "peak_price": 208.53,
+        "stop_loss": 208.1,
+        "take_profit": 209.69,
+        "volume_ratio": 11.99,
+        "rsi": 64.2,
+        "breakout_pct": 0.08,
+        "signal_score": 100.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Surf Air Mobility to Acquire Tuvoli, Expanding SurfOS Capabilities Powered by Palantir",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Surf Air Mobility to Acquire Tuvoli, Expanding SurfOS Capabilities Pow",
+        "sentiment_score": 0.0,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
+      },
       {
         "id": 310,
         "detected_at": "2026-12-29T22:30:42.140829+00:00",
@@ -8876,7 +8971,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 309,
@@ -8900,7 +8995,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 308,
@@ -8924,7 +9019,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 307,
@@ -8948,7 +9043,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 306,
@@ -8972,7 +9067,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 305,
@@ -8996,7 +9091,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 304,
@@ -9020,7 +9115,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 303,
@@ -9044,7 +9139,7 @@
         "sim_pnl_pct": -0.16,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 302,
@@ -9068,7 +9163,7 @@
         "sim_pnl_pct": -0.09,
         "max_gain_pct": 0.0,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 301,
@@ -9092,7 +9187,7 @@
         "sim_pnl_pct": 0.04,
         "max_gain_pct": 0.04,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 300,
@@ -9116,7 +9211,7 @@
         "sim_pnl_pct": 0.01,
         "max_gain_pct": 0.04,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 299,
@@ -9140,7 +9235,7 @@
         "sim_pnl_pct": 0.04,
         "max_gain_pct": 0.14,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 298,
@@ -9164,7 +9259,7 @@
         "sim_pnl_pct": 0.04,
         "max_gain_pct": 0.12,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 297,
@@ -9188,7 +9283,7 @@
         "sim_pnl_pct": 0.01,
         "max_gain_pct": 0.28,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 296,
@@ -9212,7 +9307,7 @@
         "sim_pnl_pct": 0.2,
         "max_gain_pct": 0.3,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 295,
@@ -9236,7 +9331,7 @@
         "sim_pnl_pct": -0.13,
         "max_gain_pct": 0.19,
         "status": "TRACKING",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 294,
@@ -9260,7 +9355,7 @@
         "sim_pnl_pct": 0.02,
         "max_gain_pct": 0.05,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 293,
@@ -9284,7 +9379,7 @@
         "sim_pnl_pct": -0.03,
         "max_gain_pct": 0.19,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 292,
@@ -9308,7 +9403,7 @@
         "sim_pnl_pct": 0.34,
         "max_gain_pct": 0.55,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 291,
@@ -9332,7 +9427,7 @@
         "sim_pnl_pct": -0.1,
         "max_gain_pct": 0.12,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 290,
@@ -9356,7 +9451,7 @@
         "sim_pnl_pct": -0.26,
         "max_gain_pct": 0.1,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 289,
@@ -9380,7 +9475,7 @@
         "sim_pnl_pct": 0.17,
         "max_gain_pct": 0.22,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 288,
@@ -9404,7 +9499,7 @@
         "sim_pnl_pct": 0.22,
         "max_gain_pct": 0.31,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 287,
@@ -9428,7 +9523,7 @@
         "sim_pnl_pct": -0.14,
         "max_gain_pct": 0.12,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 286,
@@ -9452,7 +9547,7 @@
         "sim_pnl_pct": 0.38,
         "max_gain_pct": 0.48,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 285,
@@ -9476,7 +9571,7 @@
         "sim_pnl_pct": 0.37,
         "max_gain_pct": 0.41,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 284,
@@ -9500,7 +9595,7 @@
         "sim_pnl_pct": 0.68,
         "max_gain_pct": 1.06,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 283,
@@ -9524,7 +9619,7 @@
         "sim_pnl_pct": -0.02,
         "max_gain_pct": 0.4,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 282,
@@ -9548,7 +9643,7 @@
         "sim_pnl_pct": 0.12,
         "max_gain_pct": 0.25,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 281,
@@ -9572,7 +9667,7 @@
         "sim_pnl_pct": -0.37,
         "max_gain_pct": 0.28,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 280,
@@ -9596,7 +9691,7 @@
         "sim_pnl_pct": 0.13,
         "max_gain_pct": 0.31,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 279,
@@ -9620,7 +9715,7 @@
         "sim_pnl_pct": -1.93,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 278,
@@ -9644,7 +9739,7 @@
         "sim_pnl_pct": -0.21,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 277,
@@ -9668,7 +9763,7 @@
         "sim_pnl_pct": 0.92,
         "max_gain_pct": 1.06,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 276,
@@ -9692,7 +9787,7 @@
         "sim_pnl_pct": 0.63,
         "max_gain_pct": 0.73,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 275,
@@ -9716,7 +9811,7 @@
         "sim_pnl_pct": 0.9,
         "max_gain_pct": 1.17,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 274,
@@ -9740,7 +9835,7 @@
         "sim_pnl_pct": -0.33,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 273,
@@ -9764,7 +9859,7 @@
         "sim_pnl_pct": 0.0,
         "max_gain_pct": 0.45,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 272,
@@ -9788,7 +9883,7 @@
         "sim_pnl_pct": 1.33,
         "max_gain_pct": 1.66,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 271,
@@ -9812,7 +9907,7 @@
         "sim_pnl_pct": 0.92,
         "max_gain_pct": 1.06,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 270,
@@ -9836,7 +9931,7 @@
         "sim_pnl_pct": -2.47,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 269,
@@ -9860,7 +9955,7 @@
         "sim_pnl_pct": 0.84,
         "max_gain_pct": 2.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 268,
@@ -9884,7 +9979,7 @@
         "sim_pnl_pct": 0.71,
         "max_gain_pct": 1.69,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 267,
@@ -9908,7 +10003,7 @@
         "sim_pnl_pct": -0.4,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 266,
@@ -9932,7 +10027,7 @@
         "sim_pnl_pct": -0.61,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 265,
@@ -9956,7 +10051,7 @@
         "sim_pnl_pct": 2.11,
         "max_gain_pct": 2.32,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 264,
@@ -9980,7 +10075,7 @@
         "sim_pnl_pct": -0.52,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 263,
@@ -10004,7 +10099,7 @@
         "sim_pnl_pct": -0.05,
         "max_gain_pct": 0.76,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 262,
@@ -10028,7 +10123,7 @@
         "sim_pnl_pct": -2.38,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 261,
@@ -10052,7 +10147,7 @@
         "sim_pnl_pct": -1.46,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 260,
@@ -10076,7 +10171,7 @@
         "sim_pnl_pct": 5.15,
         "max_gain_pct": 5.39,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 259,
@@ -10100,7 +10195,7 @@
         "sim_pnl_pct": 1.87,
         "max_gain_pct": 2.03,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 258,
@@ -10124,7 +10219,7 @@
         "sim_pnl_pct": -1.09,
         "max_gain_pct": 0.74,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 257,
@@ -10148,7 +10243,7 @@
         "sim_pnl_pct": -0.81,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 256,
@@ -10172,7 +10267,7 @@
         "sim_pnl_pct": -0.21,
         "max_gain_pct": 0.36,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 255,
@@ -10196,7 +10291,7 @@
         "sim_pnl_pct": -2.48,
         "max_gain_pct": 0.88,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 254,
@@ -10220,7 +10315,7 @@
         "sim_pnl_pct": -1.03,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 253,
@@ -10244,7 +10339,7 @@
         "sim_pnl_pct": -0.64,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 252,
@@ -10268,7 +10363,7 @@
         "sim_pnl_pct": 1.33,
         "max_gain_pct": 1.66,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 251,
@@ -10292,7 +10387,7 @@
         "sim_pnl_pct": -1.23,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 250,
@@ -10316,7 +10411,7 @@
         "sim_pnl_pct": -0.28,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 249,
@@ -10340,7 +10435,7 @@
         "sim_pnl_pct": -5.56,
         "max_gain_pct": 0.73,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 248,
@@ -10364,7 +10459,7 @@
         "sim_pnl_pct": -5.26,
         "max_gain_pct": 0.25,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 247,
@@ -10388,7 +10483,7 @@
         "sim_pnl_pct": -4.08,
         "max_gain_pct": 1.25,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 246,
@@ -10412,7 +10507,7 @@
         "sim_pnl_pct": -1.57,
         "max_gain_pct": 0.83,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 245,
@@ -10436,7 +10531,7 @@
         "sim_pnl_pct": -1.58,
         "max_gain_pct": 1.35,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 244,
@@ -10460,7 +10555,7 @@
         "sim_pnl_pct": -2.5,
         "max_gain_pct": 1.59,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 243,
@@ -10484,7 +10579,7 @@
         "sim_pnl_pct": -2.25,
         "max_gain_pct": 0.69,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 242,
@@ -10508,7 +10603,7 @@
         "sim_pnl_pct": -3.17,
         "max_gain_pct": 2.34,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 241,
@@ -10532,7 +10627,7 @@
         "sim_pnl_pct": -1.01,
         "max_gain_pct": 0.05,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 240,
@@ -10556,7 +10651,7 @@
         "sim_pnl_pct": -1.59,
         "max_gain_pct": 0.61,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 239,
@@ -10580,7 +10675,7 @@
         "sim_pnl_pct": 1.37,
         "max_gain_pct": 1.59,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 238,
@@ -10604,7 +10699,7 @@
         "sim_pnl_pct": -0.97,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 237,
@@ -10628,7 +10723,7 @@
         "sim_pnl_pct": -0.91,
         "max_gain_pct": 1.29,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 236,
@@ -10652,7 +10747,7 @@
         "sim_pnl_pct": -1.47,
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 235,
@@ -10676,7 +10771,7 @@
         "sim_pnl_pct": -0.09,
         "max_gain_pct": 1.01,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       },
       {
         "id": 234,
@@ -10700,79 +10795,7 @@
         "sim_pnl_pct": 3.44,
         "max_gain_pct": 7.38,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
-      },
-      {
-        "id": 233,
-        "detected_at": "2026-12-25T22:03:30.607838+00:00",
-        "symbol": "HSBC",
-        "suggested_buy_price": 78.48,
-        "current_price": 77.77,
-        "peak_price": 79.5,
-        "stop_loss": 78.41,
-        "take_profit": 78.68,
-        "volume_ratio": 3.73,
-        "rsi": 55.7,
-        "breakout_pct": -0.1,
-        "signal_score": 76.5,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Lloyds Banking Group Appoints Former HSBC UK Lending Chief Karl Reid",
-        "ai_summary": "Local news lexicon (5 headlines, bearish -0.27): Lloyds Banking Group Appoints Former HSBC UK Lending Chief Karl Reid",
-        "sentiment_score": -0.267,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -9.11,
-        "sim_pnl_pct": -0.91,
-        "max_gain_pct": 1.29,
-        "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
-      },
-      {
-        "id": 232,
-        "detected_at": "2026-12-25T21:11:27.778130+00:00",
-        "symbol": "NOW",
-        "suggested_buy_price": 80.21,
-        "current_price": 80.22,
-        "peak_price": 80.43,
-        "stop_loss": 79.97,
-        "take_profit": 80.84,
-        "volume_ratio": 3.6,
-        "rsi": 61.3,
-        "breakout_pct": 0.0,
-        "signal_score": 82.4,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Mizuho Names ServiceNow as a Top Software Sector Pick for 2027",
-        "ai_summary": "Local news lexicon (5 headlines, neutral -0.18): Mizuho Names ServiceNow as a Top Software Sector Pick for 2027",
-        "sentiment_score": -0.183,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 0.12,
-        "sim_pnl_pct": 0.01,
-        "max_gain_pct": 0.27,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
-      },
-      {
-        "id": 231,
-        "detected_at": "2026-12-25T21:11:27.688124+00:00",
-        "symbol": "SHEL",
-        "suggested_buy_price": 98.07,
-        "current_price": 99.25,
-        "peak_price": 99.59,
-        "stop_loss": 97.98,
-        "take_profit": 98.32,
-        "volume_ratio": 4.22,
-        "rsi": 59.4,
-        "breakout_pct": -0.01,
-        "signal_score": 88.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Shell Secures Offshore Oil and Gas Leases in Gulf of Mexico",
-        "ai_summary": "Local news lexicon (5 headlines, bullish +0.20): Shell Secures Offshore Oil and Gas Leases in Gulf of Mexico",
-        "sentiment_score": 0.2,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 12.03,
-        "sim_pnl_pct": 1.2,
-        "max_gain_pct": 1.56,
-        "status": "HIT_TARGET",
-        "updated_at": "2026-12-29T22:30:42.259496+00:00"
+        "updated_at": "2026-12-29T22:32:48.942410+00:00"
       }
     ]
   }
