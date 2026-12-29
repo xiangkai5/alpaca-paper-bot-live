@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:01:00Z",
+  "updated_at": "2026-12-29T11:03:07Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,201 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "BCS",
+      "summary": "BREAKOUT_SIGNAL | symbol=BCS | suggested_buy=$20.89 | vol=13.0x | score=95 | sl=$20.87 | tp=$20.95 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral -0.13): Barclays PLC Reports Major Holding in Rightmove PLC",
+      "fields": {
+        "symbol": "BCS",
+        "suggested_buy": "$20.89",
+        "vol": "13.0x",
+        "score": "95",
+        "sl": "$20.87",
+        "tp": "$20.95",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral -0.13): Barclays PLC Reports Major Holding in Rightmove PLC"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for DGR",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for EDI",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for RMK",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for BOUL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for VH",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for RLP",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for PTG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for NOM",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for ANR",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SBIN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for WCH",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MER",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for GFG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for STAN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:03:07Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MQG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-29T11:02:31Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T11:02:30Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=800 \u00b7 date=2026-12-29 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "800",
+        "date": "2026-12-29",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T11:01:01Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-29T11:01:00Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8498,188 +8693,6 @@
       "symbol": "",
       "summary": "No 1H bars returned for ENP",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for GIGA",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KPD",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for DGR",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for EDI",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for RMK",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BOUL",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VH",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for RLP",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PTG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for NOM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for ANR",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SBIN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for WCH",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for MER",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for GFG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:52:20Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for STAN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:50:10Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=PRE_MARKET \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "PRE_MARKET",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-29T10:50:10Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-29T10:50:09Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for YOC",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -8724,13 +8737,13 @@
     "news_tickers_count": 36,
     "summary": {
       "total_signals": 80,
-      "tracking_count": 21,
+      "tracking_count": 22,
       "hit_target_count": 30,
-      "hit_stop_count": 29,
+      "hit_stop_count": 28,
       "green_count": 41,
       "green_rate_pct": 51.2,
-      "avg_return_pct": 0.25,
-      "total_sim_pnl_usd": 201.61,
+      "avg_return_pct": 0.27,
+      "total_sim_pnl_usd": 213.68,
       "best_signal": {
         "symbol": "GNRC",
         "max_gain_pct": 7.57,
@@ -8738,6 +8751,30 @@
       }
     },
     "signals": [
+      {
+        "id": 273,
+        "detected_at": "2026-12-29T11:03:07.462218+00:00",
+        "symbol": "BCS",
+        "suggested_buy_price": 20.89,
+        "current_price": 20.89,
+        "peak_price": 20.89,
+        "stop_loss": 20.87,
+        "take_profit": 20.95,
+        "volume_ratio": 13.03,
+        "rsi": 58.1,
+        "breakout_pct": -0.07,
+        "signal_score": 95.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Barclays PLC Reports Major Holding in Rightmove PLC",
+        "ai_summary": "Local news lexicon (5 headlines, neutral -0.13): Barclays PLC Reports Major Holding in Rightmove PLC",
+        "sentiment_score": -0.133,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-29T11:03:07.462218+00:00"
+      },
       {
         "id": 272,
         "detected_at": "2026-12-29T09:01:41.967879+00:00",
@@ -9336,7 +9373,7 @@
         "sim_pnl_pct": -0.77,
         "max_gain_pct": 0.25,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T11:01:00.303230+00:00"
+        "updated_at": "2026-12-29T11:03:07.715730+00:00"
       },
       {
         "id": 247,
@@ -10200,7 +10237,7 @@
         "sim_pnl_pct": -4.74,
         "max_gain_pct": 0.07,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T11:01:00.303230+00:00"
+        "updated_at": "2026-12-29T11:03:07.715730+00:00"
       },
       {
         "id": 211,
@@ -10224,7 +10261,7 @@
         "sim_pnl_pct": -0.33,
         "max_gain_pct": 1.06,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-29T11:01:00.303230+00:00"
+        "updated_at": "2026-12-29T11:03:07.715730+00:00"
       },
       {
         "id": 210,
@@ -10633,30 +10670,6 @@
         "max_gain_pct": 0.25,
         "status": "HIT_STOP",
         "updated_at": "2026-12-29T00:59:48.931065+00:00"
-      },
-      {
-        "id": 193,
-        "detected_at": "2026-12-24T00:10:36.517696+00:00",
-        "symbol": "LSCC",
-        "suggested_buy_price": 183.88,
-        "current_price": 181.66,
-        "peak_price": 188.21,
-        "stop_loss": 182.81,
-        "take_profit": 186.73,
-        "volume_ratio": 8.82,
-        "rsi": 61.4,
-        "breakout_pct": 0.17,
-        "signal_score": 100.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Insider Share Sale by Lattice Semiconductor Senior Vice President",
-        "ai_summary": "Local news lexicon (5 headlines, bullish +0.30): Insider Share Sale by Lattice Semiconductor Senior Vice President",
-        "sentiment_score": 0.3,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -12.07,
-        "sim_pnl_pct": -1.21,
-        "max_gain_pct": 2.35,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-29T07:58:51.136771+00:00"
       }
     ]
   }
