@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:59:51Z",
+  "updated_at": "2026-12-31T10:02:03Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "PRE_MARKET",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,327 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "TM",
+      "summary": "BREAKOUT_SIGNAL | symbol=TM | suggested_buy=$222.34 | vol=5.3x | score=100 | sl=$222.06 | tp=$223.09 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.10): Toyota Supported Legislation Restricting Chinese Vehicles in the US",
+      "fields": {
+        "symbol": "TM",
+        "suggested_buy": "$222.34",
+        "vol": "5.3x",
+        "score": "100",
+        "sl": "$222.06",
+        "tp": "$223.09",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.10): Toyota Supported Legislation Restricting Chinese Vehicles in the US"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for CNE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for TPK",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for KMR",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SPR",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for VANQ",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for VTY",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for AVON",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for WINE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for GMR",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for KZG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IRES",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for PTRK",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for ACG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for GENL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for RVRB",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for BMV",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FDBK",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FRG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for PEEL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SANB",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FDR",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SAVE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FCP",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for SRVL",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FLK",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for OPTI",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for JSE",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:02:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for GLEN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T10:00:39Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=PRE_MARKET \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "PRE_MARKET",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T10:00:39Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=880 \u00b7 date=2026-12-31 \u00b7 session=PRE_MARKET",
+      "fields": {
+        "cycle": "880",
+        "date": "2026-12-31",
+        "session": "PRE_MARKET"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T10:00:08Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (OMSW,HCAI,OLOX,NVDA,SOXL,INTZ,DFLI,XHG,CYCU,ANT,TE,SNSC)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2026-12-31T09:59:53Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2026-12-31T09:59:51Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8357,318 +8678,6 @@
       "symbol": "",
       "summary": "No 1H bars returned for VANQ",
       "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VTY",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for AVON",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for WINE",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for GMR",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KZG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IRES",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PTRK",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for ACG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for GENL",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for RVRB",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BMV",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FDBK",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FRG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for PEEL",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SANB",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FDR",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SAVE",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FCP",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SRVL",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FLK",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for OPTI",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:28Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for JSE",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:55:10Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=PRE_MARKET \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "PRE_MARKET",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-31T09:55:09Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=860 \u00b7 date=2026-12-31 \u00b7 session=PRE_MARKET",
-      "fields": {
-        "cycle": "860",
-        "date": "2026-12-31",
-        "session": "PRE_MARKET"
-      }
-    },
-    {
-      "timestamp": "2026-12-31T09:53:18Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:53:17Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SDR",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:53:17Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for MOON",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:53:17Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CNE",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:53:17Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for TPK",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:53:17Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for KMR",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:53:17Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SPR",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:53:17Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VANQ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T09:53:17Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VTY",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -8713,13 +8722,13 @@
     "news_tickers_count": 43,
     "summary": {
       "total_signals": 80,
-      "tracking_count": 19,
+      "tracking_count": 20,
       "hit_target_count": 18,
-      "hit_stop_count": 43,
+      "hit_stop_count": 42,
       "green_count": 17,
       "green_rate_pct": 21.2,
-      "avg_return_pct": -0.43,
-      "total_sim_pnl_usd": -340.5,
+      "avg_return_pct": -0.36,
+      "total_sim_pnl_usd": -287.03,
       "best_signal": {
         "symbol": "JLHL",
         "max_gain_pct": 15.63,
@@ -8727,6 +8736,30 @@
       }
     },
     "signals": [
+      {
+        "id": 359,
+        "detected_at": "2026-12-31T10:02:03.285854+00:00",
+        "symbol": "TM",
+        "suggested_buy_price": 222.34,
+        "current_price": 222.34,
+        "peak_price": 222.34,
+        "stop_loss": 222.06,
+        "take_profit": 223.09,
+        "volume_ratio": 5.26,
+        "rsi": 65.1,
+        "breakout_pct": 0.16,
+        "signal_score": 100.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Toyota Supported Legislation Restricting Chinese Vehicles in the US",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.10): Toyota Supported Legislation Restricting Chinese Vehicles in the US",
+        "sentiment_score": 0.1,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2026-12-31T10:02:03.285854+00:00"
+      },
       {
         "id": 358,
         "detected_at": "2026-12-31T08:32:09.246108+00:00",
@@ -9325,7 +9358,7 @@
         "sim_pnl_pct": -0.61,
         "max_gain_pct": 1.35,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-31T09:59:51.897365+00:00"
+        "updated_at": "2026-12-31T10:02:03.322793+00:00"
       },
       {
         "id": 333,
@@ -9877,7 +9910,7 @@
         "sim_pnl_pct": 2.11,
         "max_gain_pct": 3.61,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-31T09:59:51.897365+00:00"
+        "updated_at": "2026-12-31T10:02:03.322793+00:00"
       },
       {
         "id": 310,
@@ -10093,7 +10126,7 @@
         "sim_pnl_pct": -3.28,
         "max_gain_pct": 2.1,
         "status": "HIT_STOP",
-        "updated_at": "2026-12-31T09:59:51.897365+00:00"
+        "updated_at": "2026-12-31T10:02:03.322793+00:00"
       },
       {
         "id": 301,
@@ -10213,7 +10246,7 @@
         "sim_pnl_pct": -1.06,
         "max_gain_pct": 0.3,
         "status": "HIT_TARGET",
-        "updated_at": "2026-12-31T09:59:51.897365+00:00"
+        "updated_at": "2026-12-31T10:02:03.322793+00:00"
       },
       {
         "id": 296,
@@ -10620,30 +10653,6 @@
         "sim_pnl_usd": -18.52,
         "sim_pnl_pct": -1.85,
         "max_gain_pct": 1.67,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-31T08:59:51.087986+00:00"
-      },
-      {
-        "id": 279,
-        "detected_at": "2026-12-29T11:33:57.624905+00:00",
-        "symbol": "AMAT",
-        "suggested_buy_price": 303.9,
-        "current_price": 287.65,
-        "peak_price": 303.9,
-        "stop_loss": 302.7,
-        "take_profit": 307.1,
-        "volume_ratio": 28.06,
-        "rsi": 63.5,
-        "breakout_pct": 0.03,
-        "signal_score": 95.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Sunny Optical Subsidiary Places $65 Million Equipment Order with Applied Materials",
-        "ai_summary": "Local news lexicon (5 headlines, bullish +0.27): Sunny Optical Subsidiary Places $65 Million Equipment Order with Appli",
-        "sentiment_score": 0.267,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -53.47,
-        "sim_pnl_pct": -5.35,
-        "max_gain_pct": 0.0,
         "status": "HIT_STOP",
         "updated_at": "2026-12-31T08:59:51.087986+00:00"
       }
