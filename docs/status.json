@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:37:18Z",
+  "updated_at": "2027-01-01T01:39:34Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "OVERNIGHT",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,60 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2027-01-01T01:39:34Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IVN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:39:34Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IPCO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:39:34Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LUN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:39:34Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LUG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:39:34Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FM",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:37:19Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2027-01-01T01:37:18Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8695,75 +8749,6 @@
       "event_type": "SYSTEM",
       "symbol": "",
       "summary": "No 1H bars returned for SGD",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T22:42:32Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for AGTF",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T22:41:50Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2026-12-31T22:41:49Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=920 \u00b7 date=2026-12-31 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "920",
-        "date": "2026-12-31",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2026-12-31T22:40:21Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T22:40:19Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BAYN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T22:40:19Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CABK",
       "fields": {}
     }
   ],
@@ -9973,7 +9958,7 @@
         "sim_pnl_pct": -6.22,
         "max_gain_pct": 1.35,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T01:37:18.248279+00:00"
+        "updated_at": "2027-01-01T01:39:34.416405+00:00"
       },
       {
         "id": 333,
@@ -10525,7 +10510,7 @@
         "sim_pnl_pct": 0.94,
         "max_gain_pct": 3.61,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T01:37:18.248279+00:00"
+        "updated_at": "2027-01-01T01:39:34.416405+00:00"
       },
       {
         "id": 310,
@@ -10741,7 +10726,7 @@
         "sim_pnl_pct": -2.17,
         "max_gain_pct": 2.1,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T01:37:18.248279+00:00"
+        "updated_at": "2027-01-01T01:39:34.416405+00:00"
       }
     ]
   }
