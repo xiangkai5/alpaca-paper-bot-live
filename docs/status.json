@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:50:02Z",
+  "updated_at": "2027-01-01T21:52:06Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7788,6 +7788,174 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for BLO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for HEAT",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for AIML",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for QBTQ",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for VCG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MIVO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for ZIGY",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LXS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for NOEJ",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for WAF",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for DSPW",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IF",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for YAR",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:52:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MCG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:51:12Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=+0.00 \u00b7 year_pnl=+0.00 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "AFTER_HOURS",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "+0.00",
+        "year_pnl": "+0.00",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T21:51:11Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=40 \u00b7 date=2027-01-01 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "40",
+        "date": "2027-01-01",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T21:50:04Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2027-01-01T21:50:02Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8595,175 +8763,6 @@
       "symbol": "",
       "summary": "No 1H bars returned for BLO",
       "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for HEAT",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for AIML",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for QBTQ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for VCG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for MIVO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for ZIGY",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LXS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for NOEJ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for WAF",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for DSPW",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IF",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for YAR",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for MCG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:48Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Local ML ensemble trained (LGBM+HGB+LogReg Calibrated Ensemble) | samples=57774 across 38 symbols | val_acc=60.2% | val_auc=0.458",
-      "fields": {
-        "samples": "57774 across 38 symbols",
-        "val_acc": "60.2%",
-        "val_auc": "0.458"
-      }
-    },
-    {
-      "timestamp": "2027-01-01T21:39:40Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (HCAI,SOXL,AMOD,NVDA,COPR,VIVK,ANT,TE,IONQ,WNW,SPDN,UWMC)",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T21:39:40Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=1 \u00b7 date=2027-01-01 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "1",
-        "date": "2027-01-01",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2027-01-01T21:39:40Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Starting Alpaca Autonomous Paper-Trading Bot | mode=24/5 (Overnight + Pre/After + Regular) | strategy=PureMomentumEMA9_21_5M | watchlist=NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY | scan_interval=15s | bar_refresh=60s | max_runtime=305m | endpoint=https://paper-api.alpaca.markets",
-      "fields": {
-        "mode": "24/5 (Overnight + Pre/After + Regular)",
-        "strategy": "PureMomentumEMA9_21_5M",
-        "watchlist": "NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY",
-        "scan_interval": "15s",
-        "bar_refresh": "60s",
-        "max_runtime": "305m",
-        "endpoint": "https://paper-api.alpaca.markets"
-      }
     }
   ],
   "ai_engine": {
@@ -10140,7 +10139,7 @@
         "sim_pnl_pct": -6.22,
         "max_gain_pct": 1.35,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T21:50:02.804049+00:00"
+        "updated_at": "2027-01-01T21:52:06.841321+00:00"
       },
       {
         "id": 333,
@@ -10692,7 +10691,7 @@
         "sim_pnl_pct": 0.94,
         "max_gain_pct": 3.61,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T21:50:02.804049+00:00"
+        "updated_at": "2027-01-01T21:52:06.841321+00:00"
       },
       {
         "id": 310,
