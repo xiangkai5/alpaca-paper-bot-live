@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:48:36Z",
+  "updated_at": "2027-01-01T01:50:52Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "OVERNIGHT",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,69 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2027-01-01T01:50:52Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IVN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:50:52Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IPCO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:50:52Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LUN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:50:52Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LUG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:50:52Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FM",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:50:15Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (HCAI,SOXL,AMOD,NVDA,COPR,VIVK,ANT,TE,IONQ,WNW,SPDN,UWMC)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:48:38Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2027-01-01T01:48:36Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8702,69 +8765,6 @@
         "max_runtime": "305m",
         "endpoint": "https://paper-api.alpaca.markets"
       }
-    },
-    {
-      "timestamp": "2027-01-01T01:20:08Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Loaded cached Local ML ensemble (56985 samples, val_acc=59.6%, val_auc=0.470).",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T22:53:55Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Bot stopped cleanly.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T22:53:55Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Reached max runtime (305m); exiting cleanly for next scheduled handoff.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T22:53:44Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T22:53:42Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for BAYN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T22:53:42Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for CABK",
-      "fields": {}
-    },
-    {
-      "timestamp": "2026-12-31T22:53:42Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for SGD",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -9973,7 +9973,7 @@
         "sim_pnl_pct": -6.22,
         "max_gain_pct": 1.35,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T01:48:36.549182+00:00"
+        "updated_at": "2027-01-01T01:50:52.109572+00:00"
       },
       {
         "id": 333,
@@ -10525,7 +10525,7 @@
         "sim_pnl_pct": 0.94,
         "max_gain_pct": 3.61,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T01:48:36.549182+00:00"
+        "updated_at": "2027-01-01T01:50:52.109572+00:00"
       },
       {
         "id": 310,
@@ -10741,7 +10741,7 @@
         "sim_pnl_pct": -2.17,
         "max_gain_pct": 2.1,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T01:48:36.549182+00:00"
+        "updated_at": "2027-01-01T01:50:52.109572+00:00"
       }
     ]
   }
