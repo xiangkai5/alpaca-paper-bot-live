@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:00:57Z",
+  "updated_at": "2027-01-01T03:03:13Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "OVERNIGHT",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,147 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2027-01-01T03:03:13Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "JPM",
+      "summary": "BREAKOUT_SIGNAL | symbol=JPM | suggested_buy=$305.47 | vol=15.2x | score=95 | sl=$305.04 | tp=$306.63 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): J.P. Morgan Asset Management Announces Final 2026 Annual Reinvested Ca",
+      "fields": {
+        "symbol": "JPM",
+        "suggested_buy": "$305.47",
+        "vol": "15.2x",
+        "score": "95",
+        "sl": "$305.04",
+        "tp": "$306.63",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): J.P. Morgan Asset Management Announces Final 2026 Annual Reinvested Ca"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T03:03:13Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "APO",
+      "summary": "BREAKOUT_SIGNAL | symbol=APO | suggested_buy=$112.71 | vol=13.6x | score=93 | sl=$112.52 | tp=$113.23 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral -0.07): Law Firm Announces Investigation into Apollo Global Management, Inc. R",
+      "fields": {
+        "symbol": "APO",
+        "suggested_buy": "$112.71",
+        "vol": "13.6x",
+        "score": "93",
+        "sl": "$112.52",
+        "tp": "$113.23",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral -0.07): Law Firm Announces Investigation into Apollo Global Management, Inc. R"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T03:03:13Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "GOOG",
+      "summary": "BREAKOUT_SIGNAL | symbol=GOOG | suggested_buy=$277.80 | vol=9.9x | score=100 | sl=$277.24 | tp=$279.29 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): Alphabet Targeted in Recent Hacking Campaign",
+      "fields": {
+        "symbol": "GOOG",
+        "suggested_buy": "$277.80",
+        "vol": "9.9x",
+        "score": "100",
+        "sl": "$277.24",
+        "tp": "$279.29",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Alphabet Targeted in Recent Hacking Campaign"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T03:03:13Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IVN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T03:03:13Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IPCO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T03:03:13Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LUN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T03:03:13Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LUG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T03:03:13Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FM",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T03:01:46Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=OVERNIGHT \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "OVERNIGHT",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "-65.27",
+        "year_pnl": "-65.27",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T03:01:45Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=360 \u00b7 date=2026-12-31 \u00b7 session=OVERNIGHT",
+      "fields": {
+        "cycle": "360",
+        "date": "2026-12-31",
+        "session": "OVERNIGHT"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T03:00:58Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2027-01-01T03:00:57Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8630,105 +8771,6 @@
       "symbol": "",
       "summary": "Published live dashboard update to GitHub Pages.",
       "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T02:31:35Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IVN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T02:31:35Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IPCO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T02:31:35Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T02:31:35Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T02:31:35Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T02:29:21Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T02:29:19Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IVN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T02:29:19Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IPCO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T02:29:19Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T02:29:19Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T02:29:19Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -8770,16 +8812,16 @@
     "signal_only_mode": true,
     "sim_stake": 1000.0,
     "scanned_candidates": 40,
-    "news_tickers_count": 48,
+    "news_tickers_count": 47,
     "summary": {
       "total_signals": 80,
-      "tracking_count": 9,
+      "tracking_count": 12,
       "hit_target_count": 17,
-      "hit_stop_count": 54,
+      "hit_stop_count": 51,
       "green_count": 24,
       "green_rate_pct": 30.0,
-      "avg_return_pct": -0.87,
-      "total_sim_pnl_usd": -695.29,
+      "avg_return_pct": -0.79,
+      "total_sim_pnl_usd": -629.03,
       "best_signal": {
         "symbol": "JLHL",
         "max_gain_pct": 59.34,
@@ -8787,6 +8829,78 @@
       }
     },
     "signals": [
+      {
+        "id": 384,
+        "detected_at": "2027-01-01T03:03:13.641573+00:00",
+        "symbol": "JPM",
+        "suggested_buy_price": 305.47,
+        "current_price": 305.47,
+        "peak_price": 305.47,
+        "stop_loss": 305.04,
+        "take_profit": 306.63,
+        "volume_ratio": 15.19,
+        "rsi": 58.4,
+        "breakout_pct": 0.0,
+        "signal_score": 95.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "J.P. Morgan Asset Management Announces Final 2026 Annual Reinvested Capital Gains Distributions",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): J.P. Morgan Asset Management Announces Final 2026 Annual Reinvested Ca",
+        "sentiment_score": 0.0,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2027-01-01T03:03:13.641573+00:00"
+      },
+      {
+        "id": 383,
+        "detected_at": "2027-01-01T03:03:13.456022+00:00",
+        "symbol": "APO",
+        "suggested_buy_price": 112.71,
+        "current_price": 112.71,
+        "peak_price": 112.71,
+        "stop_loss": 112.52,
+        "take_profit": 113.23,
+        "volume_ratio": 13.64,
+        "rsi": 70.6,
+        "breakout_pct": 0.05,
+        "signal_score": 93.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Law Firm Announces Investigation into Apollo Global Management, Inc. Regarding Potential Shareholder Derivative Claims",
+        "ai_summary": "Local news lexicon (5 headlines, neutral -0.07): Law Firm Announces Investigation into Apollo Global Management, Inc. R",
+        "sentiment_score": -0.067,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2027-01-01T03:03:13.456022+00:00"
+      },
+      {
+        "id": 382,
+        "detected_at": "2027-01-01T03:03:13.401365+00:00",
+        "symbol": "GOOG",
+        "suggested_buy_price": 277.8,
+        "current_price": 277.8,
+        "peak_price": 277.8,
+        "stop_loss": 277.24,
+        "take_profit": 279.29,
+        "volume_ratio": 9.94,
+        "rsi": 67.9,
+        "breakout_pct": 0.13,
+        "signal_score": 100.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Alphabet Targeted in Recent Hacking Campaign",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Alphabet Targeted in Recent Hacking Campaign",
+        "sentiment_score": 0.0,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2027-01-01T03:03:13.401365+00:00"
+      },
       {
         "id": 381,
         "detected_at": "2027-01-01T01:21:24.499710+00:00",
@@ -9937,7 +10051,7 @@
         "sim_pnl_pct": -6.22,
         "max_gain_pct": 1.35,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T03:00:57.323554+00:00"
+        "updated_at": "2027-01-01T03:03:13.695290+00:00"
       },
       {
         "id": 333,
@@ -10489,7 +10603,7 @@
         "sim_pnl_pct": 0.94,
         "max_gain_pct": 3.61,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T03:00:57.323554+00:00"
+        "updated_at": "2027-01-01T03:03:13.695290+00:00"
       },
       {
         "id": 310,
@@ -10634,78 +10748,6 @@
         "max_gain_pct": 0.0,
         "status": "HIT_STOP",
         "updated_at": "2026-12-31T22:53:43.006617+00:00"
-      },
-      {
-        "id": 304,
-        "detected_at": "2026-12-29T21:01:22.072464+00:00",
-        "symbol": "BGC",
-        "suggested_buy_price": 10.69,
-        "current_price": 10.45,
-        "peak_price": 10.73,
-        "stop_loss": 10.67,
-        "take_profit": 10.74,
-        "volume_ratio": 2.83,
-        "rsi": 58.5,
-        "breakout_pct": 0.09,
-        "signal_score": 75.5,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "BGC Group Reaffirms Fourth Quarter 2026 Financial Outlook",
-        "ai_summary": "Local news lexicon (5 headlines, neutral +0.18): BGC Group Reaffirms Fourth Quarter 2026 Financial Outlook",
-        "sentiment_score": 0.183,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -22.45,
-        "sim_pnl_pct": -2.25,
-        "max_gain_pct": 0.42,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-31T22:53:43.006617+00:00"
-      },
-      {
-        "id": 303,
-        "detected_at": "2026-12-29T20:59:14.572409+00:00",
-        "symbol": "AAL",
-        "suggested_buy_price": 12.19,
-        "current_price": 11.92,
-        "peak_price": 12.55,
-        "stop_loss": 12.16,
-        "take_profit": 12.25,
-        "volume_ratio": 5.4,
-        "rsi": 75.5,
-        "breakout_pct": 0.33,
-        "signal_score": 93.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "American Airlines Cancels Flights Between U.S. and China Following Military Strikes in Cuba",
-        "ai_summary": "Local news lexicon (5 headlines, neutral -0.13): American Airlines Cancels Flights Between U.S. and China Following Mil",
-        "sentiment_score": -0.133,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -22.15,
-        "sim_pnl_pct": -2.21,
-        "max_gain_pct": 2.95,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-31T22:53:43.006617+00:00"
-      },
-      {
-        "id": 302,
-        "detected_at": "2026-12-29T20:59:14.513594+00:00",
-        "symbol": "COIN",
-        "suggested_buy_price": 96.48,
-        "current_price": 94.39,
-        "peak_price": 98.51,
-        "stop_loss": 96.11,
-        "take_profit": 97.48,
-        "volume_ratio": 1.96,
-        "rsi": 62.1,
-        "breakout_pct": -0.05,
-        "signal_score": 67.6,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Federal Judge Halts Single-Stock Perpetuals Trading on Coinbase",
-        "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Federal Judge Halts Single-Stock Perpetuals Trading on Coinbase",
-        "sentiment_score": 0.0,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -21.66,
-        "sim_pnl_pct": -2.17,
-        "max_gain_pct": 2.1,
-        "status": "HIT_STOP",
-        "updated_at": "2027-01-01T03:00:57.323554+00:00"
       }
     ]
   }
