@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T06:25:05Z",
+  "updated_at": "2027-01-01T21:39:51Z",
   "mode": "PAPER TRADING (SIMULATED)",
-  "session": "OVERNIGHT",
+  "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
   "timeframe": "5Min",
   "scan_interval_seconds": 15,
@@ -7788,6 +7788,547 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2027-01-01T21:39:51Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "PFE",
+      "summary": "BREAKOUT_SIGNAL | symbol=PFE | suggested_buy=$26.41 | vol=14.9x | score=93 | sl=$26.37 | tp=$26.50 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): Pfizer and Other Major Drugmakers Submit Feedback on Proposed US China",
+      "fields": {
+        "symbol": "PFE",
+        "suggested_buy": "$26.41",
+        "vol": "14.9x",
+        "score": "93",
+        "sl": "$26.37",
+        "tp": "$26.50",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): Pfizer and Other Major Drugmakers Submit Feedback on Proposed US China"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T21:39:51Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "XOM",
+      "summary": "BREAKOUT_SIGNAL | symbol=XOM | suggested_buy=$163.53 | vol=8.4x | score=93 | sl=$163.19 | tp=$164.44 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral +0.00): ExxonMobil Announces $100 Million STEM Initiative",
+      "fields": {
+        "symbol": "XOM",
+        "suggested_buy": "$163.53",
+        "vol": "8.4x",
+        "score": "93",
+        "sl": "$163.19",
+        "tp": "$164.44",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral +0.00): ExxonMobil Announces $100 Million STEM Initiative"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "SFM",
+      "summary": "BREAKOUT_SIGNAL | symbol=SFM | suggested_buy=$48.44 | vol=12.2x | score=88 | sl=$48.34 | tp=$48.72 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, neutral -0.15): Sprouts Farmers Market to Exclusively Carry Elavi Cookies & Cream Prot",
+      "fields": {
+        "symbol": "SFM",
+        "suggested_buy": "$48.44",
+        "vol": "12.2x",
+        "score": "88",
+        "sl": "$48.34",
+        "tp": "$48.72",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, neutral -0.15): Sprouts Farmers Market to Exclusively Carry Elavi Cookies & Cream Prot"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "UNH",
+      "summary": "BREAKOUT_SIGNAL | symbol=UNH | suggested_buy=$349.99 | vol=8.5x | score=100 | sl=$349.44 | tp=$351.45 | source=NEWS+VOLUME | summary=Local news lexicon (5 headlines, bullish +0.30): UnitedHealthcare and AdventHealth Reach Tentative Agreement",
+      "fields": {
+        "symbol": "UNH",
+        "suggested_buy": "$349.99",
+        "vol": "8.5x",
+        "score": "100",
+        "sl": "$349.44",
+        "tp": "$351.45",
+        "source": "NEWS+VOLUME",
+        "summary": "Local news lexicon (5 headlines, bullish +0.30): UnitedHealthcare and AdventHealth Reach Tentative Agreement"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for BLO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for HEAT",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for AIML",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for QBTQ",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for VCG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MIVO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for ZIGY",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LXS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for NOEJ",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for WAF",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for DSPW",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IF",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for YAR",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:50Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MCG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:48Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Local ML ensemble trained (LGBM+HGB+LogReg Calibrated Ensemble) | samples=57774 across 38 symbols | val_acc=60.2% | val_auc=0.458",
+      "fields": {
+        "samples": "57774 across 38 symbols",
+        "val_acc": "60.2%",
+        "val_auc": "0.458"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T21:39:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (HCAI,SOXL,AMOD,NVDA,COPR,VIVK,ANT,TE,IONQ,WNW,SPDN,UWMC)",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T21:39:40Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=1 \u00b7 date=2027-01-01 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "1",
+        "date": "2027-01-01",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T21:39:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Starting Alpaca Autonomous Paper-Trading Bot | mode=24/5 (Overnight + Pre/After + Regular) | strategy=PureMomentumEMA9_21_5M | watchlist=NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY | scan_interval=15s | bar_refresh=60s | max_runtime=305m | endpoint=https://paper-api.alpaca.markets",
+      "fields": {
+        "mode": "24/5 (Overnight + Pre/After + Regular)",
+        "strategy": "PureMomentumEMA9_21_5M",
+        "watchlist": "NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY",
+        "scan_interval": "15s",
+        "bar_refresh": "60s",
+        "max_runtime": "305m",
+        "endpoint": "https://paper-api.alpaca.markets"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T21:39:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Loaded cached Local ML ensemble (59338 samples, val_acc=59.6%, val_auc=0.467).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T18:35:38Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Bot stopped cleanly.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T18:35:38Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Reached max runtime (305m); exiting cleanly for next scheduled handoff.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T18:30:41Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 5.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T18:15:41Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T18:00:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T17:45:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T17:30:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T17:15:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T17:00:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T16:45:40Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T16:30:39Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T16:15:39Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T16:00:39Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T15:45:39Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T15:30:39Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T15:15:39Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T15:00:39Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T14:45:39Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T14:30:38Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T14:15:38Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T14:00:38Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T13:45:38Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T13:30:38Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED non-tradable. Sleeping 15.0m (next regular open: 2027-01-04T14:30:00+00:00).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T13:30:38Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Session HOLIDAY_CLOSED is non-tradable (allow_extended_hours=True). Next regular open: 2027-01-04T14:30:00+00:00. Sleeping cleanly.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T13:30:38Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=1 \u00b7 date=2027-01-01 \u00b7 session=HOLIDAY_CLOSED",
+      "fields": {
+        "cycle": "1",
+        "date": "2027-01-01",
+        "session": "HOLIDAY_CLOSED"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T13:30:38Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Starting Alpaca Autonomous Paper-Trading Bot | mode=24/5 (Overnight + Pre/After + Regular) | strategy=PureMomentumEMA9_21_5M | watchlist=NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY | scan_interval=15s | bar_refresh=60s | max_runtime=305m | endpoint=https://paper-api.alpaca.markets",
+      "fields": {
+        "mode": "24/5 (Overnight + Pre/After + Regular)",
+        "strategy": "PureMomentumEMA9_21_5M",
+        "watchlist": "NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY",
+        "scan_interval": "15s",
+        "bar_refresh": "60s",
+        "max_runtime": "305m",
+        "endpoint": "https://paper-api.alpaca.markets"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T13:30:38Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Loaded cached Local ML ensemble (59338 samples, val_acc=59.6%, val_auc=0.467).",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T06:25:09Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Bot stopped cleanly.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T06:25:09Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Reached max runtime (305m); exiting cleanly for next scheduled handoff.",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T06:25:07Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2027-01-01T06:25:05Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8239,528 +8780,6 @@
       "symbol": "",
       "summary": "Published live dashboard update to GitHub Pages.",
       "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:09:10Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IVN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:09:10Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IPCO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:09:10Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:09:10Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:09:10Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:08:49Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=OVERNIGHT \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=+0.00 \u00b7 year_pnl=+0.00 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "OVERNIGHT",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "+0.00",
-        "year_pnl": "+0.00",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2027-01-01T06:08:49Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=1020 \u00b7 date=2027-01-01 \u00b7 session=OVERNIGHT",
-      "fields": {
-        "cycle": "1020",
-        "date": "2027-01-01",
-        "session": "OVERNIGHT"
-      }
-    },
-    {
-      "timestamp": "2027-01-01T06:06:56Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:06:54Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IVN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:06:54Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IPCO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:06:54Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:06:54Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:06:54Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:04:40Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:04:38Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IVN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:04:38Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IPCO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:04:38Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:04:38Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:04:38Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:03:11Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=OVERNIGHT \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=+0.00 \u00b7 year_pnl=+0.00 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "OVERNIGHT",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "+0.00",
-        "year_pnl": "+0.00",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2027-01-01T06:03:10Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=1000 \u00b7 date=2027-01-01 \u00b7 session=OVERNIGHT",
-      "fields": {
-        "cycle": "1000",
-        "date": "2027-01-01",
-        "session": "OVERNIGHT"
-      }
-    },
-    {
-      "timestamp": "2027-01-01T06:02:24Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:02:22Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IVN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:02:22Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IPCO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:02:22Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:02:22Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:02:22Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:00:07Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:00:06Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IVN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:00:06Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IPCO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:00:06Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:00:06Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T06:00:06Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:57:52Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:57:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IVN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:57:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IPCO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:57:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:57:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:57:50Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:57:29Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=OVERNIGHT \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=+0.00 \u00b7 year_pnl=+0.00 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "OVERNIGHT",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "+0.00",
-        "year_pnl": "+0.00",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2027-01-01T05:57:29Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=980 \u00b7 date=2027-01-01 \u00b7 session=OVERNIGHT",
-      "fields": {
-        "cycle": "980",
-        "date": "2027-01-01",
-        "session": "OVERNIGHT"
-      }
-    },
-    {
-      "timestamp": "2027-01-01T05:55:35Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:55:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IVN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:55:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IPCO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:55:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:55:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:55:34Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:53:19Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:53:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IVN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:53:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IPCO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:53:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:53:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T05:53:18Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
     }
   ],
   "ai_engine": {
@@ -8770,12 +8789,12 @@
       "enabled": true,
       "ready": true,
       "model_type": "LGBM+HGB+LogReg Calibrated Ensemble",
-      "trained_at": "2027-01-01T01:20:15.362673+00:00",
-      "samples_total": 59338,
+      "trained_at": "2027-01-01T21:39:48.061921+00:00",
+      "samples_total": 57774,
       "symbols_used": 38,
       "feature_count": 22,
-      "val_accuracy_pct": 59.6,
-      "val_auc": 0.467,
+      "val_accuracy_pct": 60.2,
+      "val_auc": 0.458,
       "min_confidence_pct": 38.0
     },
     "llm": {
@@ -8802,16 +8821,16 @@
     "signal_only_mode": true,
     "sim_stake": 1000.0,
     "scanned_candidates": 40,
-    "news_tickers_count": 47,
+    "news_tickers_count": 45,
     "summary": {
       "total_signals": 80,
-      "tracking_count": 12,
-      "hit_target_count": 17,
-      "hit_stop_count": 51,
-      "green_count": 24,
-      "green_rate_pct": 30.0,
+      "tracking_count": 16,
+      "hit_target_count": 16,
+      "hit_stop_count": 48,
+      "green_count": 22,
+      "green_rate_pct": 27.5,
       "avg_return_pct": -0.79,
-      "total_sim_pnl_usd": -629.03,
+      "total_sim_pnl_usd": -634.67,
       "best_signal": {
         "symbol": "JLHL",
         "max_gain_pct": 59.34,
@@ -8819,6 +8838,102 @@
       }
     },
     "signals": [
+      {
+        "id": 388,
+        "detected_at": "2027-01-01T21:39:51.059231+00:00",
+        "symbol": "PFE",
+        "suggested_buy_price": 26.41,
+        "current_price": 26.41,
+        "peak_price": 26.41,
+        "stop_loss": 26.37,
+        "take_profit": 26.5,
+        "volume_ratio": 14.91,
+        "rsi": 75.4,
+        "breakout_pct": 0.13,
+        "signal_score": 93.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Pfizer and Other Major Drugmakers Submit Feedback on Proposed US China Biotech Curbs",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Pfizer and Other Major Drugmakers Submit Feedback on Proposed US China",
+        "sentiment_score": 0.0,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2027-01-01T21:39:51.059231+00:00"
+      },
+      {
+        "id": 387,
+        "detected_at": "2027-01-01T21:39:51.010258+00:00",
+        "symbol": "XOM",
+        "suggested_buy_price": 163.53,
+        "current_price": 163.53,
+        "peak_price": 163.53,
+        "stop_loss": 163.19,
+        "take_profit": 164.44,
+        "volume_ratio": 8.41,
+        "rsi": 68.8,
+        "breakout_pct": 0.23,
+        "signal_score": 93.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "ExxonMobil Announces $100 Million STEM Initiative",
+        "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): ExxonMobil Announces $100 Million STEM Initiative",
+        "sentiment_score": 0.0,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2027-01-01T21:39:51.010258+00:00"
+      },
+      {
+        "id": 386,
+        "detected_at": "2027-01-01T21:39:50.970274+00:00",
+        "symbol": "SFM",
+        "suggested_buy_price": 48.44,
+        "current_price": 48.44,
+        "peak_price": 48.44,
+        "stop_loss": 48.34,
+        "take_profit": 48.72,
+        "volume_ratio": 12.15,
+        "rsi": 74.7,
+        "breakout_pct": -0.09,
+        "signal_score": 88.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "Sprouts Farmers Market to Exclusively Carry Elavi Cookies & Cream Protein Brownies",
+        "ai_summary": "Local news lexicon (5 headlines, neutral -0.15): Sprouts Farmers Market to Exclusively Carry Elavi Cookies & Cream Prot",
+        "sentiment_score": -0.15,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2027-01-01T21:39:50.970274+00:00"
+      },
+      {
+        "id": 385,
+        "detected_at": "2027-01-01T21:39:50.866112+00:00",
+        "symbol": "UNH",
+        "suggested_buy_price": 349.99,
+        "current_price": 349.99,
+        "peak_price": 349.99,
+        "stop_loss": 349.44,
+        "take_profit": 351.45,
+        "volume_ratio": 8.5,
+        "rsi": 67.8,
+        "breakout_pct": 0.19,
+        "signal_score": 100.0,
+        "source_tag": "NEWS+VOLUME",
+        "catalyst_headline": "UnitedHealthcare and AdventHealth Reach Tentative Agreement",
+        "ai_summary": "Local news lexicon (5 headlines, bullish +0.30): UnitedHealthcare and AdventHealth Reach Tentative Agreement",
+        "sentiment_score": 0.3,
+        "sim_invested": 1000.0,
+        "sim_pnl_usd": 0.0,
+        "sim_pnl_pct": 0.0,
+        "max_gain_pct": 0.0,
+        "status": "TRACKING",
+        "updated_at": "2027-01-01T21:39:50.866112+00:00"
+      },
       {
         "id": 384,
         "detected_at": "2027-01-01T03:03:13.641573+00:00",
@@ -10041,7 +10156,7 @@
         "sim_pnl_pct": -6.22,
         "max_gain_pct": 1.35,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T06:25:05.644262+00:00"
+        "updated_at": "2027-01-01T21:39:51.113696+00:00"
       },
       {
         "id": 333,
@@ -10593,7 +10708,7 @@
         "sim_pnl_pct": 0.94,
         "max_gain_pct": 3.61,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T06:25:05.644262+00:00"
+        "updated_at": "2027-01-01T21:39:51.113696+00:00"
       },
       {
         "id": 310,
@@ -10640,102 +10755,6 @@
         "sim_pnl_usd": -30.34,
         "sim_pnl_pct": -3.03,
         "max_gain_pct": 0.11,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-31T22:53:43.006617+00:00"
-      },
-      {
-        "id": 308,
-        "detected_at": "2026-12-29T21:34:42.269419+00:00",
-        "symbol": "AEP",
-        "suggested_buy_price": 126.42,
-        "current_price": 123.74,
-        "peak_price": 126.45,
-        "stop_loss": 126.3,
-        "take_profit": 126.73,
-        "volume_ratio": 5.19,
-        "rsi": 63.1,
-        "breakout_pct": -0.05,
-        "signal_score": 95.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Michigan Public Service Commission Approves New Tariff Provisions for Indiana Michigan Power",
-        "ai_summary": "Local news lexicon (5 headlines, bearish -0.25): Michigan Public Service Commission Approves New Tariff Provisions for ",
-        "sentiment_score": -0.25,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -21.2,
-        "sim_pnl_pct": -2.12,
-        "max_gain_pct": 0.02,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-31T22:53:43.006617+00:00"
-      },
-      {
-        "id": 307,
-        "detected_at": "2026-12-29T21:34:42.234709+00:00",
-        "symbol": "CRWD",
-        "suggested_buy_price": 263.17,
-        "current_price": 269.52,
-        "peak_price": 281.06,
-        "stop_loss": 262.54,
-        "take_profit": 264.84,
-        "volume_ratio": 5.25,
-        "rsi": 57.3,
-        "breakout_pct": 0.1,
-        "signal_score": 95.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Cybersecurity Stocks Rise Following Wyoming State of Emergency Declaration",
-        "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Cybersecurity Stocks Rise Following Wyoming State of Emergency Declara",
-        "sentiment_score": 0.0,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 24.13,
-        "sim_pnl_pct": 2.41,
-        "max_gain_pct": 6.8,
-        "status": "HIT_TARGET",
-        "updated_at": "2026-12-31T22:53:43.006617+00:00"
-      },
-      {
-        "id": 306,
-        "detected_at": "2026-12-29T21:34:42.144346+00:00",
-        "symbol": "ABX",
-        "suggested_buy_price": 6.21,
-        "current_price": 6.39,
-        "peak_price": 6.42,
-        "stop_loss": 6.17,
-        "take_profit": 6.32,
-        "volume_ratio": 7.96,
-        "rsi": 77.2,
-        "breakout_pct": 1.64,
-        "signal_score": 93.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Barrick Tanzania Announces 10-Year Partnership with University of Dar es Salaam",
-        "ai_summary": "Local news lexicon (5 headlines, neutral +0.08): Barrick Tanzania Announces 10-Year Partnership with University of Dar ",
-        "sentiment_score": 0.083,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": 28.99,
-        "sim_pnl_pct": 2.9,
-        "max_gain_pct": 3.38,
-        "status": "HIT_STOP",
-        "updated_at": "2026-12-31T22:53:43.006617+00:00"
-      },
-      {
-        "id": 305,
-        "detected_at": "2026-12-29T21:32:35.803086+00:00",
-        "symbol": "CTAS",
-        "suggested_buy_price": 231.77,
-        "current_price": 225.68,
-        "peak_price": 231.77,
-        "stop_loss": 231.51,
-        "take_profit": 232.46,
-        "volume_ratio": 5.62,
-        "rsi": 73.7,
-        "breakout_pct": 0.01,
-        "signal_score": 88.0,
-        "source_tag": "NEWS+VOLUME",
-        "catalyst_headline": "Argus Research Raises Cintas Corporation Price Target to $255",
-        "ai_summary": "Local news lexicon (5 headlines, neutral +0.00): Argus Research Raises Cintas Corporation Price Target to $255",
-        "sentiment_score": 0.0,
-        "sim_invested": 1000.0,
-        "sim_pnl_usd": -26.28,
-        "sim_pnl_pct": -2.63,
-        "max_gain_pct": 0.0,
         "status": "HIT_STOP",
         "updated_at": "2026-12-31T22:53:43.006617+00:00"
       }
