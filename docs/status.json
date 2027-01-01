@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:50:52Z",
+  "updated_at": "2027-01-01T01:53:07Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "OVERNIGHT",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7756,6 +7756,60 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2027-01-01T01:53:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IVN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:53:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IPCO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:53:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LUN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:53:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LUG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:53:06Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FM",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T01:50:53Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2027-01-01T01:50:52Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8684,87 +8738,6 @@
       "symbol": "",
       "summary": "No 1H bars returned for LUG",
       "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T01:21:24Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T01:20:16Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=OVERNIGHT \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=-65.27 \u00b7 year_pnl=-65.27 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "OVERNIGHT",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "-65.27",
-        "year_pnl": "-65.27",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2027-01-01T01:20:15Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Local ML ensemble trained (LGBM+HGB+LogReg Calibrated Ensemble) | samples=59338 across 38 symbols | val_acc=59.6% | val_auc=0.467",
-      "fields": {
-        "samples": "59338 across 38 symbols",
-        "val_acc": "59.6%",
-        "val_auc": "0.467"
-      }
-    },
-    {
-      "timestamp": "2027-01-01T01:20:08Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Dynamic Market Screener refreshed: +12 hot tickers (HCAI,SOXL,AMOD,NVDA,COPR,VIVK,ANT,TE,IONQ,WNW,SPDN,UWMC)",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T01:20:08Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=1 \u00b7 date=2026-12-31 \u00b7 session=OVERNIGHT",
-      "fields": {
-        "cycle": "1",
-        "date": "2026-12-31",
-        "session": "OVERNIGHT"
-      }
-    },
-    {
-      "timestamp": "2027-01-01T01:20:08Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Starting Alpaca Autonomous Paper-Trading Bot | mode=24/5 (Overnight + Pre/After + Regular) | strategy=PureMomentumEMA9_21_5M | watchlist=NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY | scan_interval=15s | bar_refresh=60s | max_runtime=305m | endpoint=https://paper-api.alpaca.markets",
-      "fields": {
-        "mode": "24/5 (Overnight + Pre/After + Regular)",
-        "strategy": "PureMomentumEMA9_21_5M",
-        "watchlist": "NVDA,AAPL,AMZN,GOOGL,PLTR,COIN,MU,HOOD,SOFI,MARA,RIOT,IONQ,RKLB,HIMS,INTC,SMCI,SPY,QQQ,TQQQ,SOXL,SQQQ,PSQ,SH,SPXS,SOXS,SDOW,TSLQ,NVD,UVXY",
-        "scan_interval": "15s",
-        "bar_refresh": "60s",
-        "max_runtime": "305m",
-        "endpoint": "https://paper-api.alpaca.markets"
-      }
     }
   ],
   "ai_engine": {
@@ -9973,7 +9946,7 @@
         "sim_pnl_pct": -6.22,
         "max_gain_pct": 1.35,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T01:50:52.109572+00:00"
+        "updated_at": "2027-01-01T01:53:07.025458+00:00"
       },
       {
         "id": 333,
@@ -10525,7 +10498,7 @@
         "sim_pnl_pct": 0.94,
         "max_gain_pct": 3.61,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T01:50:52.109572+00:00"
+        "updated_at": "2027-01-01T01:53:07.025458+00:00"
       },
       {
         "id": 310,
@@ -10741,7 +10714,7 @@
         "sim_pnl_pct": -2.17,
         "max_gain_pct": 2.1,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T01:50:52.109572+00:00"
+        "updated_at": "2027-01-01T01:53:07.025458+00:00"
       }
     ]
   }
