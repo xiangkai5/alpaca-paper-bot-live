@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:58:47Z",
+  "updated_at": "2027-01-01T05:01:03Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "OVERNIGHT",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -42,26 +42,26 @@
   },
   "pnl_breakdown": {
     "summary": {
-      "today_date": "2026-12-31",
+      "today_date": "2027-01-01",
       "today_realized_pnl": 0.0,
       "today_unrealized_pnl": 0,
       "today_total_pnl": 0.0,
       "today_trades": 0,
       "today_wins": 0,
       "today_losses": 0,
-      "mtd_key": "2026-12",
-      "mtd_label": "Dec 2026",
-      "mtd_realized_pnl": -65.27,
-      "mtd_total_pnl": -65.27,
-      "mtd_trades": 65,
-      "mtd_wins": 7,
-      "mtd_losses": 24,
-      "ytd_key": "2026",
-      "ytd_realized_pnl": -65.27,
-      "ytd_total_pnl": -65.27,
-      "ytd_trades": 65,
-      "ytd_wins": 7,
-      "ytd_losses": 24,
+      "mtd_key": "2027-01",
+      "mtd_label": "Jan 2027",
+      "mtd_realized_pnl": 0.0,
+      "mtd_total_pnl": 0.0,
+      "mtd_trades": 0,
+      "mtd_wins": 0,
+      "mtd_losses": 0,
+      "ytd_key": "2027",
+      "ytd_realized_pnl": 0.0,
+      "ytd_total_pnl": 0.0,
+      "ytd_trades": 0,
+      "ytd_wins": 0,
+      "ytd_losses": 0,
       "all_time_realized_pnl": -65.27,
       "all_time_total_pnl": -65.27,
       "open_unrealized_pnl": 0,
@@ -148,8 +148,8 @@
         "equity_change": 1.18
       },
       {
-        "period": "2026-12-31",
-        "label": "Dec 31, 2026",
+        "period": "2027-01-01",
+        "label": "Jan 01, 2027",
         "trades": 0,
         "wins": 0,
         "losses": 0,
@@ -210,12 +210,28 @@
         "losses": 24,
         "win_rate_pct": 10.8,
         "realized_pnl": -65.27,
-        "unrealized_pnl": 0,
+        "unrealized_pnl": 0.0,
         "total_pnl": -65.27,
         "cumulative_realized_pnl": -65.27,
         "notional": 11507.74,
         "best_trade_pnl": 3.06,
         "worst_trade_pnl": -18.42,
+        "is_current": false
+      },
+      {
+        "period": "2027-01",
+        "label": "Jan 2027",
+        "trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": 0.0,
+        "realized_pnl": 0.0,
+        "unrealized_pnl": 0,
+        "total_pnl": 0.0,
+        "cumulative_realized_pnl": -65.27,
+        "notional": 0.0,
+        "best_trade_pnl": null,
+        "worst_trade_pnl": null,
         "is_current": true
       }
     ],
@@ -228,12 +244,28 @@
         "losses": 24,
         "win_rate_pct": 10.8,
         "realized_pnl": -65.27,
-        "unrealized_pnl": 0,
+        "unrealized_pnl": 0.0,
         "total_pnl": -65.27,
         "cumulative_realized_pnl": -65.27,
         "notional": 11507.74,
         "best_trade_pnl": 3.06,
         "worst_trade_pnl": -18.42,
+        "is_current": false
+      },
+      {
+        "period": "2027",
+        "label": "2027",
+        "trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": 0.0,
+        "realized_pnl": 0.0,
+        "unrealized_pnl": 0,
+        "total_pnl": 0.0,
+        "cumulative_realized_pnl": -65.27,
+        "notional": 0.0,
+        "best_trade_pnl": null,
+        "worst_trade_pnl": null,
         "is_current": true
       }
     ],
@@ -7756,6 +7788,93 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2027-01-01T05:01:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IVN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T05:01:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IPCO",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T05:01:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LUN",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T05:01:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LUG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T05:01:03Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for FM",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-01T05:00:42Z",
+      "level": "INFO",
+      "category": "PNL",
+      "event_type": "PNL_SUMMARY",
+      "symbol": "",
+      "summary": "session=OVERNIGHT \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=+0.00 \u00b7 year_pnl=+0.00 \u00b7 all_time_realized=-65.27",
+      "fields": {
+        "session": "OVERNIGHT",
+        "equity": "$890.69",
+        "day_pnl": "+0.00",
+        "month_pnl": "+0.00",
+        "year_pnl": "+0.00",
+        "all_time_realized": "-65.27",
+        "open_unrealized": "+0.00",
+        "closed_trades": "65",
+        "win_rate": "10.8%",
+        "open_positions": "none"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T05:00:41Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=780 \u00b7 date=2027-01-01 \u00b7 session=OVERNIGHT",
+      "fields": {
+        "cycle": "780",
+        "date": "2027-01-01",
+        "session": "OVERNIGHT"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T04:58:48Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2027-01-01T04:58:47Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8656,78 +8775,6 @@
       "event_type": "SYSTEM",
       "symbol": "",
       "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T04:29:22Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T04:29:22Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T04:27:07Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T04:27:06Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IVN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T04:27:06Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IPCO",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T04:27:06Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUN",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T04:27:06Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LUG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-01T04:27:06Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for FM",
       "fields": {}
     }
   ],
@@ -10009,7 +10056,7 @@
         "sim_pnl_pct": -6.22,
         "max_gain_pct": 1.35,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T04:58:47.476259+00:00"
+        "updated_at": "2027-01-01T05:01:03.919914+00:00"
       },
       {
         "id": 333,
@@ -10561,7 +10608,7 @@
         "sim_pnl_pct": 0.94,
         "max_gain_pct": 3.61,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-01T04:58:47.476259+00:00"
+        "updated_at": "2027-01-01T05:01:03.919914+00:00"
       },
       {
         "id": 310,
