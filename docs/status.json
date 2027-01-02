@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:27:50Z",
+  "updated_at": "2027-01-02T00:29:52Z",
   "mode": "PAPER TRADING (SIMULATED)",
   "session": "AFTER_HOURS",
   "strategy": "PureMomentumEMA9_21_5M",
@@ -7788,6 +7788,91 @@
   ],
   "audit_events": [
     {
+      "timestamp": "2027-01-02T00:29:51Z",
+      "level": "INFO",
+      "category": "CYCLE",
+      "event_type": "SCAN_CYCLE",
+      "symbol": "",
+      "summary": "cycle=580 \u00b7 date=2027-01-01 \u00b7 session=AFTER_HOURS",
+      "fields": {
+        "cycle": "580",
+        "date": "2027-01-01",
+        "session": "AFTER_HOURS"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T00:29:36Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for LXS",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-02T00:29:36Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for NOEJ",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-02T00:29:36Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for WAF",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-02T00:29:36Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for DSPW",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-02T00:29:36Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for IF",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-02T00:29:36Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for YAR",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-02T00:29:36Z",
+      "level": "WARNING",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "No 1H bars returned for MCG",
+      "fields": {}
+    },
+    {
+      "timestamp": "2027-01-02T00:27:52Z",
+      "level": "INFO",
+      "category": "SYSTEM",
+      "event_type": "SYSTEM",
+      "symbol": "",
+      "summary": "Published live dashboard update to GitHub Pages.",
+      "fields": {}
+    },
+    {
       "timestamp": "2027-01-02T00:27:30Z",
       "level": "WARNING",
       "category": "SYSTEM",
@@ -8649,102 +8734,6 @@
       "event_type": "SYSTEM",
       "symbol": "",
       "summary": "No 1H bars returned for DSPW",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-02T00:06:57Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for IF",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-02T00:06:57Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for YAR",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-02T00:06:57Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for MCG",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-02T00:06:19Z",
-      "level": "INFO",
-      "category": "PNL",
-      "event_type": "PNL_SUMMARY",
-      "symbol": "",
-      "summary": "session=AFTER_HOURS \u00b7 equity=$890.69 \u00b7 day_pnl=+0.00 \u00b7 month_pnl=+0.00 \u00b7 year_pnl=+0.00 \u00b7 all_time_realized=-65.27",
-      "fields": {
-        "session": "AFTER_HOURS",
-        "equity": "$890.69",
-        "day_pnl": "+0.00",
-        "month_pnl": "+0.00",
-        "year_pnl": "+0.00",
-        "all_time_realized": "-65.27",
-        "open_unrealized": "+0.00",
-        "closed_trades": "65",
-        "win_rate": "10.8%",
-        "open_positions": "none"
-      }
-    },
-    {
-      "timestamp": "2027-01-02T00:06:18Z",
-      "level": "INFO",
-      "category": "CYCLE",
-      "event_type": "SCAN_CYCLE",
-      "symbol": "",
-      "summary": "cycle=500 \u00b7 date=2027-01-01 \u00b7 session=AFTER_HOURS",
-      "fields": {
-        "cycle": "500",
-        "date": "2027-01-01",
-        "session": "AFTER_HOURS"
-      }
-    },
-    {
-      "timestamp": "2027-01-02T00:05:10Z",
-      "level": "INFO",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "Published live dashboard update to GitHub Pages.",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-02T00:04:53Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for LXS",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-02T00:04:53Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for NOEJ",
-      "fields": {}
-    },
-    {
-      "timestamp": "2027-01-02T00:04:53Z",
-      "level": "WARNING",
-      "category": "SYSTEM",
-      "event_type": "SYSTEM",
-      "symbol": "",
-      "summary": "No 1H bars returned for WAF",
       "fields": {}
     }
   ],
@@ -10146,7 +10135,7 @@
         "sim_pnl_pct": -6.22,
         "max_gain_pct": 1.35,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-02T00:27:50.866054+00:00"
+        "updated_at": "2027-01-02T00:29:52.358762+00:00"
       },
       {
         "id": 333,
@@ -10698,7 +10687,7 @@
         "sim_pnl_pct": 0.94,
         "max_gain_pct": 3.61,
         "status": "HIT_STOP",
-        "updated_at": "2027-01-02T00:27:50.866054+00:00"
+        "updated_at": "2027-01-02T00:29:52.358762+00:00"
       },
       {
         "id": 310,
